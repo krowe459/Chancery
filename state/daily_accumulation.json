@@ -1,4 +1,1141 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-404140",
+      "court": "chancery",
+      "date": "2026-11-30",
+      "docket": "2026-0727-LWW",
+      "judge": "Will V.C.",
+      "name": "Ling Chai, et al. v. Lincoln Frank, John Cook and Jenzabar, Inc.",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Petitioners' argument that the ledger was stale because Jenzabar improperly declined to record Chai's post-2023 transfers: rejected. Petitioners did not prove the April 2024 Family LP assignments were authorized by the Family LP Agreement or self-executing under the March 2024 Massachusetts judgment, so Jenzabar could keep treating the Family LP as record holder.",
+          "Petitioners' argument that Jenzabar acquiesced in Chai's and Maginn's individual ownership by stating in May 2026 that about 90% of voting stock was held by them \"and alternate entities\": rejected (fn. 127). The statement accurately described entity holdings on the ledger and was not a binding admission.",
+          "Petitioners' argument that Chai Family LLC succeeded to the Family LLC's shares and Stockholders Agreement status by merger under 6 Del. C. § 18-209(g) without a new joinder: rejected. The agreement's definition of Transfer reaches transfers \"by operation of law\" (Star Cellular). Manti was distinguished because there the signatory remained the same legal entity post-merger (fn. 151).",
+          "Petitioners' reliance on the Special Master's participation and the Massachusetts judgments to validate the April 2024 assignments: rejected. The March 2024 judgment directed the parties to effectuate transfers rather than transferring the shares itself, the Special Master signed only as transferee for Maginn, and the October 2026 clarification did not validate Chai's assignment.",
+          "Petitioners' Schnell challenge to Frank's appointment as an \"inequitable, self-dealing act\" that concealed Harder's resignation and deprived stockholders of the seat: rejected on the merits. Mills acted promptly to keep the Special Committee functional, received no personal benefit and disclosed the appointment within about an hour, and no viable alternative designation process was displaced.",
+          "Maginn's request (supported by Frank) for a custodian under 8 Del. C. § 226(a)(2) or equity: denied, because Maginn's counsel confirmed it was sought only for a Chai-Maginn two-person deadlock, which does not exist."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 228(c)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Consent is valid only if executed by a holder of record as of the record date, and action is effective only if valid consents representing the requisite voting power are delivered within 60 days of the first-delivered consent.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 213(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Absent a board-set record date, the record date is the first date a signed consent is delivered under § 228(d).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Crown EMAK P'rs, LLC v. Kurz, 992 A.2d 377 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Only a stockholder of record can execute a written consent, and consents must be promptly verifiable from corporate records.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Testa v. Jarvis, 1994 WL 30517 (Del. Ch. Jan. 12, 1994)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The party seeking to depart from the ledger bears the onus of showing stockholder status.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stockholders Agreement §§ 1.1, 2.1, 2.6",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "\"Transfer\" includes transfers by operation of law, and no Transfer is effective until the transferee delivers a joinder.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bylaws § 8.1",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Jenzabar may treat the ledger record holder as owner for voting and consent purposes until shares are properly transferred on its books.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Family LP Agreement §§ 4.4, 6.1, 6.3, 9.5, 9.6",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The agreement restricts capital withdrawals and distributions, and its dissolution triggers were unmet, so Chai's April 2024 dissolution distributions were unauthorized.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Star Cellular Tel. Co. v. Baton Rouge CGSA, Inc., 1993 WL 294847 (Del. Ch. Aug. 2, 1993), aff'd, 647 A.2d 382 (Del. 1994) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A merger falls within an anti-transfer clause when \"transfer\" is defined to include transfers by operation of law.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Manti Holdings, LLC v. Authentix Acquisition Co., 261 A.3d 1199 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "There the signatory to the stockholders agreement remained the same entity after the merger; here the Family LLC merged out of existence.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Bylaws § 3.4",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The remaining Independent Director may fill an Independent Director vacancy without awaiting agreement of the deadlocked Founders.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Schnell v. Chris-Craft Indus., Inc., 285 A.2d 437 (Del. 1971); Coster v. UIP Cos., Inc., 300 A.3d 656 (Del. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Legally authorized board action may be set aside where fiduciaries manipulate the corporate machinery for an improper purpose; the standard was not met here.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "E. States Petroleum Co. v. Universal Oil Prods. Co., 8 A.2d 80 (Del. 1939)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Unclean hands bars equitable relief where the litigant's inequitable conduct bears an \"immediate and necessary\" relation to the controversy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 226(a)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A custodian is unwarranted absent the two-person Board deadlock Maginn conditioned his request on.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Allen v. Prime Comput., Inc., 540 A.2d 417 (Del. 1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Action under § 228 is effective only upon delivery of the proper number of valid, unrevoked consents.",
+            "role": "background"
+          },
+          {
+            "authority": "6 Del. C. § 18-209(b), (g)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "If the merger was effective, the Family LLC ceased to exist and could not consent on May 21 (fn. 144).",
+            "role": "background"
+          },
+          {
+            "authority": "Knott P'rs L.P. v. Telepathy Labs, Inc., 2021 WL 5493092 (Del. Ch. Nov. 23, 2021); Viele v. Devaney, 679 A.2d 993 (Del. Ch. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts may look beyond a ledger where fiduciaries manipulated records in bad faith or ignored undisputed, effective transfers.",
+            "role": "background"
+          },
+          {
+            "authority": "Carsanaro v. Bloodhound Techs., Inc., 65 A.3d 618 (Del. Ch. 2013); Espinoza v. Zuckerberg, 124 A.3d 47 (Del. Ch. 2015); H-M Wexford LLC v. Encorp, Inc., 832 A.2d 129 (Del. Ch. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 228's requirements must be strictly complied with.",
+            "role": "background"
+          },
+          {
+            "authority": "Maginn v. Maginn, 2026 WL 2881817 (Nev. Sept. 24, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Nevada Supreme Court affirmed termination of Maginn's Family LP interest; this did not retroactively alter record ownership on the record dates.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 225(a); Genger v. TR Invs., LLC, 26 A.3d 180 (Del. 2011); Arbitrium (Cayman Islands) Handels AG v. Johnston, 1997 WL 589030 (Del. Ch. Sept. 17, 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 225 is a summary, in rem proceeding limited to the validity of director elections and removals.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 219(c); Rainbow Nav., Inc. v. Pan Ocean Nav., Inc., 535 A.2d 1357 (Del. 1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The stock ledger is the starting point for determining who may vote.",
+            "role": "background"
+          },
+          {
+            "authority": "Citron v. Fairchild Camera & Instrument Corp., 569 A.2d 53 (Del. 1989)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Directors act disinterestedly where the record shows no domination or conflicting loyalties.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 141(k)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Cited for Frank's and Jenzabar's argument that no Founder class vote exists; not reached.",
+            "role": "background"
+          },
+          {
+            "authority": "In re IAC/InterActive Corp., 948 A.2d 471 (Del. Ch. 2008); Agilent Techs., Inc. v. Kirkland, 2010 WL 610725 (Del. Ch. Feb. 18, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Preponderance burden on the proponent of each claim or defense.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "In Ling Chai's fourth Section 225 action arising from her divorce from Jenzabar co-founder Robert Maginn, Chai and affiliated entities sought, after a paper-record trial, to validate May 2026 written consents electing Paul Fireman and removing Mills, Frank and Cook, or alternatively to invalidate Lincoln Frank's appointment; intervenor Maginn sought a custodian if the Board deadlocked. Vice Chancellor Will held that neither consent obtained a majority of Voting Common Stock as of the record dates. Chai's April 2024 transfers were unproven under the Family LP Agreement and not self-executing under the Massachusetts judgment, and the transferees had not delivered the joinders the Stockholders Agreement requires (including for transfers by operation of law) by the record dates. Frank's appointment complied with the Bylaws, survived Schnell, and was independently insulated by Chai's unclean hands; with a three-member Board of Chai, Maginn and Frank, no custodian was warranted.",
+        "citation_check": {
+          "not_checked": 4,
+          "not_found": 0,
+          "verified": 19
+        },
+        "core_legal_issue": "Whether, in a Section 225 proceeding, written consents purporting to elect a fifth director (Fireman) and to remove Mills, Frank and Cook became effective, where the petitioners' claimed majority rested on unrecorded April 2024 share transfers out of the Family LP and Family LLC that Jenzabar never entered on its stock ledger and that, for the transferees, were not yet effective under the Stockholders Agreement's joinder requirement by the May 2026 record dates; and alternatively whether Frank's Bylaw-authorized appointment to fill an Independent Director vacancy should be set aside in equity.",
+        "coverage_note": "",
+        "disposition": "judgment for defendant",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for respondents. The Court held that neither consent became effective, Frank was validly appointed, and the lawful Board is Chai, Maginn and Frank.\n\nFifth Director Consent: the record date was May 21. Assuming without deciding that the vacant fifth seat survives and may be filled by a Voting Common majority (the Court declined to resolve that contract dispute), the consent fell short on any theory. On the ledger, crediting the Family LP's 14,327,472 shares (given Chai's sole-GP status per the Nevada affirmance), Chai could not vote the Family LLC's 10,000,000 shares without Maginn, yielding at most 14,637,874 votes (43.0%). Under Chai's transfer theory, the 2012 Trust and Chai Family LLC lacked perfected voting rights for want of timely joinders, yielding about 32%.\n\nFounders' Consent: the Court assumed a May 22 record date because May 26 would not change the result. Whether the consent invoked a valid removal mechanism was \"beside the point\" because, even on petitioners' own majority-of-Voting-Common theory, it lacked a majority. Chai's and Maginn's individual signatures carried no record shares, and the Family LP never signed. Petitioners failed to prove the April 2024 assignments were authorized under the Family LP Agreement or effected by the Massachusetts judgment, and the best alternative tally was 16,500,000 (48.5%). The 60-day § 228(c) window closed in July 2026, making Maginn's September revocation irrelevant. The Court did not resolve the alleged signature-page defects or Chai's nondisclosure to Maginn (fn. 185). It also did not resolve the interstate ownership disputes or Maginn's separate challenge to the Family LLC merger.\n\nFrank's appointment: Mills's appointment complied with Bylaws § 3.4 and survived the Schnell challenge on the merits. Independently, unclean hands barred relief based on Chai's back-channel role in Harder's resignation, her secret solicitation of the Fifth Director Consent while obtaining Maginn's signature on the Founders' Consent, and her misleading joinder letter.\n\nCustodian: no two-person deadlock exists, so the request was denied.\n\nThe parties must confer on a schedule for Frank's fee-shifting request (bad-faith exception) and submit a proposed implementing order within ten days. Frank's fully briefed sanctions motion will be addressed separately.",
+        "key_facts_and_concessions": [
+          "Jenzabar's September 30, 2023 ledger (never updated for Chai's post-2023 transactions) shows no Voting Common Stock held by Chai or Maginn individually. The Family LP holds 14,327,472 shares, the Family LLC 10,000,000 and New Media II-C 6,500,000; with 34,004,600 shares outstanding, a majority required 17,002,301 shares.",
+          "The Stockholders Agreement defines \"Transfer\" to include dispositions \"by operation of law,\" and no Transfer is effective until the transferee delivers a joinder. The 2012 Trust never executed a joinder, and Chai Family LLC (the purported merger survivor of the Family LLC) did not join until June 25, 2026, after both record dates.",
+          "On April 12, 2024, while the Nevada preliminary injunction was in place, Chai unilaterally amended the Family LP Agreement's liquidation provisions. She then assigned 10,122,944 Family LP shares to herself \"in Furtherance of Dissolution\" and 4,077,730 to Maginn, the latter co-signed by a Massachusetts Special Master only on Maginn's behalf as transferee. No Section 9.5 dissolution trigger occurred: Chai held less than 100% of the interests, the children's interest (126,798 shares) remained, and there was no judicial decree.",
+          "Later Massachusetts proceedings treated the division as incomplete. A May 8, 2026 Special Master report recalculated the division and required a new Family LP assignment, and an August 11, 2026 order directed a transfer of 4,100,337 shares to Maginn. Chai herself signed the Fifth Director Consent on the Family LP's behalf and pleaded the recalculated figure.",
+          "The Family LP never signed the Founders' Consent. Chai and Maginn were co-equal members of the Family LLC, so Chai could not vote its 10,000,000 shares without Maginn's consent.",
+          "Petitioners conceded at trial that no separate class of \"Founder Shares\" exists, and they did not dispute that Mills had technical authority under Bylaws § 3.4 to fill Harder's vacancy.",
+          "Harder resigned at 7:48 p.m. on April 4, 2026; Mills executed a written consent appointing Frank and notified the full Board at 9:02 p.m., an email Chai overlooked until April 7. Mills received no personal benefit, and Chai and Maginn have never agreed on a successor.",
+          "After counsel recognized that the missing Chai Family LLC joinder meant \"any consent signed by the transferee is, in fact, invalid,\" Chai approved a letter telling Jenzabar they were \"unable to find an executed joinder\" and supplying one \"in an abundance of caution,\" which the Court found misleading."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Before soliciting written consents that depend on unrecorded transfers, confirm that every contractual prerequisite (here, a joinder that the stockholders agreement makes a condition of any transfer, including by merger or operation of law) was satisfied by the § 213(b) record date. Post-record-date joinders, court allocations and later rulings will not retroactively validate the consents. A litigant's own covert maneuvering in the same control fight can independently bar Schnell-type equitable relief.",
+        "standard_of_review": "Summary Section 225 proceeding tried on a paper record; the proponent of each claim or equitable defense bears the burden by a preponderance of the evidence. Petitioners asking the Court to disregard the stock ledger must show valid, legally effective transfers entitling the transferees to record-holder status as of the record date."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404140"
+    },
+    {
+      "case_id": "de-404170",
+      "court": "chancery",
+      "date": "2026-11-30",
+      "docket": "2025-1439-KMM KMM",
+      "judge": "Miller J.",
+      "name": "Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc.",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Defendants' argument that Extreme Reach never \"received\" the funds because they always sat in its own account: rejected. Requiring a third party to have held the funds would produce an absurd result, since the Lease would appear on Schedule 8.5 for no reason. In context, \"received by\" means returned or released to the tenant, as opposed to applied by the landlord.",
+          "Defendants' argument that the parties would have used the broader defined term \"Restricted Cash\" (§ 10.1, used only in the \"Closing Cash\" definition, together with Schedule 3.4 note 2(d)) had they meant to cover letters of credit: rejected. Those provisions concern accounting treatment, and engrafting that term into Section 8.5 would again carve the Lease out of the schedule that lists it, an absurd result.",
+          "Defendants' reliance on In re Allegiance Telecom, and their argument that the collateral never belonged to the landlord: the Court agreed the landlord has no security interest in a letter of credit or the cash securing it. It held that this is not the question, which is whether Section 8.5's Security Deposit Payment includes the Letter of Credit.",
+          "Defendants' argument that Section 11.6 bars use of section headings and that SRS cannot use parol evidence to create ambiguity: not reached. Fn. 54 states the Court did not consider the section headings or any parol evidence.",
+          "SRS's alternative argument that Section 8.5 is ambiguous, supported by the Lease terms, negotiation history and post-dispute communications: not reached as a basis for decision. The Court found Defendants' reading unreasonable and later stated it found Section 8.5 not ambiguous.",
+          "SRS's argument that the implied covenant claim cannot be resolved on the pleadings because Defendants' position is derivative of their contract reading: rejected. SRS does not allege discretion, and Section 8.5 expressly governs the payment. The only \"gap\" SRS identifies is the interpretive question resolved under Count I.",
+          "SRS's argument that the implied covenant claim may be pled in the alternative: rejected. Alternative pleading is allowed only where the contract is ambiguous or there is a factual dispute over whether it governs the conduct, and neither exists here.",
+          "SRS's argument that Count III survives because it rests on a well-pleaded breach, or alternatively should be treated as a prayer for relief: dismissed. The Court held specific performance is a remedy, not a cause of action, and is unavailable because SRS seeks money damages. The Court did not separately address the prayer-for-relief alternative."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Merger Agreement § 8.5 and Schedule 8.5",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "A Security Deposit Payment is owed when a Schedule 8.5 lease expires or is terminated and its security deposit is received by the Company. The Lease's listing on Schedule 8.5 controlled the interpretation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement § 3.7(b) and Schedule 3.7",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Schedule 3.7 lists all leased real property, so Schedule 8.5 identifies the subset of leases with security deposits.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement § 10.1 (\"Restricted Cash\") and \"Closing Cash\" definition",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "\"Restricted Cash\" appears only in the Closing Cash definition and concerns accounting treatment, so it does not narrow \"security deposit\" in § 8.5.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Magellan Pipeline Co., L.P. v. Suncor Energy (U.S.A.) Inc., 2026 WL 766429 (Del. Super. Feb. 26, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contract-based motion to dismiss may be granted only where the defendant's construction is the only reasonable interpretation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "BitGo Hldgs, Inc. v. Galaxy Digital Holdings, Ltd., 319 A.3d 310 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Language need not be perfectly clear to have only one reasonable reading, and a reading may be reasonable though problematic. Cited for the conclusion that including letters of credit is the only reasonable reading.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LGM Holdings, LLC v. Schurder, 340 A.3d 1134 (Del. 2025); Terrell v. Kiromic BioPharma, Inc., 338 A.3d 1272 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A reading is unreasonable if it produces an absurd result or one no reasonable person would have accepted at contracting.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re PPI Enters. (U.S.), Inc., 324 F.3d 197 (3d Cir. 2003) (quoting Oldden v. Tonto Realty Corp., 143 F.2d 916 (2d Cir. 1944))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The difference between a cash security deposit and a letter of credit given as lease security is \"purely technical\"; both serve to ensure the tenant's compliance.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Allegiance Telecom, 356 B.R. 93 (Bankr. S.D.N.Y. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A landlord has no security interest in a letter of credit or its cash collateral. That point does not answer whether § 8.5 covers the Letter of Credit.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant is applied surgically, chiefly where a contract allocates discretion over a central aspect or unforeseen contingencies arise.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "3M Co. v. Neology, Inc., 2019 WL 2714832 (Del. Super. June 28, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An implied covenant claim that merely realleges a breach claim, where the agreement squarely addresses the conduct, is dismissed.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Albertson's LLC v. Express Scripts, Inc., 2026 WL 2255094 (Del. Super. Aug. 5, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An implied covenant claim may be pled in the alternative only where the contract is ambiguous or there is a factual dispute over whether it governs the conduct.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "HT Holdings LLC v. Envysion, Inc., 2019 WL 5424508 (Del. Ch. Oct. 22, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Specific performance is a remedy, not a cause of action.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "P-5 GRA, LLC v. Ivankovich, 2025 WL 1483625 (Del. Ch. May 23, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Specific performance is unavailable where the plaintiff seeks money damages.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Candlewood Timber Grp., LLC v. Pan Am. Energy, LLC, 859 A.2d 989 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Specific performance is unavailable where money damages are adequate (cited through P-5 GRA).",
+            "role": "background"
+          },
+          {
+            "authority": "Nemec v. Shrader, 991 A.2d 1120 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant does not permit post-contractual rebalancing of economic benefits.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Gen. Motors (Hughes) S'holder Litig., 897 A.2d 162 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) pleading standard and the scope of reviewable documents.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 12(b)(6)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The procedural vehicle for the Motion.",
+            "role": "background"
+          },
+          {
+            "authority": "Rhone-Poulenc Basic Chems. Co. v. Am. Motorists Ins. Co., 616 A.2d 1192 (Del. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Objective standard; ambiguity standard; courts will not torture terms to create ambiguity.",
+            "role": "background"
+          },
+          {
+            "authority": "Samuel J. Heyman 1981 Continuing Tr. v. Ashland LLC, 284 A.3d 714 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Ambiguity definition; extrinsic evidence is considered only if the text is ambiguous.",
+            "role": "background"
+          },
+          {
+            "authority": "United States v. Sanofi-Aventis U.S. LLC, 226 A.3d 1117 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An inference from one provision cannot control if it conflicts with the agreement's overall scheme.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Verizon Ins. Coverage Appeals, 222 A.3d 566 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disagreement over meaning does not create ambiguity.",
+            "role": "background"
+          },
+          {
+            "authority": "Merger Agreement § 11.6",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Headings do not affect interpretation. The Court did not consider headings (fn. 54).",
+            "role": "background"
+          },
+          {
+            "authority": "Bankruptcy Code § 506",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Relied on in Allegiance Telecom for the definition of a secured claim.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "SRS, as representative of Extreme Reach's former Equityholders, sued Extreme Reach and GCM Digital Parent, Inc. for refusing to pass through about $2 million in cash that had collateralized a letter of credit securing a terminated Manhattan lease listed on Merger Agreement Schedule 8.5. On Defendants' Rule 12(b)(6) motion, the Court (Miller, J., sitting as Vice Chancellor by designation) held that Defendants' \"received\" and \"Restricted Cash\" readings were unreasonable because they would leave the Lease on Schedule 8.5 for no reason, so the breach claim survives. The implied covenant count was dismissed because Section 8.5 expressly and unambiguously governs the payment. The specific performance count was dismissed because it is a remedy, not a claim, and SRS seeks damages.",
+        "citation_check": {
+          "not_checked": 4,
+          "not_found": 0,
+          "verified": 19
+        },
+        "core_legal_issue": "Whether, on a Rule 12(b)(6) motion, the defendants' reading of Merger Agreement Section 8.5 was reasonable. Section 8.5 requires the Company to pass through to the former Equityholders any \"security deposit\" on a Schedule 8.5 lease that \"is received by\" the Company after the lease expires or is terminated. The question was whether that reading excludes Company-held cash that collateralized a letter of credit posted as lease security, where the lease appears on Schedule 8.5. Related questions were whether the implied covenant and specific performance counts survive.",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 19,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Alternative pleading is allowed only where the contract is ambiguous or there is a factual dispute over whether it governs the conduct",
+              "evidence": "an implied covenant claim may be pleaded in the alternative... but only \"in limited circumstances, such as when the contract is ambiguous or a factual dispute exists...\" Neither circumstance exists here.",
+              "field": "arguments_rejected_or_waived",
+              "index": 6,
+              "opinion_says": "The Court said alternative pleading is allowed only in limited circumstances such as ambiguity or factual dispute, and neither exists.",
+              "problem": "The opinion says 'limited circumstances, such as' those two, not that they are the exclusive circumstances.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion denied as to Count I (breach of contract) and granted as to Counts II (implied covenant) and III (specific performance).\n\nOn Count I, the Court held that Defendants' reading of Section 8.5 is not reasonable. A letter of credit and a cash deposit are functional equivalents as lease security. Reading \"received\" to require funds held by a third party, or importing the accounting term \"Restricted Cash,\" would make the Lease's listing on Schedule 8.5 meaningless, an absurd result. In context, \"received by\" means returned or released to the tenant rather than applied by the landlord. Reading Section 8.5 to include all forms of security deposits, including letters of credit, is therefore, \"while problematic,\" the only reasonable reading. The Court did not consider section headings or parol evidence (fn. 54).\n\nOn Count II, Section 8.5 expressly governs the payment, SRS alleges no discretion and no unanticipated gap, and the provision is unambiguous, so alternative pleading is unavailable.\n\nOn Count III, specific performance is a remedy rather than a claim and is unavailable because SRS seeks money damages.",
+        "key_facts_and_concessions": [
+          "Schedule 8.5 lists only three leases, including the December 23, 2011 lease for 1633 Broadway (the \"Lease\"). Schedule 3.7 lists all 41 leased properties, so the Court treated Schedule 8.5 as the subset of leases with security deposits.",
+          "Defendants never offered an explanation for why the Lease was included on Schedule 8.5.",
+          "Defendants did not argue that the Letter of Credit was not security for the Lease obligations.",
+          "Lease Article 31 states the tenant \"has deposited with Landlord a letter of credit . . . as security for the full and faithful performance by Tenant\" ($3,000,000, later reduced to $2,000,000). It provides that \"the deposit or any balance thereof remaining shall be returned to Tenant within sixty (60) days\" after the Lease ends.",
+          "Bank of America issued the Letter of Credit to the landlord. Extreme Reach deposited funds with Bank of America to collateralize it, and those funds were recorded in its financial statements as Restricted Cash.",
+          "After the S.D.N.Y. ruled on May 1, 2023 that Extreme Reach validly exercised its early termination right, the Lease terminated on October 14, 2023. The termination \"caused the Letter of Credit [] and the restricted cash securing the Letter of Credit Deposit to be released.\"",
+          "SRS demanded the released $2 million. Defendants refused, asserting that \"no security deposit was ever held or returned to the Company.\"",
+          "SRS seeks money damages, which the Court held forecloses specific performance."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Scheduling a lease in a pass-through covenant can itself fix that the lease's security, in whatever form, is covered. A buyer that means to exclude letter-of-credit collateral should not schedule the lease, or should carve letters of credit out expressly, rather than rely on \"received\" language or accounting definitions. Plaintiffs should not plead an implied covenant count in the alternative where an express provision squarely governs the payment, or plead specific performance as a standalone count while seeking money damages.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6). The Court accepts well-pleaded allegations, draws reasonable inferences for the plaintiff, and dismisses only if there is no reasonably conceivable set of circumstances for recovery. A contract-based dismissal may be granted only where the defendant's construction is the only reasonable interpretation as a matter of law."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404170"
+    },
+    {
+      "case_id": "de-404090",
+      "court": "supreme",
+      "date": "2026-11-30",
+      "docket": "64, 2026",
+      "judge": "Zurn J.",
+      "name": "Dr. David M. Goldenberg v. Immunomedics, Inc.",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Goldenberg's argument that New Jersey law prohibits evaluating extrinsic evidence when a contract term has a plain meaning: rejected. New Jersey law permits, and urges, broad use of extrinsic evidence to discern the parties' intent, even when the contract is unambiguous on its face, and Goldenberg identified no New Jersey case holding otherwise.",
+          "Goldenberg's reliance on Kieffer v. Best Buy (fn. 18): rejected. Kieffer speaks to giving unambiguous terms their plain and ordinary meaning but does not prohibit extrinsic evidence to discern intent.",
+          "Goldenberg's reliance on Karl's Sales & Serv. v. Gimbel Bros. (fn. 18): rejected. Karl's Sales directs courts to discover intent from the language used and to interpret it \"in accord with justice and common sense.\"",
+          "Goldenberg's reliance on Thompson St. Cap. Partners IV v. Sonova (fn. 18): rejected because it addresses Delaware law, not New Jersey law."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Conway v. 287 Corp. Center Assocs., 901 A.2d 341 (N.J. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "New Jersey law permits broad use of extrinsic evidence to discover the parties' intent; the contract's words alone will not always control, and evidence of the circumstances is always admissible even when the contract is free from ambiguity.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Karl's Sales & Serv., Inc. v. Gimbel Bros., Inc., 592 A.2d 647 (N.J. Super. Ct. App. Div. 1991)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Accord with Conway; courts discover intent from the language used and interpret it in accord with justice and common sense, which does not bar extrinsic evidence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Newark Publishers' Ass'n v. Newark Typographical Union, No. 103, 126 A.2d 348 (N.J. 1956)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Words are read in the context of the contractual scheme as a whole, and their literal sense may be qualified by context to match probable intent.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "SinoMab Biosci. Ltd. v. Immunomedics, Inc., 2009 WL 1707891 (Del. Ch. June 16, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware courts applying New Jersey law must consider evidence of intent even when the agreement is clear on its face.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kieffer v. Best Buy, 14 A.3d 737 (N.J. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Addresses plain meaning of unambiguous terms but does not prohibit extrinsic evidence of intent.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Thompson St. Cap. Partners IV, L.P. v. Sonova U.S. Hearing Instruments, LLC, 340 A.3d 1151 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "States Delaware, not New Jersey, contract-interpretation law.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Shook & Fletcher Asbestos Settlement Tr. v. Safety Nat. Cas. Corp., 909 A.2d 125 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A trial court's determination of foreign law is reviewed de novo.",
+            "role": "background"
+          },
+          {
+            "authority": "Goldenberg v. Immunomedics, Inc., 350 A.3d 1249 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Post-trial decision under review, holding that \"affiliate\" did not include Gilead as parent.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Immunomedics founder Dr. David Goldenberg appealed a post-trial judgment of the Court of Chancery (judge not named in the order). That judgment held that the undefined term \"affiliates\" in his New Jersey-law employment agreement's Revenue-Sharing Provision did not reach Gilead, Immunomedics's acquiring parent, so he was not owed 1.5% of Gilead's global revenue. Reviewing de novo, the Supreme Court held by order that New Jersey law permits broad use of extrinsic evidence to discern intent even for unambiguous terms. It held that the trial court properly applied that law in weighing the negotiation history and context, and it affirmed.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 8
+        },
+        "core_legal_issue": "Whether the Court of Chancery misapplied New Jersey law by consulting extrinsic evidence to interpret the undefined term \"affiliates\" in the Revenue-Sharing Provision of Goldenberg's 2015 employment agreement, where Goldenberg contended the term has a \"plain and ordinary\" meaning that would reach Immunomedics's acquiring parent, Gilead.",
+        "coverage_note": "",
+        "disposition": "affirmed",
+        "fact_check": {
+          "checked": 14,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "On appeal Goldenberg pressed only a legal error",
+              "evidence": "Goldenberg presses a legal error: he contends the trial court failed to follow New Jersey law when it looked to extrinsic evidence",
+              "field": "key_facts_and_concessions",
+              "index": 5,
+              "opinion_says": "Goldenberg presses a legal error about extrinsic evidence under New Jersey law; the order does not say this was the only issue pressed.",
+              "problem": "The opinion says he presses a legal error but does not say it was the only argument.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "On appeal, an appellant who challenges only the use of extrinsic evidence, and not the trial court's findings on it, as Goldenberg did, is unlikely to disturb the judgment.",
+              "evidence": "Goldenberg does not challenge this finding. ... We see no legal error.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court rejected the legal challenge to use of extrinsic evidence and noted that Goldenberg did not challenge one finding, but did not say appellants challenging only legal use are unlikely to succeed.",
+              "problem": "The Court rejected the argument on the law and did not hold or reason that failing to challenge factual findings doomed the appeal; the claim overgeneralizes and recasts a footnote as the basis.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Affirmed. New Jersey law does not bar a court from evaluating extrinsic evidence when a term has a plain meaning; it gives courts broad discretion to look outside the contract to determine intent, and urges them to do so. The Court of Chancery followed New Jersey law. It examined the surrounding circumstances of the Revenue-Sharing Provision, the purpose and context of the Additional Incentive Compensation section, and the testimony and correspondence from the 2007 negotiations. It then weighed that evidence and concluded that the provision entitled Goldenberg to a share of Immunomedics's revenue, not Gilead's as a whole. The Supreme Court saw no legal error. It did not revisit the trial court's factual findings, and Goldenberg did not challenge the finding rejecting his takeover-concern testimony.",
+        "key_facts_and_concessions": [
+          "The 2007 employment agreement redefined \"Immunomedics\" as \"Immunomedics and all of its direct and indirect subsidiaries or affiliates, including but not limited to IBC\"; the agreement did not define \"affiliates.\" The 1993 agreement's definition had been \"Immunomedics and all of its wholly owned subsidiaries.\"",
+          "The operative 2015 agreement kept the 2007 Revenue-Sharing Provision (1.5% of annual net revenue) and the 2007 definition of \"Immunomedics,\" and is governed by New Jersey law.",
+          "After Gilead bought Immunomedics for $21 billion and became its parent, Goldenberg amended his complaint to demand 1.5% of Gilead's global revenue as an \"affiliate\"; Gilead earns revenue from many sources besides Immunomedics.",
+          "After trial, the Court of Chancery found \"no credible evidence suggesting that the parties sought to extend the provision to an acquiror's businesses that had no connection to Goldenberg's research.\"",
+          "Fn. 11: the trial court rejected Goldenberg's testimony that the definition was revised to address hostile-takeover concerns as \"disjointed, conclusory, and unpersuasive\"; Goldenberg does not challenge this finding.",
+          "On appeal Goldenberg pressed only a legal error: that New Jersey law bars resort to extrinsic evidence for a term with a plain meaning.",
+          "IBC was a joint venture between Goldenberg and Immunomedics for joint research and commercialization."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "In New Jersey-law contract disputes litigated in Delaware, a plain-meaning argument alone will not keep extrinsic evidence out, so the fight is over the weight and credibility of that evidence at trial. On appeal, an appellant who challenges only the use of extrinsic evidence, and not the trial court's findings on it, as Goldenberg did, is unlikely to disturb the judgment.",
+        "standard_of_review": "De novo: a trial court's determination of another jurisdiction's law is a question of law (Shook & Fletcher)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404090"
+    },
+    {
+      "case_id": "de-404050",
+      "court": "supreme",
+      "date": "2026-11-30",
+      "docket": "456, 2026",
+      "judge": "Griffiths J.",
+      "name": "Eric Bischoff v. Robert S. Martin, et al.",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Bischoff's argument that the September 14 Order conflicts with other trial court decisions (Rule 42(b)(iii)(B)): rejected by the Court of Chancery, which held the order was a fact-driven discretionary decision. The Supreme Court agreed that interlocutory review was not warranted.",
+          "Bischoff's characterization of the September 14 Order as involving a question of law about the \"core purpose of Section 225\" (Rule 42(b)(iii)(C)): rejected, because the order did not apply Section 225 and merely exercised the court's inherent docket-management authority.",
+          "Bischoff's argument that review would serve considerations of justice because the September 14 Order thwarts the Company's stockholders' voting rights (Rule 42(b)(iii)(H)): rejected as untethered to any articulated exigency."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(ii)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Interlocutory review requires exceptional circumstances, which do not exist here.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The potential benefits of interlocutory review must outweigh its inefficiency, disruption and probable costs; here they do not.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(d)(v)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Applications for interlocutory review are addressed to the sound discretion of the Supreme Court.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(B)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Factor for conflicting trial court decisions; the Court of Chancery found no conflict.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(C)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Factor for a question of law relating to a Delaware statute; the Court of Chancery found the order did not apply Section 225.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(H)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Factor for considerations of justice; the Court of Chancery found Bischoff's voting-rights argument untethered to any articulated exigency.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 225",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Basis of the Delaware Action, which seeks confirmation of Bischoff's consent and election as director.",
+            "role": "background"
+          },
+          {
+            "authority": "Court of Chancery's inherent authority to manage its docket",
+            "check": "not_checked",
+            "kind": "doctrine",
+            "proposition": "The Court of Chancery treated the September 14 Order as an exercise of this authority rather than an application of Section 225.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Eric Bischoff, plaintiff in a Section 225 action over control of the Company, sought interlocutory review of the Court of Chancery's September 14 Order (judge not named in the order) denying his motion to lift a stay that, by its terms, ran through the determination of any appeals in the New York Action; the Court of Chancery refused to certify the appeal on October 15. The Court of Chancery found the order was a discretionary, fact-driven docket-management ruling that did not decide a substantial issue of material importance, and that none of the Rule 42(b)(iii) factors Bischoff invoked favored certification. The Supreme Court agreed, found no exceptional circumstances, and refused the appeal, noting that Bischoff may renew his motion to lift the stay if an articulable reason arises.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 7
+        },
+        "core_legal_issue": "Whether the Supreme Court should accept, under Supreme Court Rule 42, an interlocutory appeal from a Court of Chancery order (the \"September 14 Order\") refusing to lift a stay of Bischoff's Section 225 action, where the stay, entered on Defendants' proposed form of order, ran \"pending final judgment in, and the determination of any appeals from\" a prior-filed New York Action, and Defendants appealed the New York final judgment to the Second Circuit after the Trust Shares had been transferred to Bischoff.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 12,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "parties facing a stay pending parallel litigation should contest the scope of that language (e.g., whether it runs through appeals) when the order is entered rather than counting on interlocutory review later",
+              "evidence": "The court entered the Defendants’ proposed form of order, which specified that the Delaware Action was stayed “pending final judgment in, and the determination of any appeals from” the New York Action",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The stay language came from Defendants' proposed order and was enforced; the opinion does not say Bischoff could or should have contested its scope or that doing so would have mattered.",
+              "problem": "The opinion never suggests Bischoff failed to contest the stay's scope or that contesting it would have changed the result; the Court's reasoning rested on Rule 42 standards, so this advice is not drawn from the holding.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Interlocutory appeal refused; appellant's motion to expedite moot. Giving due weight to the Court of Chancery's analysis and exercising its own discretion, the Supreme Court concluded that the application did not meet the strict standards of Rule 42(b). No exceptional circumstances warranted review of the September 14 Order, and the potential benefits of interlocutory review did not outweigh the inefficiency, disruption and probable costs of an interlocutory appeal. The Court stressed, as the Court of Chancery had, that Bischoff may again move to lift the Stay Order if an articulable reason to do so materializes.",
+        "key_facts_and_concessions": [
+          "The Court of Chancery entered Defendants' proposed form of order staying the Delaware Action \"pending final judgment in, and the determination of any appeals from\" the New York Action (the \"Stay Order\"); the stay was sought on the ground that Bischoff was not yet record owner of the Trust Shares.",
+          "On July 21 the New York court entered final judgment directing transfer of the Trust Shares to Bischoff; on August 4 they were transferred, making him record owner and the Company's largest stockholder; on August 6 he delivered a new written consent electing himself to the board.",
+          "After Bischoff moved to lift the Stay Order, Defendants appealed the New York Action to the Second Circuit; on September 14 the Court of Chancery denied the motion to lift, citing the Stay Order's express language covering resolution of any appeals.",
+          "The Court of Chancery held on October 15 that the September 14 Order did not decide a substantial issue of material importance because it neither related to the merits nor implicated a significant issue of Delaware law; it was a fact-driven, discretionary exercise of the court's inherent authority to manage its docket.",
+          "Both courts emphasized that Bischoff may again move to lift the Stay Order if good cause, or an \"articulable reason,\" arises.",
+          "Defendants Robert S. Martin, Robert P. Martin and Frank Brunckhorst III opposed certification; the remaining defendants took no position. Only several Defendants opposed the motion to lift the stay, and the others took no position."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Because the Court of Chancery enforced the stay's express terminating language, which came from Defendants' proposed form of order, parties facing a stay pending parallel litigation should contest the scope of that language (e.g., whether it runs through appeals) when the order is entered rather than counting on interlocutory review later. A party seeking to lift such a stay should tie any voting-rights or Section 225 harm to a concrete, articulated exigency.",
+        "standard_of_review": "Applications for interlocutory review are addressed to the sound discretion of the Supreme Court (Rule 42(d)(v)), giving due weight to the Court of Chancery's analysis and applying the strict standards for certification under Rule 42(b), including the exceptional-circumstances requirement of Rule 42(b)(ii) and the benefit-versus-cost balancing of Rule 42(b)(iii)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404050"
+    },
+    {
+      "case_id": "de-404120",
+      "court": "superior",
+      "date": "2026-11-30",
+      "docket": "N25C-06-034 KMM CCLD",
+      "judge": "Miller J.",
+      "name": "JCDP-6 AI LLC, JCDP-6 QP LLC, VR Fund, L.P., and Neha Singh v. Infinite Reality, Inc.",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Infinite Reality's argument that nondisclosure of the Bank consent term made §§ 3.01(a)/3.02(a) false: rejected. Those provisions speak to corporate power and approvals under the DGCL and organizational documents (board and Requisite Approval), not third-party consents, and the Bank's consent was not required to consummate the merger.",
+          "Infinite Reality's argument that § 3.07 was false because Singh knew the loan would default: rejected. § 3.07 speaks as of signing (\"has not defaulted\"), the default was triggered by the change of control, and nothing alleges a default at execution.",
+          "Infinite Reality's argument that failing to obtain Bank consent breached § 4.09(e): rejected. § 4.09(e) covered the period between execution and Closing, and the alleged default occurred after Closing.",
+          "Plaintiffs' argument that § 2.06's non-reliance clause bars reliance on Singh's alleged statement that the buyer would satisfy the loan: rejected (fn. 53). § 2.06 covers representations made to Infinite Reality, and the statements at issue were made to the Bank.",
+          "Plaintiffs' argument that the fraud claim fails because Infinite Reality was aware of the Disney contract: rejected. Obsess made an affirmative representation about its indemnification agreements, so awareness of the contract's existence does not defeat fraud if disclosure was required.",
+          "Plaintiffs' argument that § 3.08 reaches only stand-alone D&O indemnification agreements (relying on Black's 6th ed. and § 4.06): rejected. The current Black's definition governs a 2025 agreement, and the last sentence of § 3.08 would be surplusage if limited to D&O agreements already disclosed under § 4.06. Disclosing only a subset of contingent liabilities is not a reasonable reading.",
+          "Plaintiffs' Rule 9(b) challenge to the GAAP/revenue-recognition (§ 3.05(b)) and marketing-cut (§ 3.06) theories, relying on Avve: rejected. The counterclaim identifies the contract representations and how they were false (premature revenue recognition violating ASC 606/GAAP; cutting marketing spend before Closing), which suffices for notice. Plaintiffs' demand for emails or other evidence seeks evidence, not ultimate facts.",
+          "Plaintiffs' reliance on Xu and Mosaic as showing the level of detail required (e.g., dollar amounts or percentages): rejected (fn. 90). The question is notice, not parity with the detail pled in other cases.",
+          "Plaintiffs' argument that the fraud counterclaim is irrelevant to the Note claim because the fraud concerns only the Merger Agreement and the noteholders are not alleged to have committed fraud: rejected as resting on the flawed premise that the agreements are unrelated.",
+          "Infinite Reality's § 3.03 theory, first raised at oral argument: not addressed because it was not pled in the counterclaim (fn. 60)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 251",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Board and stockholder approvals are what Delaware law requires to consummate a merger, supporting reading §§ 3.01/3.02 as corporate-governance representations.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement §§ 3.01(a), 3.02(a)-(b) and Schedule 1 (uuu) (Requisite Approval)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The authority representations concern corporate action, board and securityholder approval under the DGCL and organizational documents, not third-party consents.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement §§ 3.07, 4.09(e)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The no-default representation speaks as of signing, and the no-indebtedness covenant covers only execution to Closing; neither reaches a post-Closing change-of-control default.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement §§ 3.08, 4.06 and Disclosure Schedule 4.06(a)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Read together, § 3.08's \"no indemnification agreements\" representation covers all indemnity agreements, not only the D&O agreements already disclosed under § 4.06.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Merger Agreement § 2.06",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The non-reliance clause covers only representations made to Infinite Reality, not Singh's statements to the Bank.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Black's Law Dictionary 769 (12th ed. 2024); Lorillard Tobacco Co. v. American Legacy Foundation, 903 A.2d 728 (Del. 2006)",
+            "check": "verified",
+            "kind": "other",
+            "proposition": "Delaware courts look to dictionaries for plain meaning, and the current definition of \"indemnification\" (compensating for loss or damage) applies to a 2025 agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Super. Ct. Civ. R. 9(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Fraud must be pled with particularity.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Prairie Capital III, L.P. v. Double E Hldg. Corp., 132 A.3d 35 (Del. Ch.) (cited in the opinion as 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Particularity is relaxed, and fraud is relatively easy to plead, when the false statements are in a written contract.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Mosaic Hldgs. US LLC v. Atlas Tech. Sols. Inc., 2025 WL 483064 (Del. Super. Jan. 22, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Date, place and time allegations are not required if the pleading gives notice, and particularity is relaxed for contractual representations. Plaintiffs' reliance on it for a higher level of detail was rejected.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Castetter v. Dept. of Labor, 2002 WL 819244 (Del. Super. Apr. 30, 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 9(b) requires ultimate facts, not evidence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Boissonneault v. Del. Podiatric Medicine, P.A., 2024 WL 5055538 (Del. Super. Dec. 9, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Once a claim is adequately pled, the opposing party develops its details through discovery.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Patheon Biologics LLC v. Humanigen, Inc., 2023 WL 5041233 (Del. Super. July 31, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Judgment on the pleadings is premature where material fact disputes remain.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Avve, Inc. v. Upstack Technologies, Inc., 2019 WL 1643752 (Del. Super. Apr. 12, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraud was dismissed there because the statements were described only generally, pled in \"and/or\" form and untied to specific communications; here the contract representations and the manner of falsity are identified.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Xu v. Heckman Corp., 2009 WL 3440004 (Del. Ch. Oct. 26, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Greater detail (dollar amounts, percentages) pled there is not the benchmark; the question is notice.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Black's Law Dictionary 769 (6th ed. 1990)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Plaintiffs' corporate-law-specific definition of \"indemnification\" was not applied to a 2025 agreement.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Vally Joist BD Holdings, LLC v. EBSCO Industries, Inc., 269 A.3d 984 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of fraud.",
+            "role": "background"
+          },
+          {
+            "authority": "Maverick Therapeutics, Inc. v. Harpoon Therapeutics, Inc., 2020 WL 1655948 (Del. Ch. Apr. 3, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraud and fraudulent inducement share the same elements.",
+            "role": "background"
+          },
+          {
+            "authority": "Super. Ct. Civ. R. 12(c)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Authorizes judgment on the pleadings.",
+            "role": "background"
+          },
+          {
+            "authority": "Four Cents Hldgs., LLC v. M&E Printing, Inc., 2025 WL 2366460 (Del. Super. Aug. 12, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Rule 12(c) standard is almost identical to the motion-to-dismiss standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Ford Motor Co. v. Earthbound, LLC, 2024 WL 3067114 (Del. Super. Jun. 5, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Rule 12(c) non-movant gets the same benefit as a Rule 12(b)(6) defendant.",
+            "role": "background"
+          },
+          {
+            "authority": "Bay Point Capital Partners L.P. v. Fitness Recovery Hldgs., LLC, 2021 WL 5578705 (Del. Super. Nov. 30, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Well-pleaded facts are accepted and inferences drawn for the non-movant.",
+            "role": "background"
+          },
+          {
+            "authority": "Trenwick Am. Litig. Tr. v. Ernst & Young, L.L.P., 906 A.2d 168 (Del. Ch. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Circumstances that must be pled with particularity.",
+            "role": "background"
+          },
+          {
+            "authority": "Magellan Pipeline Co., L.P. v. Suncor Energy (U.S.A.) Inc., 2026 WL 766429 (Del. Super. Feb. 26, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Unambiguous contract interpretation is suitable for judgment on the pleadings.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Verizon Ins. Coverage Appeals, 222 A.3d 566 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disagreement over meaning does not create ambiguity.",
+            "role": "background"
+          },
+          {
+            "authority": "Rhone-Poulenc Basic Chems. Co. v. Am. Motorists Ins. Co., 616 A.2d 1192 (Del. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Objective reasonable-person standard for contract interpretation.",
+            "role": "background"
+          },
+          {
+            "authority": "MicroStrategy Inc. v. Acacia Research Corp., 2010 WL 5550455 (Del. Ch. Dec. 30, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Interpretation seeks the parties' shared intent; ambiguity requires reasonable susceptibility to different meanings.",
+            "role": "background"
+          },
+          {
+            "authority": "Bobcat N. Am., LLC v. Inland Waste Holdings, LLC, 2019 WL 1877400 (Del. Super. Apr. 26, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Terms get their ordinary meaning, and the instrument is read as a whole.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Former Obsess stockholders holding the unpaid Secured Promissory Note issued by Infinite Reality as merger consideration sued for breach and moved under Rule 12(c) for judgment on their claim and on Infinite Reality's fraudulent-inducement counterclaim against former CEO Neha Singh. Judge Miller held that the theories based on an undisclosed change-of-control consent term in a Bank loan fail under the corporate-authority, no-default and pre-closing covenant provisions, because those provisions do not reach third-party consents or a default arising after Closing. The theories based on an undisclosed Disney indemnification obligation, premature revenue recognition and pre-closing marketing cuts were adequately pled. Judgment on the Note was denied because the Note is integral to the Merger Agreement and the counterclaims could reduce or eliminate the amount owed.",
+        "citation_check": {
+          "not_checked": 5,
+          "not_found": 0,
+          "verified": 22
+        },
+        "core_legal_issue": "Whether former Obsess stockholders holding the Secured Promissory Note issued as merger consideration were entitled to judgment on the pleadings (i) against Infinite Reality's fraudulent-inducement counterclaim, which rests on allegedly false Merger Agreement representations about corporate authority (§§ 3.01(a), 3.02(a)), no defaults (§ 3.07), pre-closing conduct (§ 4.09(e)), indemnification agreements (§ 3.08), GAAP-compliant financials (§ 3.05(b)) and ordinary-course operations (§ 3.06), and (ii) on their own claim for breach of the unpaid Note.",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion granted in part and denied in part. As to the fraud counterclaim (Count I), judgment on the pleadings was granted for the theories based on §§ 3.01, 3.02, 3.07 and 4.09(e), which fail to state a claim. Sections 3.01/3.02 address corporate power and DGCL/organizational-document approvals, not third-party lender consent, and the Bank's consent was not needed to consummate the merger. Section 3.07 spoke as of signing and § 4.09(e) covered only the period to Closing, while the alleged default was triggered by, and occurred after, Closing. The motion was denied as to the § 3.08 indemnification theory, because § 3.08 unambiguously covers all indemnification agreements under the current dictionary meaning and read with § 4.06. It was also denied as to the § 3.05(b) GAAP/revenue-recognition and § 3.06 ordinary-course (marketing cuts) theories, which satisfy the relaxed Rule 9(b) standard for contractual representations. The Court did not address the unpleaded § 3.03 theory (fn. 60) or the unchallenged unjust enrichment counterclaim (Count II) (fn. 4). The motion was denied on plaintiffs' Note claim: the Note and Merger Agreement are interrelated, success on the counterclaims may reduce or eliminate the amount owed, and damages, an essential element of the breach claim, cannot yet be determined given disputed material facts.",
+        "key_facts_and_concessions": [
+          "Infinite Reality issued the $22,162,652.40 Note as merger consideration (maturity April 14, 2025) and did not pay it. The named plaintiffs hold more than 50% of the Note interests and are authorized under Note § 7(b) to enforce it after a default.",
+          "The Note was attached as Exhibit C to the Merger Agreement, which identifies the Note as the merger consideration, and the Note expressly references the Merger Agreement.",
+          "The existence of Obsess' $1.5 million Bank loan was disclosed. Infinite Reality alleges that the loan's change-of-control consent term was not disclosed and that within days of Closing the Bank noticed a default, accelerated the debt and froze Obsess' accounts. There is no allegation that the Bank could have blocked the merger or that Obsess was in default when the Merger Agreement was signed.",
+          "At oral argument, Infinite Reality's new counsel acknowledged that the loan-default allegations should have been asserted under § 3.03 (conflict/default/acceleration representation). The Court did not address that theory because the counterclaim did not plead it (fn. 60).",
+          "Section 3.08 represented there were \"no indemnification agreements\" except as set forth on Section 4.06 of the Disclosure Schedule, which lists seven D&O indemnity agreements. After the merger, Disney asserted an indemnification claim under its Software as a Service Agreement with Obsess relating to a 2023 patent infringement claim.",
+          "Schedule 3.18 disclosed Obsess' customer contract with Walt Disney Records only as an affiliated transaction, without its terms (fn. 62).",
+          "Singh, Obsess' former CEO and sell-side negotiator, executed the Merger Agreement and an Officer Certificate certifying the truth of Obsess' representations. The fraud counterclaim (Count I) is asserted against Singh.",
+          "Plaintiffs did not challenge the unjust enrichment counterclaim (Count II), so the Court did not address it (fn. 4)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Buyers pleading fraud over an undisclosed change-of-control consent requirement should anchor the claim in a representation that covers defaults or acceleration triggered by consummation (Infinite Reality's counsel conceded § 3.03 was the right vehicle but never pled it), not in corporate-authority or as-of-signing no-default representations. Noteholders whose note is the merger consideration should expect early judgment on the note to be denied while a well-pled fraud counterclaim on the merger agreement could reduce or eliminate the amount owed.",
+        "standard_of_review": "Super. Ct. Civ. R. 12(c), described as almost identical to Rule 12(b)(6): the Court accepts well-pleaded facts as true, draws reasonable inferences for the non-movant, and grants judgment only where no material issue of fact exists and the movant is entitled to judgment as a matter of law. Fraud must be pled with particularity under Rule 9(b), a standard relaxed where the alleged misrepresentations are in a written contract. Unambiguous contract interpretation is a question of law."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404120"
+    },
+    {
+      "case_id": "de-404180",
+      "court": "superior",
+      "date": "2026-11-30",
+      "docket": "N23C-07-132 EMD CCLD",
+      "judge": "Davis P.J.",
+      "name": "USP Maryland, Inc. v. Raley",
+      "ny_date": "2026-11-30",
+      "ny_processed_at": "2026-11-30T19:04:16-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "USP's claim for about $1,001,000 in compensatory fraud damages for overpayment: rejected. Neither benefit-of-the-bargain nor out-of-pocket damages can be calculated without a value for the 2.3 units USP received and retains.",
+          "USP's alternative contract-theory damages: rejected for the same reason. Without a valuation of the 2.3 units, the Court cannot compute expectation damages.",
+          "USP's request for $1,000,000 in punitive damages: not adopted in that amount. The Court awarded $361,067 (half the $722,134 USP paid) plus one-third of fees and expenses."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Jardel Co., Inc. v. Hughes, 523 A.2d 518 (Del. 1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Compensatory damages aim at just and full compensation. Punitive damages serve to punish and deter, rest on grounds other than making the plaintiff whole, and require outrageous conduct, evil motive or reckless indifference, not mere negligence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wilhelm v. Ryan, 903 A.2d 745 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A criminal conviction does not bar a civil punitive damages claim, but the defendant may offer it to mitigate the award.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Standard Distributing Co. v. NKS Distributors, Inc., 1996 WL 944898 (Del. Super. Jan. 3, 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Nominal or trifling compensatory damages and substantial punitive damages in the same verdict are not necessarily inconsistent. Proportion is weighed in the context of the particular case.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ivize of Milwaukee, LLC v. Complex Litigation Support, LLC, 2009 WL 1111179 (Del. Ch. Mar. 16, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Nominal damages are available on a proven breach of contract claim.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Palmer v. Moffat, 2004 WL 397051 (Del. Super. Feb. 27, 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Nominal damages are available in a breach of contract action even when actual damages cannot be demonstrated.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LCT Capital, LLC v. NGL Energy Partners LP, 249 A.3d 77 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware recognizes two measures of fraud damages: benefit-of-the-bargain and out-of-pocket.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stephenson v. Capano Dev., Inc., 462 A.2d 1069 (Del. 1983)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Benefit-of-the-bargain damages equal the difference between the actual value of the transaction and the value represented.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Harman v. Masoneilan Int'l, Inc., 442 A.2d 487 (Del. 1982)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Out-of-pocket damages equal the difference between what plaintiff paid and the actual value of what was fraudulently represented.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Duncan v. Theratx, Inc., 775 A.2d 1019 (Del. 2001)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contract expectation damages are the amount that puts the promisee where it would have been had the contract been performed.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lee-Scott v. Shute, 2017 WL 1201158 (Del. Com. Pl. Jan. 30, 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contract damages must be proven with reasonable certainty, and uncertain, contingent, conjectural or speculative damages are not recoverable.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Maverick Therapeutics, Inc. v. Harpoon Therapeutics, Inc., 2021 WL 1592473 (Del. Ch. Apr. 23, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The plaintiff bears the burden of proving damages by a preponderance of the evidence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Interim Healthcare, Inc. v. Spherion Corp., 884 A.2d 513 (Del. Super. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of a breach of contract claim.",
+            "role": "background"
+          },
+          {
+            "authority": "E.I. DuPont de Nemours and Co. v. Pressman, 679 A.2d 436 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A party harmed by breach is placed where it would have been had the contract been performed.",
+            "role": "background"
+          },
+          {
+            "authority": "Winner Acceptance Corp. v. Return on Capital Corp., 2008 WL 5352063 (Del. Ch.)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of fraud and the definition of materiality.",
+            "role": "background"
+          },
+          {
+            "authority": "Marcus v. Fink, 1993 WL 141864 (Del. Super. Apr. 21, 1993)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Standard Distributing on nominal versus punitive damages.",
+            "role": "background"
+          },
+          {
+            "authority": "Restatement (Second) of Torts § 908 cmt. c (1979)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Cited through Standard Distributing on the proportionality of punitive to actual damages.",
+            "role": "background"
+          },
+          {
+            "authority": "Superior Court Civil Pattern Jury Instructions 23.9, 4.1, 4.2",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Credibility factors, the preponderance standard, and the rule on equally balanced evidence.",
+            "role": "background"
+          },
+          {
+            "authority": "D.R.E. 611",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The Court allowed examination of each witness in both parties' cases-in-chief.",
+            "role": "background"
+          },
+          {
+            "authority": "MIPA §§ 3.8(d), 3.25, 8.1, 8.2(c)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Legal/regulatory compliance and licensure representations, their three-year survival, and the indemnification cap at the purchase price paid to each Seller Party.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "USP Maryland, Inc. sued Thomas Raley in the CCLD for fraud and breach of contract after he sold it 2.3 HHSC membership units under a MIPA while concealing a pending federal plea agreement on healthcare kickback and wire fraud charges. Liability was resolved on partial summary judgment, and a two-day bench trial addressed only damages. President Judge Davis held USP failed to prove compensatory damages with reasonable certainty because it never valued the units it acquired and retains, and awarded $1 in nominal damages per count. The Court nonetheless awarded $361,067 in punitive damages plus one-third of USP's fees and expenses, treating Mr. Raley's criminal punishment as mitigating but not foreclosing punitive relief.",
+        "citation_check": {
+          "not_checked": 3,
+          "not_found": 0,
+          "verified": 16
+        },
+        "core_legal_issue": "After summary judgment fixed Mr. Raley's liability for fraud (Count I) and breach of contract (Count II) based on knowingly false MIPA and Eligibility Affirmation Statement representations concealing his pending federal healthcare kickback/wire fraud plea, the trial issues were twofold. First, whether USP proved compensatory damages with reasonable certainty when its overpayment theory never valued the 2.3 HHSC membership units it bought and still retains. Second, whether punitive damages could be awarded alongside nominal damages where the defendant had already been criminally punished.",
+        "coverage_note": "",
+        "disposition": "judgment for plaintiff",
+        "fact_check": {
+          "checked": 14,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "having him run the numbers at trial would likely have supported a compensatory award",
+              "evidence": "The Court notes that such evidence would have provided the value that USP actually received and retained from the 2.3 units. The Court could have then done the comparison",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court said valuation evidence would have allowed it to compare values and calculate damages, but did not say the result would have been a compensatory award.",
+              "problem": "The Court only said such evidence would have enabled a damages comparison, not that it would likely have supported an award, and Palmer said he could not do the math.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for USP: $1 in nominal damages on each of Count I and Count II, plus $361,067 in punitive damages plus one-third of USP's attorneys' fees and expenses. The Court found USP suffered damages; for example, it was denied the chance to negotiate the MIPA knowing Mr. Raley would have to surrender his units and could not contribute to HHSC's revenue. But USP failed to prove an ascertainable amount under any fraud or contract measure. Its overpayment theory ignored the value of the retained 2.3 units, which had control value, value at a minority multiple of about 3.5x, and value from the $92,145 surrender of the other 4.7 units. USP had the means to value those units and chose not to, so any award would be speculative. On punitive damages, the Court found Mr. Raley's conduct intentional, outrageous and recklessly indifferent to USP's rights, calling it the most \"obvious and egregious case of fraud\" the Court had seen. The Court found Mr. Raley likely used USP's $722,134 in his criminal case and restitution. Weighing his criminal punishment as satisfying the penal aims \"in some measure,\" the Court still held it \"must award\" punitive damages. It set the amount at half of the $722,134 and limited fees to one-third given Mr. Raley's present financial condition and USP's failure to prove damages (fn. 130). USP must file an affidavit with supporting documentation on fees and expenses within 30 days. The opinion does not resolve the indemnification-cap issue USP had presented (fn. 104).",
+        "key_facts_and_concessions": [
+          "Liability on fraud and breach of contract was established by the Court's March 17, 2025 bench ruling on USP's partial summary judgment motion; damages were reserved for trial.",
+          "USP's compensatory claim (about $1,001,000) rested on its overpayment from including Mr. Raley's contribution to HHSC's EBITDA in the 8.5x trailing-twelve-month EBITDA purchase price formula. USP did not focus on breach of contract damages at trial or post-trial.",
+          "USP never introduced evidence of the value of the 2.3 units it bought from Mr. Raley for $722,134 and still retains.",
+          "Mr. Palmer (USP's Chief Investment Officer) testified he knew how to value the 2.3 units at closing (\"take the adjusted EBITDA, that enterprise value times the 2.3 percent\") but \"can't do the math in my head.\" The Court found USP had the information and chose not to introduce it.",
+          "Mr. Palmer testified that the 2.3 units had control value and that the 8.5x multiple is a control premium. In his words, a minority sale would carry a much lower multiple, \"like at three and-a-half times.\"",
+          "Mr. Raley's remaining 4.7 units were surrendered to HHSC for $92,145 under the Amended and Restated Operating Agreement formula. The Court found USP, \"essentially a 60% owner of HHSC,\" benefitted from this low-price surrender.",
+          "Mr. Raley executed a Plea Agreement on July 19, 2021 and submitted it on November 19, 2021, before the December 29, 2021 simultaneous sign-and-close of the MIPA. At trial he admitted he \"lied\" and \"committed fraud\" in the MIPA, and that he made the representations to receive the $722,134.",
+          "Mr. Raley was sentenced to three years and served one year. He paid $3.1 to $3.2 million in restitution, of which $400,000 to $500,000 was for Medicare, Tricare and Medicaid overcharges and the balance was fines, penalties and punitive damages; he lost all nine medical licenses."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A buyer that keeps the asset and seeks overpayment damages for fraud or breach must put a value on what it received and retained; otherwise neither benefit-of-the-bargain, out-of-pocket nor expectation damages can be computed. Here, USP's own witness had the valuation formula, and having him run the numbers at trial would likely have supported a compensatory award. Where fraud is egregious, Standard Distributing and Wilhelm allow substantial punitive damages on a nominal-damages record even after criminal punishment.",
+        "standard_of_review": "Bench trial on damages only. USP bore the burden of proving damages by a preponderance of the evidence, and contract and fraud damages had to be proven with reasonable certainty rather than by speculation. Punitive damages required conduct that was \"outrageous,\" with \"evil motive\" or \"reckless indifference to the rights of others\" (Jardel)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404180"
+    }
+  ],
+  "ny_date": "2026-11-30"
 }

@@ -1642,13 +1642,125 @@
       "name": "Public School Teachers' Pension and Retirement Fund of Chicago v. Super Micro Computer, Inc.",
       "processed_at": "2026-11-25T15:28:18-05:00",
       "status": "skipped_old"
+    },
+    "de-403980": {
+      "date": "2026-11-25",
+      "docket": "317, 2026",
+      "name": "IMO the Petition of Donald Schiavello for a Writ of Mandamus",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "skipped_old"
+    },
+    "de-403990": {
+      "date": "2026-11-25",
+      "docket": "180, 2026",
+      "name": "Fletcher, Doreen vs. Christiana Care",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "skipped_old"
+    },
+    "de-404000": {
+      "court": "supreme",
+      "docket": "42, 2026",
+      "name": "Murphy v. State",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404030": {
+      "date": "2026-11-25",
+      "docket": "C.A. No. 2025-1067-JTL",
+      "name": "In re R1 RCM Inc. Merger Litigation",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "skipped_old"
+    },
+    "de-404050": {
+      "court": "supreme",
+      "docket": "456, 2026",
+      "name": "Eric Bischoff v. Robert S. Martin, et al.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404060": {
+      "court": "supreme",
+      "docket": "65, 2026",
+      "name": "Garcia-Vincente v. State",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404090": {
+      "court": "supreme",
+      "docket": "64, 2026",
+      "name": "Dr. David M. Goldenberg v. Immunomedics, Inc.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404110": {
+      "court": "supreme",
+      "docket": "21, 2026",
+      "name": "Lauer v. State",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404120": {
+      "court": "superior",
+      "docket": "N25C-06-034 KMM CCLD",
+      "name": "JCDP-6 AI LLC, JCDP-6 QP LLC, VR Fund, L.P., and Neha Singh v. Infinite Reality, Inc.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404130": {
+      "court": "supreme",
+      "docket": "27, 2026",
+      "name": "Rodriguez v. State",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404140": {
+      "court": "chancery",
+      "docket": "2026-0727-LWW",
+      "name": "Ling Chai, et al. v. Lincoln Frank, John Cook and Jenzabar, Inc.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404150": {
+      "court": "superior",
+      "docket": "N26C-03-371 SPL",
+      "name": "Taneasha Ratchford v. Ken Brown State Farm Agency",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404160": {
+      "court": "superior",
+      "docket": "K26C-01-003 NEP",
+      "name": "Marquisa Edmond v. Bayhealth Medical Center INC. d/b/a Bayhealth Hospital et al.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404170": {
+      "court": "chancery",
+      "docket": "2025-1439-KMM KMM",
+      "name": "Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404180": {
+      "court": "superior",
+      "docket": "N23C-07-132 EMD CCLD",
+      "name": "USP Maryland, Inc. v. Raley",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "ok"
+    },
+    "de-404190": {
+      "court": "superior",
+      "docket": "N19C-10-273 KMM",
+      "name": "Hichez v. Delmarva Power & Light Company, et al.",
+      "processed_at": "2026-11-30T19:04:16-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-11-25T15:28:18-05:00",
+  "last_checked_ny": "2026-11-30T19:04:16-05:00",
   "page_hashes": {
-    "chancery": "40cdfd74bebad266198debdedf17d5b1ee5a4f629e784d0f13a3df9a124ee77d",
-    "superior": "b3393cb577b3081513520879590241d0402aa783a45fc11847b5468974cb0c1f",
-    "supreme": "a5ef8904b0b359c4c90b4a413c924b07f09841781d6f36d8842fc27484744eaf"
+    "chancery": "a9ae7c49fdc3140de4ccae649a1aa82e8ea8b3d7e6b04927aab70f6b6e3a62ef",
+    "superior": "7a3383403756fa14428ca17e71027e33e22c9b97c24d455e57e1fcd12d8f2000",
+    "supreme": "f178b945ba2f9ee30b455dee6213a806665430c317eaa278ab2bafb034939461"
   }
 }
