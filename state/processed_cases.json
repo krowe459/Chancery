@@ -1664,12 +1664,33 @@
       "processed_at": "2026-11-30T19:04:16-05:00",
       "status": "out_of_scope"
     },
+    "de-404010": {
+      "court": "supreme",
+      "docket": "319, 2026",
+      "name": "Bradley v. State",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404020": {
+      "court": "supreme",
+      "docket": "514, 2025",
+      "name": "Staats v. State",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
+    },
     "de-404030": {
       "date": "2026-11-25",
       "docket": "C.A. No. 2025-1067-JTL",
       "name": "In re R1 RCM Inc. Merger Litigation",
       "processed_at": "2026-11-30T19:04:16-05:00",
       "status": "skipped_old"
+    },
+    "de-404040": {
+      "court": "supreme",
+      "docket": "292, 2026",
+      "name": "Taylor v. State",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
     },
     "de-404050": {
       "court": "supreme",
@@ -1685,12 +1706,33 @@
       "processed_at": "2026-11-30T19:04:16-05:00",
       "status": "out_of_scope"
     },
+    "de-404070": {
+      "court": "supreme",
+      "docket": "92, 2026",
+      "name": "Roberts, Wanda vs. Moffa Construction Company, LLC.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404080": {
+      "court": "supreme",
+      "docket": "479, 2026",
+      "name": "Anderson, Bonita vs. Belvie C. Haygood, III",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
+    },
     "de-404090": {
       "court": "supreme",
       "docket": "64, 2026",
       "name": "Dr. David M. Goldenberg v. Immunomedics, Inc.",
       "processed_at": "2026-11-30T19:04:16-05:00",
       "status": "ok"
+    },
+    "de-404100": {
+      "court": "supreme",
+      "docket": "471, 2026",
+      "name": "Tamba v. State",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
     },
     "de-404110": {
       "court": "supreme",
@@ -1754,13 +1796,69 @@
       "name": "Hichez v. Delmarva Power & Light Company, et al.",
       "processed_at": "2026-11-30T19:04:16-05:00",
       "status": "out_of_scope"
+    },
+    "de-404200": {
+      "court": "chancery",
+      "docket": "2026-0686-LWW",
+      "name": "Forian Holdings LLC (f/k/a Forian Inc.,), et al. v. Symphony Health Solutions Corporation, et al.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
+    },
+    "de-404210": {
+      "court": "chancery",
+      "docket": "2026-0657-KHL",
+      "name": "InterDigital Patent Holdings, Inc. et al. v. Walmart Inc.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
+    },
+    "de-404240": {
+      "date": "2026-11-24",
+      "docket": "N26M-09-109",
+      "name": "AEG Presents Productions LLC v. YAAF III Entertainment Holdings, LLC",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "skipped_old"
+    },
+    "de-404260": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-1137-TJF --&-- 2026-1280-TJF",
+      "name": "Delano v. Invictus Special Situations Master I, L.P., et al. & Invictus Global Management, LLC, et al. v. Invictus Special Situations I, L.P., et al",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
+    },
+    "de-404270": {
+      "court": "supreme",
+      "docket": "162, 2026",
+      "name": "Shiwpal v. State",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404280": {
+      "court": "superior",
+      "docket": "K22C-10-022 JJC",
+      "name": "DOE V. CAPITAL SCHOOL DISTRICT ET AL.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404290": {
+      "court": "chancery",
+      "docket": "2023-0050-SKR SKR",
+      "name": "Flagler Holdings VI Beta, Inc., et al. vs. Airline Accommodations Solutions, LLC, et al.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
+    },
+    "de-404300": {
+      "court": "superior",
+      "docket": "N25C-10-327 KMM",
+      "name": "Adage Investment Partners, LLC v. Bounce AI, Inc.",
+      "processed_at": "2026-12-02T03:59:56-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-11-30T19:04:16-05:00",
+  "last_checked_ny": "2026-12-02T03:59:56-05:00",
   "page_hashes": {
-    "chancery": "a9ae7c49fdc3140de4ccae649a1aa82e8ea8b3d7e6b04927aab70f6b6e3a62ef",
-    "superior": "7a3383403756fa14428ca17e71027e33e22c9b97c24d455e57e1fcd12d8f2000",
-    "supreme": "f178b945ba2f9ee30b455dee6213a806665430c317eaa278ab2bafb034939461"
+    "chancery": "32e009e17fc3ce1a1cb4c8deebbe8f710e1061c79ec580abab6f7971166026b7",
+    "superior": "523b5a876a28ba3ef1816e2ce15c5c302705d855d28227e9531736d90d021d51",
+    "supreme": "889fd8353928ddbf945e0033bbb5d3e6dcff8ac4994acf8d0c8b4d61d983a183"
   }
 }
