@@ -1811,12 +1811,33 @@
       "processed_at": "2026-12-02T03:59:56-05:00",
       "status": "ok"
     },
+    "de-404220": {
+      "court": "supreme",
+      "docket": "165, 2026",
+      "name": "Smith, Simon vs. Marissa Fisher",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404230": {
+      "court": "supreme",
+      "docket": "263, 2026",
+      "name": "Matthews, Porter vs. Marie Hughes",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "out_of_scope"
+    },
     "de-404240": {
       "date": "2026-11-24",
       "docket": "N26M-09-109",
       "name": "AEG Presents Productions LLC v. YAAF III Entertainment Holdings, LLC",
       "processed_at": "2026-12-02T03:59:56-05:00",
       "status": "skipped_old"
+    },
+    "de-404250": {
+      "court": "supreme",
+      "docket": "240, 2026",
+      "name": "LaBarge v. State",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "out_of_scope"
     },
     "de-404260": {
       "court": "chancery",
@@ -1852,13 +1873,48 @@
       "name": "Adage Investment Partners, LLC v. Bounce AI, Inc.",
       "processed_at": "2026-12-02T03:59:56-05:00",
       "status": "ok"
+    },
+    "de-404310": {
+      "court": "superior",
+      "docket": "N24C-09-104 PAW CCLD",
+      "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "ok"
+    },
+    "de-404320": {
+      "court": "supreme",
+      "docket": "520, 2025",
+      "name": "Order",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404330": {
+      "court": "superior",
+      "docket": "N26C-08-289 FJJ",
+      "name": "King, et al. v. Pabin Ventures, LLC, et al",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404340": {
+      "date": "2026-11-20",
+      "docket": "N19C-11-248 PAW CCLD",
+      "name": "State ex rel. Wittenbraker v. Occidental Petroleum Corp., et al.",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "skipped_old"
+    },
+    "de-404350": {
+      "date": "2026-11-30",
+      "docket": "N24C-02-149 DJB",
+      "name": "Palmer v. Advanced Solar Heating & Cooling of Maryland, Inc.",
+      "processed_at": "2026-12-03T08:21:27-05:00",
+      "status": "skipped_old"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-02T03:59:56-05:00",
+  "last_checked_ny": "2026-12-03T08:21:27-05:00",
   "page_hashes": {
     "chancery": "32e009e17fc3ce1a1cb4c8deebbe8f710e1061c79ec580abab6f7971166026b7",
-    "superior": "523b5a876a28ba3ef1816e2ce15c5c302705d855d28227e9531736d90d021d51",
-    "supreme": "889fd8353928ddbf945e0033bbb5d3e6dcff8ac4994acf8d0c8b4d61d983a183"
+    "superior": "0e7888c59d7f9ad2b897431a0c571d5d7c995abf928bddc3a9eadfe75d437f28",
+    "supreme": "ff28ff4968776a82754d7d24748d67b78e34b964dbed0ab69a614c113bbcc4a1"
   }
 }

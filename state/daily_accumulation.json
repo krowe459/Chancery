@@ -2118,6 +2118,203 @@
         "standard_of_review": "Rule 59(e) reargument. The movant bears a \"heavy burden\" to show the Court overlooked controlling precedent or legal principles, or misapprehended the law or facts in a way that would have changed the outcome. Reargument is not for new arguments or rehashing old ones and, absent extraordinary circumstances, re-examines only the record at the time of decision. A movant relying on newly discovered evidence must show the evidence came to its knowledge after the motion and could not, with reasonable diligence, have been discovered in time for it."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404300"
+    },
+    {
+      "case_id": "de-404310",
+      "court": "superior",
+      "date": "2026-12-02",
+      "docket": "N24C-09-104 PAW CCLD",
+      "judge": "Winston J.",
+      "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
+      "ny_date": "2026-12-03",
+      "ny_processed_at": "2026-12-03T08:21:27-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Defendants' argument that damages \"remain contingent\" until the Project is sold and distributions are determined under §§ 2.12(f)-(g): rejected. By their terms those provisions reduce the amount due only for distributions received before repayment, payment in full is now due, and no distributions have been received or owed.",
+          "Defendants' reading that the Note would be repaid from the Project itself rather than by Aspen Construction: rejected. It would make the \"mandatory\" payments optional until sale and would excuse payment even on December 31, 2026, rendering the mandatory-payment and Maturity Date provisions illusory.",
+          "Defendants' \"double-recovery windfall\" argument: rejected. The parties contracted for acceleration, and Defendants did not argue it is void or against public policy. Any second recovery reflects returns on two separate investments: the loan funds and Investor's earlier Project capital.",
+          "Defendants' request that the judgment include language allowing the amount owed to be reduced by future Project distributions: denied, because repayment is now due in full and would not create a double recovery (fn. 118).",
+          "Defendants' passing request that the judgment against Henry allow reduction for \"swept proceeds\": denied as not meaningfully developed and unsupported by evidence that any swept proceeds were recovered or repaid.",
+          "Defendants' reliance on SIGA Technologies and Paul: distinguished, because those cases concerned future profits and future employment benefits, whereas these damages are principal and interest on money loaned (fn. 94).",
+          "Plaintiff's admissibility objections to the Henry Aug. 24, 2026 Declaration ¶¶ 7, 11: not ruled on, because admitting the testimony would not change the outcome (fns. 59, 97)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "In re Dura Medic Hldgs., Inc. Consol. Litig., 333 A.3d 227 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The parties' agreement on a remedy is sufficient, standing alone, to award it; expectation damages are measured by the parties' reasonable expectations.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "L-5 Healthcare P'rs, LLC v. Alphatec Hldgs., Inc., 2024 WL 3888696 (Del. Ch. Aug. 21, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware favors enforcing remedies sophisticated parties specify, absent a strong public policy showing that outweighs freedom of contract.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "U.S. Sav. Bank of Newark, N.J. v. Continental Arms, Inc., 338 A.2d 579 (Del. Super. 1975)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Acceleration clauses are uniformly enforced, and the lender's election to accelerate brings the note to maturity.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Shen v. Li, 2023 WL 2053185 (Del. Super. Feb. 16, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A promissory note is an absolute and unconditional promise to pay a sum certain at a specified time.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Osborn ex rel. Osborn v. Kemp, 991 A.2d 1153 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contract will not be read to render a provision meaningless or illusory.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sunline Comm. Carriers, Inc. v. CITGO Petroleum Corp., 206 A.3d 836 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Interpretation starts with the text, read as a whole, avoiding surplusage; extrinsic evidence is used only if the text is ambiguous.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lorillard Tobacco Co. v. Am. Legacy Found., 903 A.2d 728 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Clear and unambiguous terms are given their plain meaning, as a reasonable person in the parties' position would understand them.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "White Marble LLC v. Chen, 2025 WL 4636558 (Del. Ch. Oct. 31, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "All writings that are part of the same transaction are interpreted together, so the Note and LLC Agreement Second Amendment are read together.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Chi. Bridge & Iron Co. N.V. v. Westinghouse Elec. Co. LLC, 166 A.3d 912 (Del. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contract is read in full and situated in the parties' commercial context.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Adage Inv. P'rs, LLC v. Bounce AI, Inc., 2026 WL 2583139 (Del. Super. Aug. 27, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited \"cf.\" for the rule that a party may not refuse to perform after a material breach while retaining the contract's benefits; the defaulting borrower cannot keep the benefit of a potential reduction.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Smart Sand, Inc. v. US Well Servs. LLC, 2021 WL 2400780 (Del. Super. June 1, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rejected a windfall argument where the contract contained a valid liquidated damages provision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Princess Hotels, Int'l Inc. v. Del. State Bar Ass'n, 1997 WL 817853 (Del. Super. Oct. 29, 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An agreed remedy is enforced where the defendant does not attempt to show it is invalid.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "SIGA Techs., Inc. v. PharmAthene, Inc., 132 A.3d 1108 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Expectation damages cannot be speculative; distinguished as a lost-future-profits case.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Paul v. Deloitte & Touche, LLP, 974 A.2d 140 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Expectation damages should not be a windfall; distinguished as a future-employment-benefits case.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "S'holder Representative Servs. LLC v. Alexion Pharms., Inc., 341 A.3d 513 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fact of damage must be proven to a reasonable certainty, with an estimate of the amount.",
+            "role": "background"
+          },
+          {
+            "authority": "Buck v. Viking Hldg. Mgmt. Co. LLC, 2024 WL 4352368 (Del. Super. Sept. 30, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The plaintiff bears the burden on the elements of breach of contract.",
+            "role": "background"
+          },
+          {
+            "authority": "Jiggy Puzzles, LLC v. Steelhead Acquisition EE, Inc., 2026 WL 465112 (Del. Super. Feb. 18, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of a breach of contract claim.",
+            "role": "background"
+          },
+          {
+            "authority": "Genencor Int'l, Inc. v. Novo Nordisk A/S, 766 A.2d 8 (Del. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Remedy must be faithful to the bargain, which requires determining the parties' intent.",
+            "role": "background"
+          },
+          {
+            "authority": "In re BankAtlantic Bancorp, Inc. Litig., 39 A.3d 824 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Acceleration is among the remedies available following an Event of Default.",
+            "role": "background"
+          },
+          {
+            "authority": "11 Am. Jur. 2d Bills & Notes §§ 162, 164",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Note debt is due at maturity; acceleration accelerates the note's maturity.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Amstar-Aspen 1, LLC sued the general contractor Aspen Topco II Construction, LLC on a $6.6 million promissory note, and sued guarantors Aspen Topco II, LLC and Greg Henry, after Aspen Construction missed a $1.8 million mandatory payment and Plaintiff accelerated. Liability was conceded at summary judgment, and the parties tried damages on a paper record. The CCLD held that provisions reducing the Note balance by Investor's receipt of LLC distributions did not make damages contingent, because no distributions had been made and the Note's mandatory-payment and Maturity Date terms would otherwise be illusory. Enforcing the agreed acceleration remedy was not a double-recovery windfall, and judgment was entered for the full balance against Aspen Construction and Aspen Topco II and for the capped amount against Henry.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 19
+        },
+        "core_legal_issue": "Whether, after the borrower's admitted default on a mandatory partial payment and the lender's acceleration of a promissory note, the lender's damages are rendered contingent or a potential double-recovery windfall by LLC Agreement Second Amendment §§ 2.12(f)-(g), which reduce the amount due on the Note (or deem it repaid) by distributions the Investor may receive from future sale of the Project.",
+        "coverage_note": "",
+        "disposition": "judgment for plaintiff",
+        "fact_check": {
+          "checked": 18,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for Plaintiff on all counts. Following Aspen Construction's admitted Event of Default and Plaintiff's acceleration, the Maturity Date became September 5, 2024, and the full balance plus Default Rate interest became due. Plaintiff's unchallenged calculation proved damages with certainty. Read together with the Note, LLC Agreement Second Amendment §§ 2.12(f)-(g) reduce the amount due only by distributions received before repayment, and none have been received or owed. Defendants' contrary reading would make the mandatory payments and the December 31, 2026 outside Maturity Date illusory. Enforcing the agreed acceleration remedy is not a windfall: Defendants did not challenge its enforceability, and any later Project distributions would be returns on Investor's separate investments. Having defaulted, Aspen Construction cannot retain the benefit of a potential reduction. Judgment was entered against Aspen Construction (Count I) and Aspen Topco II (Count II) for $7,128,139.09, plus interest accruing after July 27, 2026, and reasonable costs and expenses in an amount to be determined. Judgment against Henry (Count III) was entered for $1,800,990.22, limited by the Henry Guaranty's Liability Cap. The judgment contains no future-distribution or swept-proceeds reduction language. Fees and expenses are recoverable under Note § 10(f) and Guaranties § 1(a) as unopposed, and the parties must confer and propose a schedule for submissions on the amount.",
+        "key_facts_and_concessions": [
+          "Defendants conceded liability; in April 2026 the Court granted Plaintiff summary judgment on liability but denied it on damages as premature because the record was undeveloped on whether distributions to Investor had reduced or eliminated the amount due on the Note.",
+          "Aspen Construction did not make the $1,800,990.22 \"mandatory payment of Principal Amount\" due August 31, 2024, either on that date or within two business days, which was an Event of Default under Note § 5(a)(i). Plaintiff sent a Notice of Acceleration on September 5, 2024 and elected the Default Rate.",
+          "After discovery, the undisputed evidence showed that Amstar-Aspen has made no distributions under LLC Agreement § 4.1, Investor has received none, and no calculations show that Investor is entitled to any, whether Breckenridge or Investor was Manager.",
+          "Defendants did not challenge Plaintiff's affidavit-supported damages calculation of $7,128,139.09 through July 27, 2026, with Default Rate interest accruing at $1,607.17 daily, or any of its inputs.",
+          "The Note's Maturity Date is \"the earlier of (i) the sale of the Project . . . and (ii) December 31, 2026\"; the Second through Fifth Note Amendments added pre-maturity mandatory payments due August 31, 2024 and August 31, 2025.",
+          "The Project has not sold. Plaintiff declined offers of $68 million and $67.5 million, and appraisals range from $65 million to $83 million.",
+          "Investor funded the loan through Shortfall Contributions to Plaintiff. Henry is Manager of Breckenridge, which was Amstar-Aspen's Manager until August 2025, and President of both Aspen Construction and Aspen Topco II.",
+          "The Henry Guaranty caps Henry's liability \"hereunder and under the Note\" at $1,800,990.22; the Aspen Topco II Guaranty has no cap. Defendants raised no opposition to Plaintiff's request for fees and expenses under the Note and Guaranties."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A borrower that defaults on a note whose balance can be reduced by later project distributions cannot delay judgment on the possibility of future returns once the lender accelerates. Defendants seeking such an offset should develop evidence of distributions actually received before repayment, or attack the acceleration clause's enforceability, rather than rely on contingency or windfall arguments. Guarantors seeking cap reductions (here, for \"swept proceeds\") must brief the point and prove that the triggering recovery or repayment occurred.",
+        "standard_of_review": "Trial on a stipulated paper record limited to damages, liability having been conceded and resolved at summary judgment. Plaintiff bore the burden to prove the fact of damage to a reasonable certainty and an estimate of the amount; facts found by a preponderance of the evidence (fn. 1). Unambiguous contract terms given their plain meaning, read as a whole."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404310"
     }
   ],
   "ny_date": "2026-11-30"
