@@ -1908,13 +1908,48 @@
       "name": "Palmer v. Advanced Solar Heating & Cooling of Maryland, Inc.",
       "processed_at": "2026-12-03T08:21:27-05:00",
       "status": "skipped_old"
+    },
+    "de-404360": {
+      "court": "supreme",
+      "docket": "179, 2026",
+      "name": "Nautic Partners IX, L.P. vs. Enhabit, Inc.",
+      "processed_at": "2026-12-03T20:02:39-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404370": {
+      "court": "superior",
+      "docket": "9610003447, 9510020272",
+      "name": "State v. Eric Witherspoon",
+      "processed_at": "2026-12-03T20:02:39-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404380": {
+      "court": "chancery",
+      "docket": "C.A.2022-1179-CDW--&-- 2023-0040-CDW",
+      "name": "Charlie Javice v. JPMorgan Chase Bank, N.A., JPMorgan Chase & Co., and TAPD, LLC and Olivier Amar v. JPMorgan Chasebank, N.A., et al.",
+      "processed_at": "2026-12-03T20:02:39-05:00",
+      "status": "ok"
+    },
+    "de-404390": {
+      "court": "superior",
+      "docket": "2304010300",
+      "name": "State v. Vega",
+      "processed_at": "2026-12-03T20:02:39-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404410": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-1271-DG",
+      "name": "Soniza, LP v. Bateleur Catalyst, LLC, et al.",
+      "processed_at": "2026-12-03T20:02:39-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-03T08:21:27-05:00",
+  "last_checked_ny": "2026-12-03T20:02:39-05:00",
   "page_hashes": {
-    "chancery": "32e009e17fc3ce1a1cb4c8deebbe8f710e1061c79ec580abab6f7971166026b7",
-    "superior": "0e7888c59d7f9ad2b897431a0c571d5d7c995abf928bddc3a9eadfe75d437f28",
-    "supreme": "ff28ff4968776a82754d7d24748d67b78e34b964dbed0ab69a614c113bbcc4a1"
+    "chancery": "e4c06c8be96293f0b142a0c7738ad48a83f272b0d08137c2984ae8a6b2c8fcf2",
+    "superior": "947a113285e5dbb8a8f1d8a60f088be1353c26158900bad2cb1b9ee2746f801e",
+    "supreme": "9814d102a4b57923afa0f3884989f901ddfc7216ea309043d1b281ff31e38644"
   }
 }

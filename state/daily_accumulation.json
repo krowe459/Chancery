@@ -2315,6 +2315,465 @@
         "standard_of_review": "Trial on a stipulated paper record limited to damages, liability having been conceded and resolved at summary judgment. Plaintiff bore the burden to prove the fact of damage to a reasonable certainty and an estimate of the amount; facts found by a preponderance of the evidence (fn. 1). Unambiguous contract terms given their plain meaning, read as a whole."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404310"
+    },
+    {
+      "case_id": "de-404380",
+      "court": "chancery",
+      "date": "2026-12-03",
+      "docket": "C.A.2022-1179-CDW--&-- 2023-0040-CDW",
+      "judge": "Wright M.",
+      "name": "Charlie Javice v. JPMorgan Chase Bank, N.A., JPMorgan Chase & Co., and TAPD, LLC and Olivier Amar v. JPMorgan Chasebank, N.A., et al.",
+      "ny_date": "2026-12-03",
+      "ny_processed_at": "2026-12-03T20:02:39-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "JPMorgan's argument that posting a bond is dispositive under amended Ct. Ch. R. 62(b): rejected. Rule 62(b) covers money judgments, and a \"judgment\" under Rule 54(a) is an order from which an appeal lies. The July 2 Report and Implementing Orders are not appealable as of right. Fn. 35 adds that this remains true even if a constitutional judge adopts them on exceptions.",
+          "JPMorgan's fair-ground argument that the July 2 Report forecloses reasonableness review whenever counsel certifies fees, creating a \"blank check\": rejected as a mischaracterization. The Report applied settled law and found JPMorgan had not shown the fees were so unmistakably unreasonable or clearly abusive that the certifications were made in bad faith.",
+          "JPMorgan's irreparable-harm argument based on plaintiffs' inability to repay: rejected. Delaware law permits but does not require security for advancement, and Frank's bylaws chose not to require it, so the risk was accepted by drafting choice.",
+          "JPMorgan's argument that plaintiffs suffer no harm from a stay because they have been advanced in full apart from one untimely expense and the Report does not concern appellate work: rejected. Advancement is time-sensitive, plaintiffs have been harmed even though counsel absorbed the delay, and part of the amounts is owed to appellate counsel.",
+          "Plaintiffs' argument that Delaware's public policy favoring prompt advancement weighs the fourth factor against a stay: acknowledged but outweighed. The public interest in having a constitutional judge resolve the enforceability of pre-adoption Magistrate rulings favored a stay.",
+          "Javice's and Amar's proposed contempt per diem fines ($137,500/day and $157,960.91/day, accruing during further review): excluded because enforcement is stayed.",
+          "JPMorgan's proposed language automatically lifting the stay of exceptions if its motions were denied in whole or part: declined, because the Court instead set a schedule for a motion to lift the stay.",
+          "Javice's proposed prejudgment interest table: omitted as incomplete and out of date, since interest runs through entry of the Implementing Order.",
+          "Amar's request to fix prejudgment interest at $1,308,637.35 through July 30, 2026: rejected. The record lacks what the Court needs to check the calculation (including Amar's revised spreadsheet), and the figure is incomplete. JPMorgan's meet-and-confer language was adopted instead.",
+          "Amar's unexplained request to shorten JPMorgan's payment deadline from 10 to seven days: rejected. Amar originally proposed 10 days, and Javice's order uses 10 days."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Kirpat, Inc. v. Delaware Alcoholic Beverage Control Commission, 741 A.2d 356 (Del. 1998)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Four-factor test for stays pending appeal; no factor is dispositive; the movant need only present a serious legal question raising a fair ground for litigation if the other factors strongly favor relief. Applied here to stays of Magistrate rulings.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "DiGiacobbe v. Sestak, 743 A.2d 180 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Magistrates are constitutionally prohibited from exercising judicial power; their acts have \"no force or validity whatever\" and their rulings \"have no effect until they are adopted by a judge after a 'meaningful review'\"; de novo review is required. This language creates the unresolved enforceability question.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 62(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "As amended effective June 1, 2026, permits a stay of a money judgment on bond or other security. Held inapplicable because the rulings are not judgments.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 54(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A \"judgment\" is any order from which an appeal lies.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(1)-(2)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Any Magistrate ruling is a \"Report\"; a Report that concludes the referred action is a \"Final Report.\" These roughly track interlocutory rulings and final judgments.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stevard LLC v. S-R Inves. LLC, 2026 WL 782095 (Del. Ch. Mar. 18, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An advancement claimant need not show ability to repay unless the advancement right requires it; entities can draft provisions accordingly; the right matters most when the individual lacks resources.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re TransPerfect Glob., Inc., 2023 WL 6387785 (Del. Ch. Sept. 22, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware law does not require advancement recipients to post bonds; an offer of security ignores the preference for prompt payment of advancement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Homestore, Inc. v. Tafeen, 886 A.2d 502 (Del. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Affirmed a finding that the fourth Kirpat factor favored denying a stay because further delay of advancement is inimical to State public policy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Plummer v. R.T. Vanderbilt Co., 49 A.3d 1163 (Del. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited In re Asbestos (pre-trial, non-dispositive rulings are not judicial power) alongside Lacy (judicial power is the final authority to render and enforce a judgment), showing that DiGiacobbe's reach is unclear.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Barroso v. Vasallo TV Gp. LLC, 2025 WL 3084243 (Del. Ch. Nov. 5, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fair-ground standard may be met by novel issues or unsettled areas of Delaware law.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Rosenbaum v. CytoDyn Inc., 2021 WL 4890876 (Del. Ch. Oct. 20, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Self-inflicted harm weighs against the movant on the irreparable-harm factor (cited with cf.).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Weil v. VEREIT Oper. P'ship, L.P., 2018 WL 6068436 (Del. Ch. Nov. 19, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fees-on-fees awards incentivize advancing parties not to raise objections that are not well founded.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Franklin v. State, 855 A.2d 274 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A commissioner's recommendation is \"merely precatory\" and equivalent to a Magistrate's report.",
+            "role": "background"
+          },
+          {
+            "authority": "Reybold Venture Gp. IX, LLC v. Summit Plaza Shopping Ctr., LLC, 361 A.3d 878 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A Magistrate can only make a recommendation to the court.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Asbestos Litig., 623 A.2d 546 (Del. Super. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Pre-trial, non-dispositive decisions by Masters do not employ judicial power.",
+            "role": "background"
+          },
+          {
+            "authority": "Lacy v. Green, 428 A.2d 1171 (Del. Super. 1981)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The essence of judicial power is final authority to render and enforce a judgment.",
+            "role": "background"
+          },
+          {
+            "authority": "Perryman v. Stimwave Techs. Inc., C.A. No. 2020-0079-SG (Del. Ch. Apr. 1, 2020) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Advancement is only palatable as a right \"when it's hot.\"",
+            "role": "background"
+          },
+          {
+            "authority": "Klaassen v. Allegro Dev. Corp., 2013 WL 5967028 (Del. Ch. Nov. 7, 2013); Ryan v. Gifford, 2008 WL 43699 (Del. Ch. Jan. 2, 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Kirpat applies to stays pending appeal of both final and interlocutory rulings.",
+            "role": "background"
+          },
+          {
+            "authority": "In re K-Sea Transp. P'rs L.P., 2011 WL 2410395 (Del. Ch. June 10, 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Inability to collect on a judgment can constitute irreparable harm.",
+            "role": "background"
+          },
+          {
+            "authority": "Kaung v. Cole Nat'l Corp., 884 A.2d 500 (Del. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Advancement rights are deeply rooted in Delaware public policy.",
+            "role": "background"
+          },
+          {
+            "authority": "Level 4 Yoga, LLC v. CorePower Yoga, LLC, 2022 WL 964112 (Del. Ch. Mar. 31, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fourth Kirpat factor is irrelevant where only private interests are at stake.",
+            "role": "background"
+          },
+          {
+            "authority": "Javice v. JPMorgan Chase Bank, N.A., 2023 WL 4561017 (Del. Ch. July 13, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Chancellor denied certification; Delaware policy favors turning the advancement spigot on over turning it off.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. Rs. 135-47; In re Harris FRC Corp. Merger & Appraisal Litig., 310 A.3d 1011 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Title XIV gives Magistrates broad powers to resolve assigned cases.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "In Javice's and Amar's advancement actions against JPMorgan Chase Bank, N.A., JPMorgan Chase & Co. and TAPD, LLC, Magistrate Wright addressed JPMorgan's motions to stay enforcement of the July 2, 2026 Report awarding disputed advancement fees, along with the parties' disputes over the Implementing Orders. Treating the governing standard as a question of first impression, the Court applied the Kirpat test and rejected JPMorgan's claim that a bond triggers an automatic stay under amended Rule 62(b). The first three Kirpat factors weighed against JPMorgan. The Court nonetheless granted a stay because the public interest favors having a constitutionally appointed judge decide whether, under DiGiacobbe, Magistrate rulings are enforceable before adoption, and set an expedited schedule for JPMorgan's motion to lift the stay of exceptions.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "What standard governs a motion asking a Magistrate in Chancery to stay enforcement of the Magistrate's own interlocutory ruling (a Rule 144(b)(1) \"Report\" that is not a \"Final Report\") pending review by the Chancellor or a Vice Chancellor. Applied here: whether JPMorgan was entitled to stay enforcement of the July 2 Report ordering payment of disputed advancement fees, and the Implementing Orders, either automatically by posting a bond under amended Ct. Ch. R. 62(b) or under the Kirpat four-factor test, where DiGiacobbe raises an unresolved question about whether Magistrate rulings are enforceable before a constitutional judge adopts them.",
+        "coverage_note": "",
+        "disposition": "recommended: granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "payors should press the enforceability question in their papers rather than first raising it at argument",
+              "evidence": "JPMorgan did not make this point in its papers, but raised it during the September 2 hearing.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "JPMorgan raised the enforceability question in its papers for the public-interest factor and only the fair-ground framing came at the hearing, and the stay was granted anyway.",
+              "problem": "JPMorgan did raise enforceability in its papers, only the first-factor framing came late and was a footnote, and it won the stay on the public-interest factor regardless, so this advice would not have changed the result; also, the Court said a stay would ordinarily be denied, so expecting stays is overbroad.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate granted JPMorgan's Motions and stayed enforcement of the July 2 Report and both Implementing Orders pending disposition of JPMorgan's anticipated motion(s) to lift the stay of exceptions. Kirpat governs such stays. Three factors cut against a stay: JPMorgan showed no fair ground because it mischaracterized the July 2 Report; any irreparable harm from unrecoverable advancement flowed from Frank's choice not to require security; and plaintiffs are harmed by delay. The public-interest factor nonetheless favored a stay. DiGiacobbe's language that Magistrate rulings have \"no force or validity whatever\" and \"no effect\" until adopted leaves unclear whether pre-adoption Magistrate rulings, including orders to pay more than $20 million, are enforceable, and a constitutional judge should resolve that question. The Court did not decide the enforceability question; it acknowledged that plaintiffs \"have a point\" that a literal reading would render Magistrate authority meaningless. JPMorgan's Rule 62(b) bond argument was rejected because the rulings are not appealable judgments. Schedule: JPMorgan must file any motion to lift the stay of exceptions by December 8, plaintiffs must respond within three days, and JPMorgan must reply within three days after that. Implementing Orders were entered the same day. Both omit fixed prejudgment interest figures and direct the parties to meet and confer, with prejudgment interest running through entry of the order; in Javice, any unresolved dispute goes to the court. The Javice order awards Javice fees-on-fees to the extent of her success on her Rule 88 application, under ¶ 13 of the Javice Fitracks Order and for good cause. The Amar order keeps a 10-day payment deadline. Both orders exclude contempt per diems and decline automatic lifting of the stay of exceptions. The Report states: \"This is a Report under Court of Chancery Rule 144(b)(1). It is not a Final Report under Rule 144(b)(2)\"; any party seeking to take exceptions may move to lift the stay of exceptions on the same schedule.",
+        "key_facts_and_concessions": [
+          "The July 2 Report granted Amar's application (seeking $11,328,235.54) in full and Javice's application (seeking $10,161,160.39) except $1,021,851.82 in untimely expenses. The Court described the resulting orders as requiring payment of more than $20 million in total.",
+          "JPMorgan stated it will seek to file exceptions to the July 2 Report and the Implementing Orders regardless of the stay ruling (fn. 93).",
+          "The TAPD, LLC (\"Frank\") bylaws grant advancement without requiring security, so Frank (and, through Frank, JPMorgan) accepted the risk that advanced amounts may be unrecoverable.",
+          "JPMorgan offered to post a bond in the full amount of the fees and expenses resolved by the July 2 Report.",
+          "In Orlando v. Dig. World Acquis. Corp., the enforceability of pre-adoption Magistrate rulings was briefed and argued to a Vice Chancellor, but the case settled before decision. The same Magistrate had recommended in a January 21, 2026 Addendum that exceptions be heard there to obtain a ruling on the question (fn. 90).",
+          "The Chancellor found Javice and Amar entitled to advancement on May 8, 2023 and entered Fitracks orders. The Supreme Court refused JPMorgan's interlocutory appeal, and later also refused JPMorgan's invitation in Ahmed to review the Fitracks process (fn. 47).",
+          "Plaintiffs' counsel have so far borne the impact of nonpayment; part of the July 2 Report amounts is owed to appellate counsel, who have expressed concern about continued payment.",
+          "JPMorgan argued that the enforceability question presents an \"unsettled area\" of law satisfying the fair-ground factor only at the September 2 hearing, not in its papers. The Court said the point \"arguably\" satisfies the first factor (fn. 92)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Companies that want protection against unrecoverable advancement should draft the advancement right to require security or an ability-to-repay showing; the Court held that a bylaw granting advancement without security defeats the irreparable-harm argument, and a Rule 62(b) bond will not compel a stay of a non-appealable fee ruling. Until a constitutional judge resolves DiGiacobbe's reach, advancement claimants on the Magistrate docket should expect payment orders to be stayed pending exceptions, and payors should press the enforceability question in their papers rather than first raising it at argument.",
+        "standard_of_review": "Kirpat four-factor test for stays pending appeal: (1) likelihood of success, met by a \"fair ground for litigation\"; (2) irreparable injury to the movant; (3) substantial harm to other interested parties; (4) the public interest. No factor is dispositive and all equities are balanced together. The Court treated its application to Magistrate rulings as an issue of first impression and adopted the test by analogy, since Reports and Final Reports roughly track interlocutory rulings and final judgments."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404380"
+    },
+    {
+      "case_id": "de-404410",
+      "court": "chancery",
+      "date": "2026-12-03",
+      "docket": "C.A. No. 2024-1271-DG",
+      "judge": "Gibbs M.",
+      "name": "Soniza, LP v. Bateleur Catalyst, LLC, et al.",
+      "ny_date": "2026-12-03",
+      "ny_processed_at": "2026-12-03T20:02:39-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that the Letter Agreement is void ab initio for lack of consideration because the anticipated return was speculative: rejected. On the totality of the record the Court found an implicit promise by Hassanali and forbearance by Plaintiff. Alternatively, N.Y. Gen. Oblig. Law § 5-1103 requires no consideration for a signed written modification.",
+          "Plaintiff's argument that it was fraudulently induced to sign the Letter Agreement, making the Arbitration Provision unenforceable: not decided. Under Prima Paint and Buckeye, a fraud challenge directed at the container contract rather than the arbitration clause is for the arbitrator.",
+          "Plaintiff's argument that the Catalyst Claims fall outside the Arbitration Provision because the incorporation by reference is ineffective: not decided. The broad clause plus incorporated AAA Rule R-7(a) clearly and unmistakably delegated arbitrability to the arbitrator.",
+          "Plaintiff's argument that the Letter Agreement shows no \"express manifestation of intent\" to incorporate the Arbitration Provision into the Catalyst Subscription Agreement: rejected as attacking an amendment theory Defendants do not make, rather than incorporation by reference.",
+          "Plaintiff's request that the Court interpret the Letter Agreement to decide whether it sufficiently incorporates the Catalyst Subscription Agreement: rejected as putting \"the cart before the horse,\" because that is the delegated question (fn. 107).",
+          "Defendants' request to dismiss the Catalyst Claims under Rule 12(b)(1): not adopted. The Court stayed those claims instead, to preserve the parties' \"return ticket\" if the arbitrator finds any claim non-arbitrable.",
+          "Defendants' remaining dismissal grounds were not reached (fn. 1): Rule 12(b)(6), Rule 12(b)(2) as to Tuggle, Counts XI and XII as remedies only, and laches."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Prima Paint Corp. v. Flood & Conklin Mfg. Co., 388 U.S. 395 (1967)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent a claim that fraud was directed at the arbitration clause itself, fraud in the inducement of the container contract is for the arbitrator under FAA § 4.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440 (2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Arbitration provisions are severable. Unless the challenge is to the arbitration clause itself, the container contract's validity is for the arbitrator, in state as well as federal courts.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wu v. Uber Techs., Inc., 186 N.Y.S.3d 500 (Sup. Ct. 2022), aff'd, 260 N.E.3d 1060 (N.Y. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Formation defects prevent creation of any contract and are for the court. State-law challenges such as fraud are post-formation validity challenges that cannot avoid Prima Paint severability, even if they would render the contract void ab initio.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Granite Rock Co. v. Int'l Bhd. of Teamsters, 561 U.S. 287 (2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disputes over contract formation are generally for courts to decide, so the container contract's formation is addressed first.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Henry Schein, Inc. v. Archer & White Sales, Inc., 586 U.S. 63 (2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The court determines whether a valid arbitration agreement exists, then whether there is clear and unmistakable evidence delegating arbitrability to the arbitrator.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "James & Jackson, LLC v. Willie Gary, LLC, 906 A.2d 76 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A clause generally referring all disputes to arbitration and incorporating rules that empower arbitrators to decide arbitrability is clear and unmistakable evidence of delegation; Gulf LNG notes Delaware and New York apply the same test.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "AAA Commercial Arbitration Rules, Rule R-7(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Empowers the arbitrator to rule on the existence, scope or validity of the arbitration agreement without first referring those matters to a court.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "N.Y. Gen. Oblig. Law § 5-1103",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A written modification signed by the party against whom it is enforced is not invalid for lack of consideration.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "9 U.S.C. § 3",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The court shall stay an action involving an issue referable to arbitration on application of a party.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Smith v. Spizzirri, 601 U.S. 472 (2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A stay preserves the parties' \"return ticket\" to court if arbitration breaks down, which dismissal forecloses.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Meyers v. Quiz-Dia LLC, 2016 WL 7048783 (Del. Ch. Dec. 2, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Stay versus dismissal is procedural and governed by forum law. The DUAA incorporates the FAA unless the agreement expressly references the DUAA. Related claims may be stayed to avoid inefficient and potentially conflicting results.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Erving v. ABG Intermediate Hldgs. 2, LLC, 2022 WL 17246320 (Del. Ch. Nov. 28, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court has inherent discretion to stay rather than dismiss in managing its docket.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Rent-A-Ctr., West, Inc. v. Jackson, 561 U.S. 63 (2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Distinguishes formation from validity; extends severability to unconscionability challenges.",
+            "role": "background"
+          },
+          {
+            "authority": "Fairstead Cap. Mgmt. LLC v. Blodgett, 288 A.3d 729 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An arbitration agreement presumes an existent container contract; severability cannot save it if formation fails.",
+            "role": "background"
+          },
+          {
+            "authority": "Weiner v. McGraw-Hill, Inc., 443 N.E.2d 441 (N.Y. 1982)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Consideration is a benefit to the promisor or a detriment to the promisee.",
+            "role": "background"
+          },
+          {
+            "authority": "Deuley v. DynCorp Int'l, Inc., 8 A.3d 1156 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contractual choice of law is honored where the chosen jurisdiction bears a material relationship to the transaction.",
+            "role": "background"
+          },
+          {
+            "authority": "Volt Info. Scis., Inc. v. Bd. of Trs. of Leland Stanford Junior Univ., 489 U.S. 468 (1989)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The FAA preempts state law to the extent it obstructs the FAA's purposes.",
+            "role": "background"
+          },
+          {
+            "authority": "Utica Mut. Ins. Co. v. Gulf Ins. Co., 762 N.Y.S.2d 730 (App. Div. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The FAA preempts New York's rule that courts decide illegality permeating the whole contract; neither party briefed this issue (fn. 94).",
+            "role": "background"
+          },
+          {
+            "authority": "Zachariou v. Manios, 891 N.Y.S.2d 54 (App. Div. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Under New York law, a broad clause incorporating AAA rules leaves arbitrability to the arbitrators.",
+            "role": "background"
+          },
+          {
+            "authority": "Howsam v. Dean Witter Reynolds, Inc., 537 U.S. 79 (2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Distinction between substantive and procedural arbitrability; substantive arbitrability is presumptively for courts.",
+            "role": "background"
+          },
+          {
+            "authority": "Maloney-Refaie v. Bridge at Sch., Inc., 958 A.2d 871 (Del. Ch. 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A motion to dismiss in favor of arbitration may be brought under Rule 12(b)(1), and outside documents may be considered.",
+            "role": "background"
+          },
+          {
+            "authority": "Gandhi-Kapoor v. Hone Cap. LLC, 307 A.3d 328 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dismissal in favor of arbitration enforces the parties' contract rather than reflecting a lack of jurisdiction.",
+            "role": "background"
+          },
+          {
+            "authority": "10 Del. C. § 5702",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The DUAA applies only where the agreement expressly references it; otherwise the FAA governs.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Soniza, LP sued Bateleur Capital, Bateleur Catalyst, Vesuvius Wings I, Hassanali and Tuggle on 12 counts arising from two investments made under nearly identical subscription agreements, and Defendants moved to dismiss the Catalyst-related claims in favor of arbitration under a later Letter Agreement that purported to incorporate the Catalyst Subscription Agreement by reference. In a Magistrate's Report, the Court decided the antecedent formation question itself and held the Letter Agreement was formed despite Plaintiff's lack-of-consideration challenge. Fraudulent-inducement, scope and incorporation-by-reference questions were left to the arbitrator under Prima Paint severability and a clear delegation through AAA rules. The Court stayed the entire action, the Catalyst Claims under FAA § 3 and its inherent discretion and the Wings Claims for consistency and efficiency, rather than dismissing.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether claims arising from Soniza's Catalyst Investment must go to arbitration under the AAA arbitration clause in a later New York-law Letter Agreement that states the Delaware-law Catalyst Subscription Agreement (which has no arbitration clause) is \"hereby incorporated by reference.\" This turns on (i) whether the Court may decide Plaintiff's challenge that the Letter Agreement was never formed for lack of consideration, and (ii) whether the parties clearly and unmistakably delegated fraudulent-inducement, scope and incorporation-by-reference questions to the arbitrator.",
+        "coverage_note": "",
+        "disposition": "recommended: granted in part and denied in part",
+        "fact_check": {
+          "checked": 18,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "the Catalyst Claims under FAA § 3 and its inherent discretion",
+              "evidence": "Court decided formation; fraud, scope, incorporation left to arbitrator; stayed Catalyst Claims under FAA § 3 and inherent discretion.",
+              "field": "brief_summary",
+              "index": null,
+              "opinion_says": "The Court stayed the Catalyst Claims in its discretion, noting no party requested a stay; Section 3 only shows the issues are referable, and the stay rests on inherent discretion.",
+              "problem": "The Court stayed the Catalyst Claims in its discretion because no party requested a stay, so the compulsory § 3 rule may not apply; it did not stay under § 3.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Court rejected Plaintiff's formation challenge and held that the Letter Agreement, including its Arbitration Provision, was formed. The Court found an implicit promise by Hassanali and forbearance by Plaintiff sufficient as consideration. Even assuming arguendo no consideration, N.Y. Gen. Oblig. Law § 5-1103 validates a signed written modification. Plaintiff's fraudulent-inducement challenge goes to the Letter Agreement as a whole, so under Prima Paint, Buckeye and the FAA it is for the arbitrator. Whether the Catalyst Claims fall within the Arbitration Provision, including whether the incorporation by reference is effective, was clearly and unmistakably delegated to the arbitrator by the broad \"relating to\" clause and incorporated AAA Rule R-7(a). Rather than dismiss as Defendants requested, the Court stayed the Catalyst Claims (including Counts XI and XII per fn. 51) in its discretion to preserve the parties' return to court. It also stayed the Wings Claims for consistency and efficiency, given the near-identical agreements and overlapping fraud allegations. Defendants' other dismissal grounds were not reached. The parties must file a status report once they initiate arbitration and every 90 days thereafter. If the arbitrator finds the Catalyst Claims arbitrable, the parties must submit that decision and the Court will then dismiss the Catalyst Claims for lack of subject matter jurisdiction; if not, the parties may return to the Court. Per the report: \"This is not a final report. Exceptions are therefore stayed.\"",
+        "key_facts_and_concessions": [
+          "The Catalyst Subscription Agreement (Delaware law, § 7.6) has no arbitration provision. The September 5, 2021 Letter Agreement states the Catalyst Subscription Agreement \"is hereby incorporated by reference\" and requires arbitration of \"[a]ny controversy, claim or dispute relating to this Agreement\" under AAA rules, governed by New York law.",
+          "The Letter Agreement purported to \"extend\" the \"investment mandate in [Catalyst]\" to September 1, 2022 and anticipated a 150% target return. The record reflects Hassanali asked Plaintiff to \"remain invested\" and gave assurances that the sale was merely \"delayed.\"",
+          "The Letter Agreement is in writing and signed by Plaintiff (fn. 83). Plaintiff does not contest that the parties intended to modify the Catalyst Subscription Agreement; it argues only that the modification was ineffective.",
+          "Plaintiff's fraudulent-inducement theory is that Catalyst is an LLC, not a Delaware \"exempted limited partnership,\" so no limited partnership interests existed to offer. The Court characterized this as a challenge to the contract as a whole, not to the arbitration clause specifically.",
+          "The transactions involve interstate commerce, and the Letter Agreement selects New York law only in general terms without \"more specific\" enforcement language, so the FAA governs (fns. 64-65, 94).",
+          "Plaintiff has avoided alleging or arguing that the parties agreed to amend the Catalyst Subscription Agreement (fn. 109). The Letter Agreement does not purport to amend it, though Defendants' incorporation argument \"may have a similar effect\" (fn. 32).",
+          "No party requested a stay; Defendants sought dismissal of the Catalyst Claims.",
+          "Plaintiff alleges the Wings Subscription Agreement \"almost completely mirrors\" the Catalyst Subscription Agreement, and the core fraud allegations are similar, though the two investments are \"not particularly interdependent.\""
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Under the Court's reasoning, a challenge must attack formation of the container contract, or be aimed specifically at the arbitration or delegation clause, to stay with the court. Whole-contract fraud or validity attacks on an agreement with a broad \"relating to\" AAA clause will go to the arbitrator, and a lack-of-consideration argument will not defeat a signed written modification governed by New York law. Movants should anticipate that the Court may stay rather than dismiss, and may stay related non-arbitrable claims, where overlapping facts and nearly identical contracts risk inconsistent rulings.",
+        "standard_of_review": "Motion to dismiss in favor of arbitration under Ct. Ch. R. 12(b)(1), on which the Court may consider documents outside the complaint. Delegation of arbitrability requires \"clear and unmistakable\" evidence. The stay rests on FAA § 3 and the Court's inherent discretion to control its docket."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404410"
     }
   ],
   "ny_date": "2026-11-30"
