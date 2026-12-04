@@ -1,4 +1,177 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-404420",
+      "court": "superior",
+      "date": "2026-12-04",
+      "docket": "N25C-12-316 MAA CCLD",
+      "judge": "Adams J.",
+      "name": "Bakkt Opco Holdings, v. Project Labrador",
+      "ny_date": "2026-12-04",
+      "ny_processed_at": "2026-12-04T14:42:37-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Defendant's request that the Court review each billing entry: declined. Reasonableness does not require the Court to examine each time entry or second-guess litigation tactics, though the Court addressed each of Defendant's arguments.",
+          "Defendant's argument that counsel's hourly rates are unreasonably high: rejected. Defendant's sole authority, Williams, used a $624.04 blended rate as a lodestar cross-check for a contingent fee award, not as counsel's actual rates, and Defendant offered no other evidence that the rates exceed market rates.",
+          "Defendant's argument that attorney time on \"apparent\" administrative tasks should be discounted as impermissible block billing: rejected. Immedient applied California law, Defendant cited no invoice showing block billing and no Delaware caselaw barring the practices used, and Delaware treats block billing as not objectionable per se.",
+          "Defendant's arguments that counsel grossly overprepared for oral argument and spent excessive time on the reply brief for the motion for judgment on the pleadings: rejected. The Court would not use hindsight to second-guess counsel's judgment, and Defendant's own lack of clarity expanded the time needed.",
+          "Defendant's argument that counsel performed clearly duplicative work: rejected. Richmont involved no novel issues and does not reflect this action's complexity, and Delaware counsel's duty to supervise junior and pro hac vice attorneys is not duplicative work.",
+          "Defendant's argument that the $45,596.52 in costs, including over $40,000 in Westlaw and Lexis charges, is unreasonable: rejected. Defendant cited only Janco's reasonableness requirement, and Janco itself awarded all expert fees and other costs requested.",
+          "Defendant's request to cut the award to approximately 25% of the fees incurred or, alternatively, to apply a lodestar analysis at reduced rates and reduce other time: rejected, because the Court granted the request in its entirety."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Equity Purchase Agreement § 11.4 / § 11.14 (fee-shifting provision)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The successful or prevailing party in any proceeding relating to the Agreement is entitled to recover reasonable attorneys' fees and other costs.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Delaware Lawyers' Rules of Professional Conduct Rule 1.5(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Its non-exhaustive factors govern the reasonableness of the fees.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Mahani v. Edix Media Gp., Inc., 935 A.2d 242 (Del. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts must consider the Rule 1.5(a) factors in assessing the reasonableness of fees.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Janco FS 2, LLC v. ISS Facility Servs., Inc., 364 A.3d 751 (Del. Super. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "In fee-shifting cases courts determine reasonableness without second-guessing counsel's judgment in hindsight; there the court awarded all expert fees and other costs requested.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Danenberg v. Fitracks, Inc., 58 A.3d 991 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The reasonableness inquiry does not require assessing whether counsel appropriately pursued and charged for particular motions or tactics.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Orland v. Dig. World Acq. Corp, 2025 WL 2748405 (Del. Ch. Sept. 25, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A court need not examine each time entry and disbursement individually.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re TransPerfect Global, Inc., 2021 WL 1711797 (Del. Ch. Apr. 30, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Block billing is not objectionable per se; the question is whether it makes the hours harder to assess.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "State Line Ventures, LLC v. RBS Citizens, N.A., 2009 WL 4723372 (Del. Ch. Dec. 2, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The appearing Delaware lawyer remains responsible to the Court for the case and its presentation, so supervisory work is not duplicative.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Williams Companies, Inc. v. Energy Transfer LP, 2022 WL 3650176 (Del. Ch. Aug. 25, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Its $624.04 blended rate was a lodestar cross-check for a contingent fee award, not counsel's actual hourly rates.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Immedient Corp. v. HealthTrio, Inc., 2007 WL 656901 (Del. Super. Mar. 5, 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "It applied California law and so does not support discounting for block billing here.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Richmont Capital Partners I, L.P. v. J.R. Investment Corp., 2004 WL 1152295 (Del. Ch. May 20, 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "It involved no novel issues of law or fact and does not account for this action's complexity.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Seidman v. Blue Foundry Bancorp, 2023 WL 4503948 (Del. Ch. July 7, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Rule 1.5(a) inquiry does not require a line-by-line assessment.",
+            "role": "background"
+          },
+          {
+            "authority": "Gerlofs v. Citizens Bank, N.A., 2024 WL 1855354 (Del. Super. Apr. 29, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The inquiry asks whether the hours and the rates are reasonable; determining a reasonable fee is imperfect and leaves the court substantial discretion.",
+            "role": "background"
+          },
+          {
+            "authority": "Roma Landmark Theaters, LLC v. Cohen Exhibition Co LLC, 2021 WL 5174088 (Del. Ch. Nov. 8, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fee applicant bears the burden of showing reasonableness.",
+            "role": "background"
+          },
+          {
+            "authority": "Americas Mining Corp. v. Theriault, 51 A.3d 1213 (Del. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Definition of a lodestar, quoted through Williams.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "After winning judgment on the pleadings with a damages award of over $10 million and defeating reargument, Plaintiff Bakkt Opco Holdings, LLC moved in the Superior Court's CCLD for about $861,000 in fees and $45,600 in costs under the EPA's fee-shifting provision. Defendant Project Labrador Holdco, LLC conceded entitlement but argued the request was grossly excessive and sought a cut to about 25% or a reduced lodestar. Applying Rule 1.5(a) and declining a line-by-line review, the Court rejected each objection, finding that Defendant's authorities were inapposite or distinguishable and that Defendant offered no market-rate evidence or invoice-specific showing.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 14
+        },
+        "core_legal_issue": "Whether the fees and costs a prevailing party sought under the Equity Purchase Agreement's fee-shifting provision were reasonable under the Rule 1.5(a) factors, where Defendant conceded entitlement and challenged only the amount (hourly rates, attorney time on administrative tasks, oral argument preparation, reply-brief time, duplicative work, and Westlaw/Lexis and other costs).",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 18,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "rejected, because the Court granted the request in its entirety",
+              "evidence": "The Court therefore grants Plaintiff’s request in its entirety.",
+              "field": "arguments_rejected_or_waived",
+              "index": 6,
+              "opinion_says": "The Court addressed and rejected each of Defendant's arguments and then granted Plaintiff's request in its entirety; it did not reject Defendant's alternative request because of that grant.",
+              "problem": "This reverses the reasoning: the grant followed from rejecting Defendant's arguments, and the Court gave no separate rationale for rejecting the 25% or reduced-lodestar request.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion granted in its entirety. Because Defendant conceded entitlement under the EPA, only reasonableness was at issue. The Court declined to review each billing entry but addressed each objection. It found the rates reasonable because Defendant's only authority (Williams) used a lodestar cross-check rather than actual rates, and Defendant offered no other evidence that the rates exceed market rates for complex corporate and commercial litigation in the Court of Chancery or the CCLD. Defendant cited no invoice showing block billing, and no Delaware law bars the practices used. The time spent on oral argument and briefing was reasonable, in part because Defendant's lack of clarity expanded the work. Delaware counsel's supervision of junior and pro hac vice attorneys is not duplicative work. Following Janco, the Court awarded the costs, including the Westlaw and Lexis charges, in full. Plaintiff must submit a revised affidavit for fees incurred in July 2026, with a new proposed order showing the updated numbers and a post-judgment interest amount.",
+        "key_facts_and_concessions": [
+          "The parties agree the EPA's fee-shifting provision entitles Plaintiff to its reasonable fees and costs, including attorneys' fees, incurred in this action; Defendant's only objection is that the application is \"improper and grossly excessive.\" (The opinion's text calls it Section 11.4 and its footnote Section 11.14.)",
+          "Plaintiff's counsel, including legal staff, spent approximately 693.4 hours, billed $861,278.88 in attorneys' fees and billed $45,596.52 in other litigation costs, plus post-judgment interest. The opinion dates these figures \"[a]s of June 30, 3036.\"",
+          "The Court granted Plaintiff's motion for judgment on the pleadings on all counts, after supplemental briefing, resulting in a damages award of over $10 million; Plaintiff also defended Defendant's motion for reargument, which the Court denied.",
+          "Partner rates were $1,350-$1,550 per hour and associate rates $945-$1,325; Defendant offered no evidence that they fall outside current market rates for complex corporate and commercial litigation in the Court of Chancery or the CCLD.",
+          "The Court had previously found that Defendant's \"lack of clarity\" was \"a common theme throughout Defendant's pleadings and briefings,\" which expanded the time Plaintiff needed to litigate the case.",
+          "The litigation involved attorneys admitted pro hac vice, which imposes added supervisory obligations on Delaware counsel.",
+          "The costs included over $40,000 in Westlaw and Lexis charges.",
+          "The Iqbal Affidavit describes seven months of work, including a complaint, an amended complaint and counterclaims, and a motion to stay discovery; it also avers that Plaintiff is a long-time client of its counsel (fn. 15)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A party opposing a contractual fee award should support the opposition with evidence of current market rates and point to specific invoice entries, rather than relying on a lodestar cross-check from a contingent-fee award or on non-Delaware block-billing authority. Supervision by Delaware counsel of pro hac vice attorneys, and research-database charges, are unlikely to be cut on generalized objections.",
+        "standard_of_review": "Reasonableness of the fees requested under the non-exhaustive factors of Delaware Lawyers' Rule of Professional Conduct 1.5(a), asking whether the hours and the hourly rates are reasonable; no line-by-line review is required. The Court has substantial discretion, and the party seeking fees bears the burden of establishing that the amount sought is reasonable."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404420"
+    }
+  ],
+  "ny_date": "2026-12-04"
 }

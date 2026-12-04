@@ -1943,13 +1943,20 @@
       "name": "Soniza, LP v. Bateleur Catalyst, LLC, et al.",
       "processed_at": "2026-12-03T20:02:39-05:00",
       "status": "ok"
+    },
+    "de-404420": {
+      "court": "superior",
+      "docket": "N25C-12-316 MAA CCLD",
+      "name": "Bakkt Opco Holdings, v. Project Labrador",
+      "processed_at": "2026-12-04T14:42:37-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-03T20:02:39-05:00",
+  "last_checked_ny": "2026-12-04T14:42:37-05:00",
   "page_hashes": {
     "chancery": "e4c06c8be96293f0b142a0c7738ad48a83f272b0d08137c2984ae8a6b2c8fcf2",
-    "superior": "947a113285e5dbb8a8f1d8a60f088be1353c26158900bad2cb1b9ee2746f801e",
+    "superior": "e95d9730e26eb13677e781b71b5439da4b696966419e3c51c483d51927f692ce",
     "supreme": "9814d102a4b57923afa0f3884989f901ddfc7216ea309043d1b281ff31e38644"
   }
 }
