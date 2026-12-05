@@ -171,6 +171,488 @@
         "standard_of_review": "Reasonableness of the fees requested under the non-exhaustive factors of Delaware Lawyers' Rule of Professional Conduct 1.5(a), asking whether the hours and the hourly rates are reasonable; no line-by-line review is required. The Court has substantial discretion, and the party seeking fees bears the burden of establishing that the amount sought is reasonable."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404420"
+    },
+    {
+      "case_id": "de-404440",
+      "court": "chancery",
+      "date": "2026-12-04",
+      "docket": "C.A. No. 2024-0948-BWD",
+      "judge": "David, Bonnie W. V.C.",
+      "name": "Laborers' District Council and Contractors' Pension Fund of Ohio v. Iain Dukes, Wayne Rothbaum, et al.",
+      "ny_date": "2026-12-04",
+      "ny_processed_at": "2026-12-04T21:54:02-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that Maynard and Yarno acted in bad faith by pricing the Offering \"far below\" the after-hours price, given that only 20 minutes of trading followed the announcement: rejected. Treating after-hours prices as unreliable was within the bounds of reasonable judgment, and choosing between the closing price and the after-hours price is a quintessential business judgment.",
+          "Plaintiff's analogy to spring-loaded options under In re Tyson Foods: rejected as a false comparison. The Complaint does not allege that the Offering was priced on information undisclosed to the market.",
+          "Plaintiff's arguments that the directors approved the Offering without \"any price analysis\" after a \"scant 15-minute discussion\" and did not consider the after-hours data (fn. 8): rejected. These allegations amount at most to a breach of the duty of care, not bad faith.",
+          "Plaintiff's contention that good faith includes a duty to act on an informed basis: rejected as misapprehending Delaware law. Under Stone v. Ritter, bad faith is qualitatively different from, and more culpable than, a care violation.",
+          "Plaintiff's suggestion that bad faith may be pleaded through a holistic \"constellation\" of facts short of \"extreme facts\": the Court held that even under that looser standard, the facts pleaded do not support an inference of bad faith.",
+          "Plaintiff's claim that Vogt breached his duties by \"recommending\" the Offering: rejected. The incorporated minutes show only that Vogt chaired the meeting and that \"management\" discussed finances. Even if \"management\" is inferably Vogt, there is no inference that he recommended the Offering, let alone did so with gross negligence.",
+          "Plaintiff's argument that the entire Demand Board is beholden to Rothbaum, Weiser and McPeak because of their Compensation Committee service and \"outsized\" director fees: rejected. The comparison to Bristol-Myers Squibb and Amgen is a false comparison, Plaintiff conceded that director compensation alone cannot impugn independence, and no particularized materiality was pleaded.",
+          "Plaintiff's reliance on In re Carvana and similar cases that \"extraordinary gifts\" can impugn independence: rejected. Those cases involved benefits from a controller, not compensation approved collectively by a board or committee. No committee member has unilateral power over compensation, and Plaintiff cited no authority for aggregating multiple directors' authority.",
+          "Plaintiff's argument that Countouriotis lacks independence from Dukes through OrbiMed: rejected. Nothing is pleaded about Dukes's role as an OrbiMed \"Venture Partner\" or any ability to act unilaterally there. Nothing is pleaded showing OrbiMed could affect Countouriotis's positions at Avenzo, Passage Bio, Capstan or Leal, or that she owes OrbiMed for past acts.",
+          "Plaintiff's argument that Vogt lacks independence from a \"domineering\" Rothbaum allied with Perceptive and MHR, which at 20% \"would be presumptive controllers\": rejected (fn. 16). Holdings of less than a quarter of the vote plus a reputation for brutality do not show power over Vogt's employment, and no legally significant connection supporting a control group was pleaded."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "United Food & Com. Workers Union & Participating Food Indus. Empls. Tri-State Pension Fund v. Zuckerberg, 262 A.3d 1034 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Three-part director-by-director demand futility test; demand is excused if any prong is met for at least half the demand board.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(7)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Iovance's exculpatory charter provision means claims against disinterested directors Maynard and Yarno must rest on bad faith; officers are not exculpated.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lyondell Chem. Co. v. Ryan, 970 A.2d 235 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An extreme set of facts is required to plead disloyalty by disinterested directors; only a knowing and complete failure to undertake responsibilities breaches loyalty; directors' decisions must be reasonable, not perfect.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Crimson Expl. Inc. S'holder Litig., 2014 WL 5449419 (Del. Ch. Oct. 24, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An inadequate price shows bad faith only if it is so far beyond the bounds of reasonable judgment as to be inexplicable otherwise; stockholders' holdings aggregate for control only if they are connected in a legally significant way.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stone ex rel. AmSouth Bancorporation v. Ritter, 911 A.2d 362 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bad faith requires conduct qualitatively different from, and more culpable than, a breach of the duty of care.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Cent. Laborers' Pension Fund v. Karp, 349 A.3d 1165 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Allegations about board diligence, such as the absence of discussion in minutes or the timing of decisions, suggest negligence at best.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Robotti & Co., LLC v. Liddell, 2010 WL 157474 (Del. Ch. Jan. 14, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A decision to initiate and price an offering is not for the Court to second-guess; director compensation alone does not impugn independence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Cornerstone Therapeutics Inc., S'holder Litig., 115 A.3d 1173 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Conflicted directors face a substantial likelihood of liability because their conflicts support a pleading-stage inference of disloyalty.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Newman v. KKR Phorm Invs., L.P., 2023 WL 5624167 (Del. Ch. Aug. 31, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The prospect of entire fairness review is not a proxy for whether disinterested directors face a substantial likelihood of liability.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Telxon Corp. v. Meyerson, 802 A.2d 257 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A director is beholden only to one with direct or indirect unilateral power over a benefit material to that director.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Vaxart, Inc. S'holder Litig., 2021 WL 5858696 (Del. Ch. Nov. 30, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Board approval of an executive's role or compensation does not make the executive beholden to the approving directors, absent unilateral power.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Atallah v. Malone, 2023 WL 4628774 (Del. Ch. July 19, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A CEO's independence is impugned only where the interested party has sufficient control to threaten the CEO's employment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Tyson Foods, Inc., 919 A.2d 563 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The spring-loading analogy fails because no undisclosed information drove the pricing.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "In re Carvana Co. S'holders Litig., 2022 WL 2352457 (Del. Ch. June 30, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Its \"extraordinary gifts\" theory concerned benefits from a controller, not compensation approved collectively by a committee or board.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "McElrath v. Kalanick, 224 A.3d 982 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bad faith in the demand excusal context is a high hurdle that essentially requires intentional wrongdoing.",
+            "role": "background"
+          },
+          {
+            "authority": "Jacobs v. Yang, 2004 WL 1728521 (Del. Ch. Aug. 2, 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A CEO who reports to the entire board is not beholden to the director who negotiated the CEO's pay.",
+            "role": "background"
+          },
+          {
+            "authority": "Dodiya v. Franklin, 2026 WL 2517931 (Del. Ch. Aug. 26, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Customary director fees do not suggest a conflict absent particularized facts of personal materiality.",
+            "role": "background"
+          },
+          {
+            "authority": "In re InfoUSA, Inc. S'holders Litig., 953 A.2d 963 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Recitations of large compensation rarely excuse demand.",
+            "role": "background"
+          },
+          {
+            "authority": "Orman v. Cullman, 794 A.2d 5 (Del. Ch. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Definition of being beholden through another's unilateral power over a material benefit.",
+            "role": "background"
+          },
+          {
+            "authority": "Highland Legacy Ltd. v. Singer, 2006 WL 741939 (Del. Ch. Mar. 17, 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No lack of independence absent dependence on another for one's director positions or fees.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Trade Desk, Inc. Deriv. Litig., 2025 WL 503015 (Del. Ch. Feb. 14, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Past relationships generally do not call independence into question.",
+            "role": "background"
+          },
+          {
+            "authority": "Turnbull v. Klein, 2025 WL 353877 (Del. Ch. Jan. 31, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Even a 40% block does not alone support an inference of control.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 23.1",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A derivative plaintiff who did not make demand must plead demand futility with particularity.",
+            "role": "background"
+          },
+          {
+            "authority": "85 Del. Laws ch. 6, §§ 1, 3 (2025)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The 2025 amendments to Section 144 do not apply to actions filed before February 17, 2025.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "An Iovance stockholder sued derivatively, alleging that directors and interim CEO Vogt breached their fiduciary duties by approving a $211 million Offering, partly to insiders, at the $9.15 last closing price after FDA approval of Amtagvi, when after-hours trading had reached $12.14. Vice Chancellor David granted the defendants' Rule 23.1 motion. The Court held that Maynard and Yarno, as disinterested and exculpated directors, faced no substantial likelihood of liability because choosing the closing price over the after-hours price on banker advice is business judgment, not the \"extreme facts\" needed for bad faith, and no undisclosed information made the spring-loading analogy apt. The Court also held that Plaintiff pleaded no viable claim against Vogt, and that none of the independence theories (OrbiMed ties, Rothbaum's influence, Compensation Committee service) impugned a majority of the Demand Board.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 24
+        },
+        "core_legal_issue": "Whether Plaintiff pleaded demand futility under Zuckerberg as to a majority of Iovance's seven-member Demand Board. That turned on whether the disinterested, exculpated directors (Maynard and Yarno) faced a substantial likelihood of liability for bad faith in approving a post-FDA-approval share Offering priced at the last market close rather than the higher after-hours price. It also turned on whether Maynard, Yarno, Countouriotis and Vogt lacked independence from the Offering participants, including through the participants' service on the Board's Compensation Committee.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Pricing the Offering at the last close on Jefferies' advice, rather than at after-hours prices, was not beyond the bounds of reasonable judgment",
+              "evidence": "The Transaction Board met with legal and financial advisors, including Jefferies, who advised that it was \"the best time to proceed\" with the Offering. The Transaction Board then ... determined to set the Offering price at the last market closing price.",
+              "field": "holding",
+              "index": null,
+              "opinion_says": "Jefferies advised on timing, that it was the best time to proceed, and the Transaction Board itself decided to set the price at the last close; the opinion does not say Jefferies advised on price.",
+              "problem": "The opinion attributes to Jefferies advice about timing only, not advice to price at the last close; the pricing decision was the Board's.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "choosing the closing price over the after-hours price on banker advice is business judgment",
+              "evidence": "The Transaction Board met with legal and financial advisors, including Jefferies, who advised that it was \"the best time to proceed\" with the Offering. The Transaction Board then ... determined to set the Offering price at the last market closing price.",
+              "field": "brief_summary",
+              "index": null,
+              "opinion_says": "Jefferies advised on the timing of the Offering and the Board separately set the price at the last close; the Court called the closing-versus-after-hours choice a business judgment.",
+              "problem": "The opinion does not say the banker advised pricing at the closing price; Jefferies's advice concerned timing, and the pricing choice was the Board's.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion to dismiss granted; the Complaint is dismissed under Rule 23.1. The Court found that Rothbaum, Dukes, Weiser and McPeak face a substantial likelihood of liability, given their conflicts and Defendants' non-contest of entire fairness. It therefore did not resolve Defendants' argument that those directors received no material personal benefit (fn. 6). Maynard and Yarno are exculpated and disinterested, so claims against them require bad faith. Pricing the Offering at the last close on Jefferies' advice, rather than at after-hours prices, was not beyond the bounds of reasonable judgment, and Plaintiff's diligence allegations sound at most in care. Vogt is not exculpated, but the Complaint does not plead even a gross-negligence claim against him, because it does not support an inference that he recommended the Offering. Plaintiff did not contend that Countouriotis faces liability. None of the four lacks independence: the OrbiMed ties, Rothbaum's minority stake and reputation, and Compensation Committee service all fail. The last fails because no committee member holds unilateral power over compensation, which the committee recommends and the Board approves. With four of seven Demand Board members able to impartially consider a demand, demand was not excused.",
+        "key_facts_and_concessions": [
+          "The FDA approved Amtagvi on Friday, February 16, 2024. Iovance announced the approval at 3:19 p.m., trading resumed at 3:40 p.m., and the stock closed at $9.15. After an after-hours investor call, the price rose to $12.14 in after-hours trading.",
+          "At a February 19 (Presidents' Day) meeting attended by Jefferies, Jefferies advised that \"now is the best time to proceed with a follow-on offering.\" The Transaction Board set the Offering at $211 million in gross proceeds at $9.15 per share, the last closing price.",
+          "Dukes, McPeak and Rothbaum, who expressed interest in participating, then left the meeting. Maynard, Weiser and Yarno confirmed the Offering and approved the insider-participation resolutions. Dukes bought 32,000 shares and McPeak 250,000. Quogue (Rothbaum's entity), Perceptive and MHR each bought 5 million shares.",
+          "Defendants did not contest, at this stage, that the Offering is subject to entire fairness. They also \"no longer challenge as a pleading matter\" that Weiser lacks independence from MHR.",
+          "Iovance's charter has a Section 102(b)(7) provision exculpating directors but not officers. Vogt was interim CEO and General Counsel, not a director, at the time of the Offering. He joined the Board in June 2024 when McPeak retired.",
+          "The basis for FDA approval was disclosed by both the Company and the FDA before market close. The $427.8 million cash position had been disclosed in a November 2023 8-K, so the investor call revealed no undisclosed information.",
+          "Rothbaum, through Quogue, controls 10.6% of Iovance's shares, and Perceptive and MHR each own 7%. The Compensation Committee (Weiser, McPeak, Rothbaum and Countouriotis at the time of the Offering) recommends awards for approval by the Board.",
+          "Countouriotis was absent from the Offering meeting and is not a defendant, and Plaintiff does not contend she faces liability. Because the action was filed before February 17, 2025, the 2025 amendments to Section 144 do not apply (fn. 5)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "To excuse demand based on disinterested, exculpated directors' approval of an insider-participating offering, plaintiffs need particularized facts showing the price rested on undisclosed information or was inexplicable on any ground other than bad faith; process gaps such as short meetings or no price analysis read as care claims. Independence challenges tied to compensation must plead a specific person's unilateral power over a benefit that is personally material to the director, not collective committee or Board approval of pay.",
+        "standard_of_review": "Ct. Ch. R. 23.1. The Court applied the director-by-director Zuckerberg test and required particularized facts. It drew reasonable inferences in Plaintiff's favor and disregarded conclusory allegations. Its review was confined to the Complaint, documents incorporated by reference, and judicially noticeable facts. Demand is excused only if at least half the Demand Board (four of seven) is disabled."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404440"
+    },
+    {
+      "case_id": "de-404450",
+      "court": "chancery",
+      "date": "2026-12-04",
+      "docket": "C.A. No. 2026-0120-JTL",
+      "judge": "Laster V.C.",
+      "name": "Meteora Capital LLC v. Tzuo, et al.",
+      "ny_date": "2026-12-04",
+      "ny_processed_at": "2026-12-04T21:54:02-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that Tzuo's MFW commitment was conditional, and so not irrevocable, because it was triggered only if he \"may be viewed as conflicted\" without defining a conflict or saying whose view controls: rejected. A commitment can be both conditional and irrevocable; MFW is needed only when the controller is conflicted; and the unspecified trigger meant a reasonable-person standard that carved nothing out.",
+          "Plaintiff's argument that defense counsel's opening-brief position (that continued employment alone was not a non-ratable benefit) shows Tzuo did not regard improved employment terms as a conflict: rejected. The Court called the brief's point technically true only in a trivial way, held that continued employment on improved terms is a non-ratable benefit, and found Tzuo's broad commitment covered it.",
+          "Plaintiff's argument that Tzuo's September 9, 2024 recommitment, limited to a rollover, reserved the right to take other non-ratable benefits outside MFW: rejected. The rollover was the issue on the table after Silver Lake's merger-agreement markup, and post-closing employment was not meaningfully discussed until mid-October.",
+          "Plaintiff's argument that Pressman lacked independence from Tzuo because they had served together since 2008 and Shasta traded on its relationship with Tzuo and the Company: rejected. Such ties were insufficient even under Rule 23.1 (Zuckerberg, Beam), so they fail the Rule 23.1+ standard.",
+          "Plaintiff's argument that Pressman's investments in Silver Lake funds since 2018 or earlier, including the $250,000 2024 commitment, impaired his independence: rejected. The complaint pleads no materiality, and the 2024 commitment was unwound.",
+          "Plaintiff's argument (citing Telxon) that Pressman acted with a \"controlled mindset\" by letting Tzuo dominate the process, through steering Thoma Bravo to Tzuo, a possible solo Salesforce meeting, and the unaccompanied July 25 CSG and August 13 Osnoss meetings: rejected. Those instances do not support an inference of gross negligence, much less bad faith, and the Committee's overall process \"fatally undercuts\" the theory.",
+          "Plaintiff's disclosure claim that the Proxy Statement hid Silver Lake's preferential treatment (exemption from the No-Financing Condition and direct contact with Pressman despite the Process Letters): rejected. The only reasonable inference is that the Committee facilitated rollover discussions with other bidders, so Silver Lake received no material advantage and more disclosure would not alter the total mix.",
+          "Plaintiff's disclosure claim regarding activist pressure: rejected. Scalar Gauge's March 14 valuation and synergy views were hypothetical and speculative; omitting the March 28 nomination letter added nothing given the disclosed settlement talks and Harkey's appointment; and the Proxy disclosed outreach from a top-ten holder (Praesidium) and the Board's discussion of it.",
+          "Plaintiff's disclosure claim that director Kenneth Goldman's $10 million in Silver Lake fund investments, his ties to Silver Lake principals and his attendance at three Committee meetings were omitted or misleadingly described: rejected as immaterial. Goldman attended only 3 of 32 meetings, each when all directors were invited for process updates.",
+          "Plaintiff's disclosure claims attacking the management projections: rejected. The NOL treatment was a reasonable methodological judgment (including non-recurring NOL benefits in terminal-year cash flow would have been misleading), the Proxy's description of Qatalyst's work showed the NOLs were valued separately, and the post-2029 projections were not part of the principal valuation and were in the total mix via the Schedule 13E-3."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 144(d)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "For a listed company whose board determines a director meets exchange independence criteria from the corporation and from the controller, a heightened presumption of disinterestedness applies, rebuttable only by substantial and particularized facts.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 144(d)(6)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Aiding-and-Abetting Carveout: the safe harbors do not limit relief against knowing aiders and abettors of director breaches, so safe-harbor compliance confers remedial immunity without eliminating the underlying breach.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kahn v. M & F Worldwide Corp. (MFW Supreme), 88 A.3d 635 (Del. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Six MFW conditions; the controller must irrevocably and publicly disable itself; the plaintiff must plead facts showing any condition did not exist.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Flood v. Synutra Int'l, Inc., 195 A.3d 754 (Del. 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The MFW commitment must precede economic horse trading; the due care review of a committee does not import substantive fairness scrutiny.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re MFW S'holders Litig. (MFW Trial), 67 A.3d 496 (Del. Ch. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Under post-MFW business judgment review, dismissal follows unless the terms are so disparate that no rational person acting in good faith could think them fair; a committee must be shown to have breached due care or acted in bad faith.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ayers on behalf of Fid. Nat'l Fin., Inc. v. Foley, 362 A.3d 355 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "§ 144(d)(2) is not confined to the safe harbors, and the Heightened Presumption imposes a Rule 23.1+ pleading standard; co-investments without facts on terms or influence do not rebut it.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "United Food & Com. Workers Union v. Zuckerberg, 262 A.3d 1034 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An early-investor, friendship and deal-flow ties (Thiel) and financial ties without materiality do not create reasonable doubt about independence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Trade Desk, Inc. Deriv. Litig., 2025 WL 503015 (Del. Ch. Feb. 14, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "\"Controlled mindset\" is a label; it pleads a breach only if supported by facts showing gross negligence or a broader constellation of facts showing disloyalty. Also cited on fund investments not defeating independence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Metro Storage Int'l LLC v. Harron, 275 A.3d 810 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "If conduct passes muster under the applicable standard of review, no breach exists; exculpation leaves the duty in place.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "ACP Master, Ltd. v. Sprint Corp., 2017 WL 3421142 (Del. Ch. July 21, 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent an underlying fiduciary breach, there can be no aiding-and-abetting liability.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "City of Dearborn Police & Fire Rev. Ret. Sys. v. Brookfield Asset Mgmt., Inc., 314 A.3d 1108 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A proxy need not disclose hypothetical and inherently speculative information, such as an activist's valuation and synergy views.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Teamster Members Ret. Plan v. Dearth, 2022 WL 1744436 (Del. Ch. May 31, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Mere disagreements with a financial advisor's methods are not disclosure claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 144(a), (b), (c)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The three safe harbors; compliance bars equitable relief and damages (remedial immunity).",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(7)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Exculpation eliminates damages but not the duty; analogized to remedial immunity.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Rural Metro Corp., 88 A.3d 54 (Del. Ch. 2014), aff'd sub nom. RBC Cap. Markets, LLC v. Jervis, 129 A.3d 816 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Exculpation does not extend to aiders and abettors.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Engagesmart, Inc. S'holder Litig., 354 A.3d 796 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of aiding and abetting, including an underlying breach.",
+            "role": "background"
+          },
+          {
+            "authority": "Beam v. Stewart, 845 A.2d 1040 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Social and prior business ties do not rebut the presumption of independence.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Answers Corp. S'holder Litig., 2012 WL 1253072 (Del. Ch. Apr. 11, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited with Roche and Comstock: continued employment on improved terms can create a disabling conflict.",
+            "role": "background"
+          },
+          {
+            "authority": "Teamsters Union 25 Health Servs. & Ins. Plan v. Baiera, 119 A.3d 44 (Del. Ch. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Abrogated in pertinent part by the Presumption Provision insofar as it denied substantive significance to exchange independence determinations (fn. 89; MFW Trial and Oracle cited similarly).",
+            "role": "background"
+          },
+          {
+            "authority": "Young Women's Christian Ass'n of Rochester & Monroe Cnty. v. Hatteras Funds, LP, 2026 WL 874818 (Del. Ch. Mar. 31, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court's earlier dictum that § 144(d)(2) leveled the Rule 12(b)(6) standard up to Rule 23.1; fn. 86 says Ayers reached a different holding and legislative history favors the Rule 23.1+ reading.",
+            "role": "background"
+          },
+          {
+            "authority": "H.A. 7 to S.S. 1 for S.B. 21, 153d Gen. Assem. (Mar. 25, 2025)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "A defeated amendment that would have deleted \"substantial\" and \"heightened\"; this legislative history favors Ayers' Rule 23.1+ interpretation.",
+            "role": "background"
+          },
+          {
+            "authority": "Rosenblatt v. Getty Oil Co., 493 A.2d 929 (Del. 1985)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Materiality/total-mix standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Telxon Corp. v. Meyerson, 802 A.2d 257 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited by plaintiff: directors must act independently; generally true but under MFW the plaintiff must plead gross negligence or bad faith.",
+            "role": "background"
+          },
+          {
+            "authority": "NYSE Listed Company Manual § 303A",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Ongoing board independence assessment and disclosure obligations, so listed boards will already have made the General Independence determination.",
+            "role": "background"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) reasonable-conceivability standard.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Meteora Capital, a Zuora stockholder, sued controller Tzuo and Silver Lake designee Osnoss for breach of fiduciary duty and Silver Lake for aiding and abetting over the $10.00-per-share take-private by Silver Lake and GIC, in which Tzuo rolled over his equity and received an improved employment package; defendants moved to dismiss under Rule 12(b)(6). Vice Chancellor Laster held that, because the 2025 Safe Harbor Statute gives only remedial immunity and preserves aiding-and-abetting claims, the MFW analysis comes first, since MFW compliance eliminates the underlying breach. The Court found Tzuo's early, conflict-triggered MFW commitment irrevocable, and found Pressman presumptively disinterested under § 144(d)(2), unrebutted under the Rule 23.1+ standard. It found no controlled-mindset breach and no material disclosure deficiency, so the complaint was dismissed in full.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether the complaint pleaded a reasonably conceivable basis to infer that Zuora's going-private Merger with Silver Lake and GIC failed MFW's requirements, despite the controller's rollover and improved employment terms. The plaintiff challenged three things: (i) the irrevocability of Tzuo's conditional MFW commitment, (ii) Committee chair Pressman's independence, now assessed under the 8 Del. C. § 144(d)(2) Heightened Presumption, and (iii) the Proxy Statement's disclosures. A threshold question was why the Court analyzed MFW before the 2025 Safe Harbor Statute when an aiding-and-abetting claim was pleaded.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion to dismiss granted on all four counts. The Court analyzed MFW first because the Safe Harbor Statute confers only remedial immunity and, through § 144(d)(6), preserves aiding-and-abetting claims for director breaches; Safe Harbor compliance therefore would not dispose of Count IV against Silver Lake, whereas MFW compliance eliminates any breach. The Court expressly did not decide whether remedial immunity reaches aiding-and-abetting claims premised on controller or officer breaches. The plaintiff challenged only three MFW elements, and each failed. First, Tzuo's March 16, 2024 commitment was irrevocable though conditioned on a conflict, covered any situation where a reasonable person could view him as conflicted, and was specific enough to enforce. Second, the Presumption Provision applies outside the safe harbors, including within the MFW analysis. Because the Board had found General and Transaction-Specific Independence, Pressman was presumptively disinterested, and the alleged personal and Silver Lake ties fell short even of Rule 23.1, let alone Rule 23.1+. The controlled-mindset allegations did not plead gross negligence or bad faith given the Committee's process. Third, no disclosure claim was viable in light of the total mix. With MFW satisfied, an irrebuttable business judgment rule applies, so there is no breach and the aiding-and-abetting claim falls with the primary claims. In dicta, the Court said that pre-statute decisions granting dismissal on independence grounds remain good law, while denials, including Marchand, Sandys and Sanchez, require case-by-case reassessment under Rule 23.1+.",
+        "key_facts_and_concessions": [
+          "Defendants conceded for purposes of the motion that Tzuo, the founder/CEO/chairman holding about 37% of the voting power and 6.5% of the equity through Class B high-vote stock, was the Company's controlling stockholder (fn. 5).",
+          "On March 16, 2024, one day after the Committee was formed, Tzuo's counsel informed Goodwin that Tzuo \"would comply with the MFW Conditions in the event that Mr. Tzuo may be viewed as conflicted in a transaction.\" On September 9, 2024, Tzuo's counsel and Silver Lake's counsel (Simpson Thacher) each sent written MFW pre-conditioning commitments; Tzuo's was framed around a rollover. Post-closing employment terms were not negotiated until after the Committee decided to recommend the $10 proposal (fn. 71).",
+          "When forming the Committee, the Board determined that each member, including Pressman, had Transaction-Specific Independence from Tzuo and Silver Lake. The 2024 annual-meeting proxy stated that all directors other than Tzuo were independent under NYSE rules, and no one disputed that the Board made these determinations.",
+          "Pressman had served on the Board with Tzuo since Shasta's 2008 Series B investment. Before the Committee was formed, the Board learned that Pressman had committed $250,000 to a Silver Lake fund; Pressman promised to divest and sold the interest as of July 1, 2024. The complaint made no allegations about Committee members McDonnell or Haley.",
+          "Over five months, the Committee met 32 times, solicited 14 potential bidders and responded to inbound interest from 19 more. It countered Silver Lake/GIC's $9.75 bid at $10.56 and obtained $10.00, higher than any other actionable bid. Qatalyst opined that $10.00 was fair.",
+          "The Committee authorized Silver Lake to contact THL, Francisco Partners, General Atlantic and CSG as a financing/rollover source. Pressman and Osnoss spoke with THL, and Pressman, Osnoss and Tzuo met with CSG. General Atlantic re-engaged citing a possible Silver Lake rollover, and Francisco Partners said it might reach $9 with a rollover.",
+          "Tzuo rolled over all of his shares (8.4% of the post-closing company, a net buyer) and received a higher salary, a higher target bonus and longer severance. Holders of 58% of the unaffiliated shares approved the Merger.",
+          "Qatalyst's DCF used management's $141 million 2029 unlevered free cash flow figure, which excluded $16 million of NOL tax benefits, and valued the NOLs separately. The extended post-2029 projections were used only for the NOL valuation, and the Qatalyst presentation was filed as a Schedule 13E-3 exhibit."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where an aider-and-abettor claim is in play, defendants should build the deal to satisfy MFW rather than rely on the Safe Harbor Statute alone. That means an early written controller commitment (a broad \"may be viewed as conflicted\" trigger sufficed here) and board minutes recording exchange-based independence of committee members from both the corporation and the controller, which triggers the § 144(d)(2) Heightened Presumption even outside the safe harbors. Plaintiffs challenging committee independence must now plead substantial, particularized facts showing material ties, and cannot treat pre-statute denials of motions to dismiss as reliable precedent.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability. Under MFW, the plaintiff must plead a reasonably conceivable set of facts showing that any of the six MFW conditions did not exist. To rebut the § 144(d)(2) Heightened Presumption of disinterestedness, the plaintiff must plead \"substantial and particularized facts,\" a \"Rule 23.1+\" standard (per Ayers): specific, non-conclusory facts of sufficient qualitative significance to support a reasonable inference of a material interest or relationship that would impair the director's objective judgment."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404450"
     }
   ],
   "ny_date": "2026-12-04"

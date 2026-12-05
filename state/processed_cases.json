@@ -1950,12 +1950,26 @@
       "name": "Bakkt Opco Holdings, v. Project Labrador",
       "processed_at": "2026-12-04T14:42:37-05:00",
       "status": "ok"
+    },
+    "de-404440": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-0948-BWD",
+      "name": "Laborers' District Council and Contractors' Pension Fund of Ohio v. Iain Dukes, Wayne Rothbaum, et al.",
+      "processed_at": "2026-12-04T21:54:02-05:00",
+      "status": "ok"
+    },
+    "de-404450": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0120-JTL",
+      "name": "Meteora Capital LLC v. Tzuo, et al.",
+      "processed_at": "2026-12-04T21:54:02-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-04T14:42:37-05:00",
+  "last_checked_ny": "2026-12-04T21:54:02-05:00",
   "page_hashes": {
-    "chancery": "e4c06c8be96293f0b142a0c7738ad48a83f272b0d08137c2984ae8a6b2c8fcf2",
+    "chancery": "0822c68cde92e811221865dd3af2d901b59af521da59cdc59e2eb263e76b4bee",
     "superior": "e95d9730e26eb13677e781b71b5439da4b696966419e3c51c483d51927f692ce",
     "supreme": "9814d102a4b57923afa0f3884989f901ddfc7216ea309043d1b281ff31e38644"
   }
