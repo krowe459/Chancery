@@ -1,4 +1,461 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-404500",
+      "court": "chancery",
+      "date": "2026-12-07",
+      "docket": "C.A. No. 2026-1133-NAC",
+      "judge": "Cook V.C.",
+      "name": "Aiolos Bio, Inc., et al. v. Agustin J. Lopez-Marquez,",
+      "ny_date": "2026-12-07",
+      "ny_processed_at": "2026-12-07T19:30:53-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' contention that the Non-Survival Holding was the \"sole basis\" for the Order: rejected. The Order also relied on Plaintiffs' decision not to petition for a § 279 receiver or revive Tier1. The substantial-issue requirement was nonetheless met because reversal would directly affect the merits and the issue is one of first impression.",
+          "Plaintiffs' argument that nothing in the DGCL suggests expiration of the wind-up period terminates the charter: not made in the preliminary injunction briefing, so it \"could thus be deemed waived.\" Footnote 58 adds that the argument seems in tension with 8 Del. C. §§ 101(a), 311, 312 and 314 and with the civil-death cases. The Court noted that the Supreme Court exercises its own discretion on what was fairly presented.",
+          "Plaintiffs' argument that forum-selection clauses survive termination of a contract: raised in their preliminary injunction reply but supported in the Application only by new authority (Biller). In fn. 60 the Court was unconvinced: Biller involved an arbitration clause in a commercial contract, and equating that with cancellation of a charter after civil death \"seems to be a category error.\"",
+          "Plaintiffs' criticism of the Order's reliance on Fairstead Capital Management LLC v. Blodgett: the Court noted that Plaintiffs themselves had relied on Fairstead Capital for their severability argument (fn. 61).",
+          "Plaintiffs' Factor H argument that countless Delaware corporations rely on charter and bylaw forum-selection clauses: rejected. The Order implicates only charters of dissolved corporations whose wind-up period has expired, and the absence of precedent suggests the issue does not arise regularly.",
+          "Plaintiffs' parade-of-horribles argument that § 102(b)(7) exculpation, § 144 rights, and indemnification and dispute-resolution provisions would lapse after wind-up: rejected as envisioning \"zombie charters.\" The Court pointed instead to the DGCL's tools (§§ 280(c), 281(b), 279), the charter's effect during wind-up together with laches, estoppel, and § 394. Equity cannot rewrite the DGCL, and any fix belongs to the General Assembly.",
+          "Plaintiffs' argument that the Order would strip stockholders who discover claims during wind-up of their right to sue, and would bar Lopez-Marquez's own claims: rejected as not what the Order held. Charter provisions are enforceable during wind-up, and suit filed within the period extends it automatically under § 278.",
+          "Plaintiffs' argument that the Order rewards Lopez-Marquez's gamesmanship: rejected. The Order already addressed the identical argument, and Plaintiffs could have petitioned for a receiver. The Court analogized to Neem, where plaintiffs could have restored a void corporation by paying franchise taxes."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Supr. Ct. R. 42(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Certification requires a substantial issue of material importance and benefits outweighing costs under the eight 42(b)(iii) factors; certification must be refused if the balance is uncertain.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 278",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Three-year wind-up period, with automatic continuation for suits begun within it; Plaintiffs did not argue the extension was triggered.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 279",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A receiver may be appointed \"at any time\" on application of a creditor, stockholder, director or other person showing good cause; this was an available avenue Plaintiffs chose not to use.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Krafft-Murphy Co., Inc., 82 A.3d 696 (Del. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A dissolved corporation ceases to exist after the § 278 period; a § 279 receiver may manage contingent rights; §§ 280(c) and 281(b) require reserves for later claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. §§ 280(c), 281(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Dissolved corporations must set aside assets for claims arising after dissolution; Tier1's Plan of Dissolution was a § 281(b) plan.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. §§ 311, 312, 314",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The DGCL provides revocation, revival and renewal mechanisms for dissolved or expired charters, which is in tension with Plaintiffs' charter-survival theory (fn. 58).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Oracle Corp. Deriv. Litig., 339 A.3d 1 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Arguments not fairly presented to the trial court are waived on appeal.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Citadel Indus., Inc., 423 A.2d 500 (Del. Ch. 1980)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "After the three-year winding-up period, the corporation no longer has legal existence as a body corporate.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Neem Int'l CV v. Shulman, 2025 WL 3778917 (Del. Ch. Dec. 31, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A party that declines to use DGCL mechanisms (there, reviving a void corporation) cannot invoke incentive arguments to avoid the statutory consequences; the corporation is a necessary party to derivative claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sheehan v. Oblates of St. Francis de Sales, 15 A.3d 1247 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts do not sit as an uberlegislature; desirable changes to statutes are for the General Assembly.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "SDF Funding LLC v. Fry, 2022 WL 2165922 (Del. Ch. June 16, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Failing to argue Rule 42(b)(iii) factors effectively concedes them.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sprint Nextel Corp. v. iPCS, Inc., 2008 WL 2861717 (Del. Ch. July 22, 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The substantial-issue requirement is met when the order decides a main question of law relating to the merits.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Biller v. S-H OpCo Greenwich Bay Manor, LLC (1st Cir. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Survival of an arbitration clause after a commercial contract terminates is not analogous to a charter provision after the corporation's civil death.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "8 Del. C. § 101(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Filing the charter creates the corporation, suggesting the charter dies with it (fn. 58).",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 394",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The DGCL forms part of every charter; cited regarding § 144 (fn. 68).",
+            "role": "background"
+          },
+          {
+            "authority": "In re Reinz Wisconsin Gasket, LLC, 2023 WL 3300042 (Del. Ch. May 8, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A defunct entity ceases to be a body corporate.",
+            "role": "background"
+          },
+          {
+            "authority": "McKee v. Standard Minerals Corp., 156 A. 193 (Del. Ch. 1931)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A renewed charter restores the corporation's former franchises.",
+            "role": "background"
+          },
+          {
+            "authority": "Paul Rivera & Kalibrr, Inc. v. Angkor Cap. Ltd., 2024 WL 3873050 (Del. Ch. Aug. 20, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Statutory authority is needed to prolong a corporation's life beyond dissolution.",
+            "role": "background"
+          },
+          {
+            "authority": "2 David A. Drexler, et al., Delaware Corporation Law and Practice § 40.01",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Revival under §§ 311-314 is neither complicated nor cumbersome.",
+            "role": "background"
+          },
+          {
+            "authority": "Angilla Re, LLC v. Lubert-Adler Real Estate Fund IV, L.P., 2012 WL 1408857 (Del. Super. Mar. 28, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Counsel should not present arguments that have not been thoroughly researched (citing Roca v. E.I. du Pont).",
+            "role": "background"
+          },
+          {
+            "authority": "Elutions Cap. Ventures S.A.R.L. v. Betts, 2022 WL 17075692 (Del. Ch. Nov. 18, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 42 is not a vehicle for re-litigating unsuccessful arguments.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Del. Pub. Schs. Litig., 2022 WL 1220075 (Del. Ch. Apr. 26, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 42 exists to prevent wasteful piecemeal litigation.",
+            "role": "background"
+          },
+          {
+            "authority": "Chemours Co. v. DowDuPont Inc., 2019 WL 2404817 (Del. Ch. June 7, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Certification requires a strict analysis by the trial court.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Cloudflare, Inc. S'holders Litig., 2026 WL 3093369 (Del. Ch. Oct. 16, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No findings of fact are made at the preliminary injunction stage.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Aiolos Bio, Inc. and its founders Adamis and Farooq sought an anti-suit injunction against former Tier1 stockholder Lopez-Marquez's Massachusetts fiduciary-duty suit, based on Tier1's charter forum-selection clause. After Vice Chancellor Cook denied a preliminary injunction on the ground that the charter and clause ceased to exist once Tier1's § 278 wind-up period expired, Plaintiffs sought certification of an interlocutory appeal. The Court found a substantial issue of first impression but held that Factor (H) did not support certification and that the costs outweighed the benefits. The issue appears rare, Plaintiffs' policy arguments ignore the DGCL's receivership, revival and extension mechanisms, and Plaintiffs could still petition for a § 279 receiver, which they chose not to do.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether to certify under Supreme Court Rule 42 an interlocutory appeal from an order denying a preliminary anti-suit injunction. That order rested on the Non-Survival Holding: the Delaware forum-selection clause in the charter of Tier1 Bio, Inc., a dissolved corporation, ceased to exist with the charter once the 8 Del. C. § 278 wind-up period expired.",
+        "coverage_note": "",
+        "disposition": "denied",
+        "fact_check": {
+          "checked": 19,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Application denied. The substantial-issue requirement was met: although the Non-Survival Holding was not the \"sole basis\" for the Order, reversing it would directly affect the merits, and it decided an issue of first impression. Factor (A) (first impression) favored certification. Factor (H) did not, because the Order reaches only charters of corporations past the § 278 wind-up period, and Plaintiffs' arguments about considerations of justice ignore DGCL tools: § 279 receivership, revival under §§ 311-312, §§ 280(c)/281(b) reserves, automatic § 278 extension, laches and estoppel. Equity cannot rewrite the statute. On balance, the lack of any precedent suggested the issue is not pressing enough to skip the appellate queue. Plaintiffs also have an alternative path the Order called sensible: petitioning for a § 279 receiver. In addition, the Court said Plaintiffs' new DGCL-text argument \"could\" be deemed waived and that Biller (new authority) seems inapposite, while leaving fair presentation to the Supreme Court's discretion. It admonished that in expedited first-impression matters the Court relies on counsel to present thoroughly researched arguments.",
+        "key_facts_and_concessions": [
+          "Tier1 filed its certificate of dissolution on June 23, 2023. Lopez-Marquez filed the Massachusetts Action on August 3, 2026, after the three-year § 278 period had expired. Plaintiffs did not argue that § 278's automatic extension was triggered; the Court describes this as \"the conceded lack of an automatic extension.\"",
+          "Plaintiffs emphasized at the preliminary injunction hearing that they were not asking the Court to appoint a receiver or revive Tier1 (fn. 22). They never petitioned under § 279, although the Order said appointment of a receiver \"would seem sensible.\"",
+          "The Order denying the preliminary injunction rested on the Non-Survival Holding. It also relied on Adamis and Farooq's choice not to seek a receiver or revive Tier1, and noted that revival would make the charter \"spring to life\" so the injunction could issue.",
+          "Plaintiffs' Application relies principally on Biller v. S-H OpCo Greenwich Bay Manor, LLC (1st Cir. 2020). Plaintiffs did not present Biller in the preliminary injunction briefing or at oral argument.",
+          "Plaintiffs argued only Rule 42(b)(iii) factors (A) and (H), and so effectively conceded that the other six factors do not favor certification.",
+          "The Massachusetts Action's corporate opportunity claim is, per the Court, a derivative claim and an asset of Tier1, and the corporation is a necessary party to a derivative action (fn. 73).",
+          "Lopez-Marquez executed the written consent approving the Charter, which contains the Forum-Selection Clause. His separate Consulting Agreement with Tier1 selected Massachusetts as its forum.",
+          "Even if the Supreme Court reversed, whether the Forum-Selection Clause supports personal jurisdiction over Lopez-Marquez would still need to be briefed and decided (fn. 50)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a Delaware corporation is past its § 278 wind-up period, a party seeking to enforce its charter provisions should consider petitioning for a § 279 receiver or reviving the corporation, which the Court indicated would revive the charter and permit the injunction. Choosing not to do so both defeated the injunction and weighed against interlocutory review. In expedited first-impression motions, put all supporting authority before the trial court up front; authority first raised in a Rule 42 application invites waiver arguments and little sympathy.",
+        "standard_of_review": "Supreme Court Rule 42(b), applied as a \"strict analysis\" by the trial court. The order must decide a substantial issue of material importance, and the likely benefits of interlocutory review, weighed under the eight Rule 42(b)(iii) factors, must outweigh the probable costs. If the balance is uncertain, certification must be refused."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404500"
+    },
+    {
+      "case_id": "de-404460",
+      "court": "chancery",
+      "date": "2026-12-07",
+      "docket": "C.A. No. 2025-1011-DH (BWD)",
+      "judge": "David, Bonnie W. V.C.",
+      "name": "Lawrence E. Pinczower v. Hava Nation Corp.",
+      "ny_date": "2026-12-07",
+      "ny_processed_at": "2026-12-07T19:30:53-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [],
+        "authorities_cited": [
+          {
+            "authority": "Ct. Ch. R. 144(c)(2)(A)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A party may take exceptions to any Report only after entry of the Final Report.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(2)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A \"Final Report\" is a Report that concludes a referred action or dispute.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Washington v. State, 844 A.2d 293 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Trial courts have significant control over and discretion in managing their dockets and scheduling cases, so a party may move to lift the stay of exceptions.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Garland v. Indep. Oil & Gas Co., 156 A. 263 (Del. Ch. 1931)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court may relax its procedural rules in the interest of expedition and economy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Numoda Corp. v. Vurimindi, 2023 WL 355181 (Del. Ch. Jan. 23, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited with \"cf.\": the Court's inherent discretion to oversee its docket includes discretion to implement or lift a stay.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Luthra v. HIR Hldgs. LP, 2026 WL 2296616 (Del. Ch. Aug. 10, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 144 contemplates exceptions to any decision of a Magistrate in Chancery; such rulings are reviewed de novo (fn. 1).",
+            "role": "background"
+          },
+          {
+            "authority": "DiGiacobbe v. Sestak, 743 A.2d 180 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Magistrate in Chancery rulings, findings and recommendations are subject to de novo review because a Magistrate is not a constitutionally appointed judicial officer (quoted via Luthra, fn. 1).",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 23.1; Ct. Ch. R. 12(b)(6)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Rules under which the defendants moved to dismiss in the motion the Report resolved.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Lawrence E. Pinczower filed exceptions to a Magistrate in Chancery's report on the defendants' Rule 23.1 and 12(b)(6) motion. The report recommended dismissing nine of eleven counts and retaining jurisdiction over two legal claims (Counts V and VI). Vice Chancellor David dismissed the Exceptions as premature under Rule 144(c)(2)(A) because the report did not conclude the action and was not designated a Final Report. The Court noted that the plaintiff may move to lift the stay of exceptions under the Court's docket-management discretion.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 8
+        },
+        "core_legal_issue": "Whether a plaintiff may take exceptions under Ct. Ch. R. 144 to a Magistrate in Chancery's report on a Rule 23.1/12(b)(6) motion to dismiss that recommends dismissal of nine of eleven counts but sustains two, where the report does not conclude the action and was not designated a Final Report.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 8,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "first move to lift the stay of exceptions",
+              "evidence": "If the plaintiff believes there is an appropriate basis to lift the stay of exceptions, nothing in Rule 144 precludes him from so moving. But in the absence of a motion to lift the stay of exceptions, the Exceptions are procedurally improper",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court says exceptions are premature before a Final Report, and the plaintiff may move to lift the stay; absent such a motion, exceptions are dismissed.",
+              "problem": "The Court did not say that moving to lift the stay would make the exceptions proper; it only said nothing in Rule 144 precludes such a motion if there is an appropriate basis, and the outcome of such a motion is not decided.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Exceptions were dismissed as procedurally improper and premature. Rule 144(c)(2)(A) permits exceptions only after entry of a Final Report, and Rule 144(b)(2) defines a Final Report as one that concludes the referred action. The Report sustains Counts V and VI and was not designated a Final Report, so it does not qualify. The Court noted that nothing in Rule 144 precludes the plaintiff from moving to lift the stay of exceptions if he believes there is an appropriate basis, given the Court's discretion to control its docket. Absent such a motion, the Exceptions must be dismissed. The Court did not reach the merits of the Exceptions.",
+        "key_facts_and_concessions": [
+          "The Magistrate in Chancery's October 1, 2026 Report recommended dismissing nine of eleven counts in the verified complaint and retaining jurisdiction over two remaining legal claims (Counts V and VI).",
+          "The Report does not conclude the action because it sustains two claims.",
+          "The Magistrate in Chancery did not designate the Report as a Final Report.",
+          "The plaintiff \"does not challenge the recommendations allowing Counts V and VI to proceed and retaining jurisdiction under the cleanup doctrine.\"",
+          "The plaintiff filed exceptions to various aspects of the Report without first moving to lift the stay of exceptions."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Before filing exceptions to a Magistrate in Chancery's report that leaves claims pending and is not designated a Final Report, first move to lift the stay of exceptions, or wait for entry of the Final Report. Otherwise the exceptions will be dismissed as premature under Rule 144(c)(2)(A).",
+        "standard_of_review": "Not stated; the Court decided a procedural question under Ct. Ch. R. 144(c)(2)(A). Footnote 1 notes that a Magistrate in Chancery's legal and factual rulings are subject to de novo review by the Chancellor or a Vice Chancellor, but the Court did not reach the merits of the Exceptions."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404460"
+    },
+    {
+      "case_id": "de-404480",
+      "court": "chancery",
+      "date": "2026-12-07",
+      "docket": "C.A. No. 2026-0756-LM (BWD)",
+      "judge": "David, Bonnie W. V.C.",
+      "name": "Minnie Sarwal v. NephroSant, Inc.,",
+      "ny_date": "2026-12-07",
+      "ny_processed_at": "2026-12-07T19:30:53-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "NephroSant's argument that Plaintiff cannot be advanced \"mixed fees\" because the work defending the advanceable counterclaims was the same work needed to prosecute her non-advanceable indemnification claim: rejected; where fees cannot be apportioned with rough precision or the work was useful for both sets of claims, the fees are advanced in whole (Holley; Paolino).",
+          "NephroSant's argument that Section 12(d) permits advancement of fees-on-fees only to the extent Plaintiff is successful in the Delaware Action: rejected as turning advancement \"on its head\"; the success condition attaches to indemnification only, and advancement of expenses \"prior to its final disposition\" would be meaningless if it awaited success.",
+          "NephroSant's argument that the post-trial ruling that Plaintiff failed to act in good faith and is not entitled to indemnification ends her advancement right: rejected; advancement continues until \"final disposition,\" meaning the final, non-appealable conclusion, and Plaintiff has not exhausted her appeals.",
+          "NephroSant's exception to the Report's conclusion that Section 8 requires advancement of fees for defending the counterclaims in the Delaware Action: rejected because counterclaim defense falls within no Section 7 exclusion.",
+          "NephroSant's argument that fees-on-fees should be denied if its other exceptions were sustained: denied because none was sustained."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Indemnification Agreement § 8",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Mandatory advancement for any Proceeding prior to final disposition, except Proceedings or parts for which indemnity is not permitted under the Agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Indemnification Agreement § 7(d)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Excludes indemnity (and thus advancement) for Proceedings initiated by Indemnitee, so affirmative claims are not advanceable; counterclaim defense is not excluded.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Indemnification Agreement § 12(d)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Success condition governs indemnification of fees-on-fees, not advancement, which is separately mandated subject to Section 8.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Holley v. Nipro Diagnostics, Inc., 2015 WL 4880418 (Del. Ch. Aug. 14, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fees not apportionable with rough precision, or useful for both advanceable and non-advanceable claims, are advanced in whole; fees that would have been incurred independently in the advanceable defense are wholly advanceable.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Paolino v. Mace Sec. Int'l, Inc., 985 A.2d 392 (Del. Ch. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rejected the argument that no sum is advanceable where prosecuting affirmative claims and defending counterclaims are indistinguishable; all reasonable expenses must be advanced.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sun-Times Media Gp., Inc. v. Black, 954 A.2d 380 (Del. Ch. 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "\"Final disposition\" means the final, non-appealable conclusion of the proceeding.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Trascent Mgmt. Consulting, LLC v. Bouri, 2018 WL 4293359 (Del. Ch. Sept. 10, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rejected immediate reimbursement of advanced sums after a post-trial opinion because advancement continues until a final, non-appealable order.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "DiGiacobbe v. Sestak, 743 A.2d 180 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "De novo review of a Magistrate in Chancery's determinations on exceptions.",
+            "role": "background"
+          },
+          {
+            "authority": "Sarwal v. NephroSant, Inc., 2026 WL 3443189 (Del. Ch. Nov. 12, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Post-trial ruling in the Delaware Action finding fiduciary breach, $7,952,683.84 in damages, and no indemnification entitlement.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Former CEO and director Dr. Minnie Sarwal sued NephroSant, Inc. for advancement under a 2020 Indemnification Agreement. A Magistrate in Chancery's letter report on cross-motions for summary judgment recommended advancement of her fees defending NephroSant's counterclaims in the Delaware Action, of overlapping \"mixed fees,\" and of fees-on-fees, and NephroSant took exceptions. On de novo review, Vice Chancellor David affirmed, holding that non-apportionable or dual-use work is advanced in whole, that Section 12(d)'s success requirement governs indemnification rather than advancement, and that the Court's intervening post-trial ruling against Sarwal does not cut off advancement before a final, non-appealable judgment.",
+        "citation_check": {
+          "not_checked": 3,
+          "not_found": 0,
+          "verified": 6
+        },
+        "core_legal_issue": "Whether, under an indemnification agreement mandating advancement \"in connection with any Proceeding prior to its final disposition\" except for any Proceeding (or part) for which indemnity is not permitted, a former CEO/director must be advanced fees for defending the company's counterclaims in her own indemnification suit, including overlapping \"mixed fees\" and fees-on-fees, notwithstanding a later post-trial ruling against her on indemnification and fiduciary duty that is not yet final and non-appealable.",
+        "coverage_note": "",
+        "disposition": "denied",
+        "fact_check": {
+          "checked": 16,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Exceptions denied; the Report's conclusions are affirmed. Section 8 requires advancement of Plaintiff's fees for defending NephroSant's counterclaims in the Delaware Action because that defense falls within no Section 7 exclusion. Although Plaintiff's affirmative claims are not advanceable under Sections 7(d) and 8, overlapping \"mixed fees\" are advanced in whole under Holley and Paolino. Section 12(d)'s success condition applies only to indemnification, so fees-on-fees are advanceable. The post-trial ruling denying indemnification does not end advancement because the Delaware Action has not reached final disposition, i.e., a final, non-appealable conclusion, and Plaintiff has not exhausted her appellate rights. The Court decided the exceptions without oral argument.",
+        "key_facts_and_concessions": [
+          "Section 8 of the October 29, 2020 Indemnification Agreement requires advancement of Expenses \"in connection with any Proceeding prior to its final disposition\" but does not apply to \"any Proceeding (or any part of any Proceeding) for which indemnity is not permitted under this Agreement.\"",
+          "Section 7(d) excludes indemnity for Proceedings \"initiated by Indemnitee\" absent listed exceptions; the Court agreed with NephroSant that Plaintiff's affirmative claims are not advanceable because those exceptions do not apply.",
+          "Plaintiff initiated the Delaware Action seeking indemnification for the Special Committee Investigation; NephroSant counterclaimed for declaratory relief on indemnification, declaratory relief on set-off under a promissory note, computer-related offenses, and breach of fiduciary duty.",
+          "Defense of NephroSant's counterclaims falls within none of the Section 7 exclusions.",
+          "Section 12(d) conditions indemnification of fees-on-fees on Plaintiff being \"successful in such action,\" but separately provides that the Company \"shall ... advance such Expenses ... subject to the provisions of Section 8.\"",
+          "After the Report issued, the Court's November 12, 2026 post-trial opinion in the Delaware Action held Plaintiff breached her fiduciary duties, owes $7,952,683.84 in damages, and is not entitled to indemnification for the Special Committee Investigation (fn. 1).",
+          "Plaintiff has not exhausted her appellate rights in the Delaware Action.",
+          "NephroSant's argument that the post-trial ruling ends advancement appears in its reply brief on exceptions; the Court decided it on the merits without oral argument."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Under \"prior to its final disposition\" advancement language, a company should not expect a post-trial win, even with findings of bad faith and no indemnification, to stop advancement before the judgment is final and non-appealable. Apportionment challenges will fail where work defending counterclaims overlaps with the indemnitee's non-advanceable affirmative claims.",
+        "standard_of_review": "De novo review of the Magistrate in Chancery's record and determinations on exceptions (DiGiacobbe v. Sestak)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404480"
+    }
+  ],
+  "ny_date": "2026-12-07"
 }

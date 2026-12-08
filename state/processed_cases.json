@@ -1964,13 +1964,41 @@
       "name": "Meteora Capital LLC v. Tzuo, et al.",
       "processed_at": "2026-12-04T21:54:02-05:00",
       "status": "ok"
+    },
+    "de-404460": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-1011-DH (BWD)",
+      "name": "Lawrence E. Pinczower v. Hava Nation Corp.",
+      "processed_at": "2026-12-07T19:30:53-05:00",
+      "status": "ok"
+    },
+    "de-404480": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0756-LM (BWD)",
+      "name": "Minnie Sarwal v. NephroSant, Inc.,",
+      "processed_at": "2026-12-07T19:30:53-05:00",
+      "status": "ok"
+    },
+    "de-404490": {
+      "court": "supreme",
+      "docket": "496, 2025",
+      "name": "Hanzer v. State",
+      "processed_at": "2026-12-07T19:30:53-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404500": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-1133-NAC",
+      "name": "Aiolos Bio, Inc., et al. v. Agustin J. Lopez-Marquez,",
+      "processed_at": "2026-12-07T19:30:53-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-04T21:54:02-05:00",
+  "last_checked_ny": "2026-12-07T19:30:53-05:00",
   "page_hashes": {
-    "chancery": "0822c68cde92e811221865dd3af2d901b59af521da59cdc59e2eb263e76b4bee",
+    "chancery": "2150cdab51f3863368a0a4904b5bc5769353f23f5684f29dd08c0daddf0b6916",
     "superior": "e95d9730e26eb13677e781b71b5439da4b696966419e3c51c483d51927f692ce",
-    "supreme": "9814d102a4b57923afa0f3884989f901ddfc7216ea309043d1b281ff31e38644"
+    "supreme": "80c92099a54c2e4bd2dd6d69b9e207d985cebf549d7cb60c15f6bbb2427b9ac6"
   }
 }
