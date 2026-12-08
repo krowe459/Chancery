@@ -1972,6 +1972,13 @@
       "processed_at": "2026-12-07T19:30:53-05:00",
       "status": "ok"
     },
+    "de-404470": {
+      "court": "supreme",
+      "docket": "58, 2026",
+      "name": "Pierce v. State",
+      "processed_at": "2026-12-08T17:23:15-05:00",
+      "status": "out_of_scope"
+    },
     "de-404480": {
       "court": "chancery",
       "docket": "C.A. No. 2026-0756-LM (BWD)",
@@ -1992,13 +1999,27 @@
       "name": "Aiolos Bio, Inc., et al. v. Agustin J. Lopez-Marquez,",
       "processed_at": "2026-12-07T19:30:53-05:00",
       "status": "ok"
+    },
+    "de-404510": {
+      "court": "supreme",
+      "docket": "265, 2026",
+      "name": "Sadler v. State",
+      "processed_at": "2026-12-08T17:23:15-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404520": {
+      "court": "superior",
+      "docket": "N23C-04-059 DJB",
+      "name": "Bowman v. Duran-Mardigal, et al.",
+      "processed_at": "2026-12-08T17:23:15-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-07T19:30:53-05:00",
+  "last_checked_ny": "2026-12-08T17:23:15-05:00",
   "page_hashes": {
     "chancery": "2150cdab51f3863368a0a4904b5bc5769353f23f5684f29dd08c0daddf0b6916",
-    "superior": "e95d9730e26eb13677e781b71b5439da4b696966419e3c51c483d51927f692ce",
-    "supreme": "80c92099a54c2e4bd2dd6d69b9e207d985cebf549d7cb60c15f6bbb2427b9ac6"
+    "superior": "57a84a48afacffc6a55a529d34743b47cb21e8c26c921f15345dcd1c8dea9055",
+    "supreme": "25438fb44ee8caf70b0ece0eef13a623ed644f56a044019dac617222ab397fec"
   }
 }
