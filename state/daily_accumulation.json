@@ -455,6 +455,710 @@
         "standard_of_review": "De novo review of the Magistrate in Chancery's record and determinations on exceptions (DiGiacobbe v. Sestak)."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404480"
+    },
+    {
+      "case_id": "de-404610",
+      "court": "chancery",
+      "date": "2026-12-09",
+      "docket": "C.A. No. 2023-0012-DG",
+      "judge": "Gibbs M.",
+      "name": "ARxIUM Inc., et al. v. Parata Systems, LLC, et al.",
+      "ny_date": "2026-12-09",
+      "ny_processed_at": "2026-12-09T20:29:38-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' pursuit of damages discovery measured by Defendants' gains (Interrogatory Nos. 11, 12, 16): rejected. Under Strassburger the traditional measure is compensatory damages for the plaintiff's proven actual loss, and the Complaint pleads Plaintiffs' harm, not Defendants' gain. The protective order was granted as to these interrogatories.",
+          "Plaintiffs' argument that Interrogatory Nos. 13 and 14 (number of Central Fill contracts and the employees who secured them) are relevant to whether improper solicitation caused customers to leave ARxIUM: rejected. \"How many\" contracts Defendants have does not show that Plaintiffs lost customers or who solicited them; No. 14 is tied to No. 13.",
+          "Defendants' objection that Interrogatory No. 9 was unduly burdensome because \"systems\" was undefined and it reached all employees over fifteen years: rejected in substance. Defendants could have given some substantive response, and must answer as to Central Fill from March 29, 2018.",
+          "Defendants' objection that \"precise source\" and \"critical software\" in Interrogatory No. 10 were vague: rejected. Defendants did not address it further in their brief, and, as Plaintiffs clarified it, the interrogatory seeks evidence relevant to the alleged NDA breach.",
+          "Defendants' overbreadth, burden and vagueness objections to RFP No. 8: held to be inadequate boilerplate under Wright v. SLWM. Defendants had to produce on the portions they understood (\"proposed purchase\") and explain how they would interpret the rest. The Court found no duty to supplement on \"interest\" because the parties had not reached agreement at meet-and-confers.",
+          "Defendants' objection to RFP No. 10 that the agreements are already in ARxIUM's possession as exhibits to the Complaint: rejected. Possession is no automatic bar given ARxIUM's turnover and the possibility that key employees took contracts, and there was no serious burden argument.",
+          "Defendants' objection that \"preferred list\" in RFP No. 13 was vague, ambiguous and argumentative: rejected in light of Plaintiffs' January 22, 2026 clarification. A desire to hire identified ARxIUM employees may have motivated exploring the OptiFill acquisition.",
+          "Defendants' objections that RFP No. 9 was overbroad and that \"strategy\" and \"system\" were vague: resolved by narrowing production to documents on the contemplated or actual development of Central Fill from February 17, 2017.",
+          "Defendants' request to limit Deposition Topic No. 5 to \"non-privileged, factual negotiations\" over the 2019 OptiFill acquisition: declined. Plaintiffs may test Defendants' stated basis for the 2019 meetings and diligence through their discussions and communications, within February 17, 2017 through June 13, 2020.",
+          "Both parties' requests for fees and costs on the Motion to Compel: denied under Rule 37(a)(4)(C). Each side bears its own, because Plaintiffs won only part of the interrogatory dispute and Defendants, though not prevailing on the rest, obtained clarification or narrowing."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Ct. Ch. R. 26(b)(1)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Discovery extends to non-privileged matter relevant to any party's claim or defense and proportional to the needs of the case; applied to deny damages discovery keyed to Defendants' gains.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Strassburger v. Earley, 752 A.2d 557 (Del. Ch. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The traditional measure of damages is compensatory, compensating the plaintiff for proven actual loss caused by the defendant's wrongful conduct.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wright v. SLWM, LLC, 341 A.3d 551 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A responding party must specifically object to what is vague or ambiguous and explain how it will interpret the request to make a good-faith effort to respond; an objection that does not do both is inadequate.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 37(a)(4)(C)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "When a motion is granted in part and denied in part, the Court may apportion reasonable expenses in a just manner; applied to have each party bear its own fees and costs.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 12(b)(6)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Procedural basis of the earlier partial dismissal.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 30(b)(6)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Basis for the noticed entity depositions.",
+            "role": "background"
+          },
+          {
+            "authority": "Asset Purchase Agreement § 5.3(j) (Employee Non-Solicitation Provision)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Restricts Defendants from soliciting ARxIUM's employees for a certain period.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "ARxIUM Canada and ARxIUM USA sued Parata and TCGRx over alleged solicitation of key OptiFill employees in breach of an APA non-solicitation provision and an NDA. After partial dismissal, they moved to compel interrogatory answers and documents and to extend discovery, and Defendants cross-moved for a protective order covering interrogatories, RFPs and Rule 30(b)(6) topics. The Magistrate in Chancery narrowed most requests to the Central Fill solution and dispute-related date ranges. The Court held Defendants' boilerplate vagueness objections inadequate under Wright v. SLWM, but barred discovery into Defendants' gains and contract counts because the compensatory measure and the Complaint focus on Plaintiffs' losses. It denied fee-shifting and extended fact discovery 90 days despite finding Plaintiffs caused the delay, because Defendants' repeated objections contributed and neither side acted in bad faith.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 6
+        },
+        "core_legal_issue": "Whether, in an action where only breach of contract (an APA Employee Non-Solicitation Provision and an NDA) and injunctive relief claims against Parata and TCGRx survive, Plaintiffs could compel further interrogatory answers, document production and Rule 30(b)(6) testimony on Defendants' Central Fill business, their 2019 interest in buying OptiFill, their customers and their gains. Also at issue: whether Defendants' vagueness and overbreadth objections justified withholding discovery or a protective order, and whether the fact discovery deadline should be extended.",
+        "coverage_note": "",
+        "disposition": "recommended: granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "the Court refused discovery into Defendants' gains and customer counts because the Complaint pleaded Plaintiffs' own harm",
+              "evidence": "I disagree that “how many” contracts Defendants have demonstrates that Plaintiffs lost customers or who solicited customers. Interrogatory No. 13 does not seek relevant evidence",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court refused the customer-count interrogatories because contract counts do not show lost customers or who solicited them, not because the Complaint pleaded Plaintiffs' own harm.",
+              "problem": "The pleading-focus rationale applied to the gains interrogatories, while the customer-count interrogatories were refused for lack of relevance to lost customers or solicitation.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate in Chancery issued an order stating \"This is not a final report. Exceptions are stayed.\"\n\nInterrogatories: supplemental responses granted in part and denied in part. No supplement is required for No. 8, which Plaintiffs narrowed at argument. Defendants must supplement No. 9 as to Central Fill from March 29, 2018; absent another agreement, they must identify all individuals who \"give inputs\" into the Central Fill process, machines or programs, and their supervisors. For No. 10, Defendants must identify any ARxIUM employee or former employee who provided information on, or helped implement or modify, Central Fill software, from February 17, 2017 to service of the interrogatories; absent a narrower agreement, the answer covers \"all software.\" Both supplements are due within 15 days. The protective order is granted as to Nos. 11, 12 and 16, because the compensatory measure and the Complaint focus on Plaintiffs' loss, and as to Nos. 13 and 14 as irrelevant.\n\nRFPs: Nos. 8, 9, 10 and 13 are granted as narrowed, with production within 30 days:\n- No. 8: documents on the possibility of acquiring OptiFill, from February 17, 2017 to RFP service.\n- No. 9: documents on contemplated or actual Central Fill development, for the same period.\n- No. 10: contracts between Plaintiffs and Defendants.\n- No. 13: internal communications from February 17, 2017 to March 29, 2018 identifying or discussing ARxIUM employees considered as potential hires; if none exist, Defendants must say so.\n\nDeposition topics: the protective order is granted in part and denied in part.\n- Topic 5 is not limited to \"factual negotiations\" but is confined to February 17, 2017 through June 13, 2020.\n- Topic 6: Defendants must first disclose which, if any, Key OptiFill Employees solicited each of the five customers after that employee began discussing employment with Defendants. Plaintiffs may then depose only on those customers.\n- Topic 7 is limited to Central Fill accounts acquired after the solicitation of the Key OptiFill Employees.\n- Topic 2, listed among the disputed topics in recital V, is not separately addressed.\n\nFees: each side bears its own fees and costs.\n\nSchedule: the Motion to Extend is granted. Fact discovery is extended 90 days, measured from Defendants' indication of compliance with the production order (due within the 30-day deadline). The Court will hear further disputes over that production. The parties must submit a proposed revised scheduling order within 10 days.",
+        "key_facts_and_concessions": [
+          "After Vice Chancellor Cook's December 4, 2024 partial grant of the Rule 12(b)(6) motion, only the claims for injunctive relief and breach of contract against Parata and TCGRx remain.",
+          "At oral argument Plaintiffs agreed to limit Interrogatory No. 8 to Central Fill and OptiFill, which the Court treated as identifying the \"system\" and satisfying that interrogatory; Nos. 13 and 14 were limited to Central Fill as a result.",
+          "The Complaint's allegations of irreparable harm and damages \"focus[] almost entirely on Plaintiffs' harm, not Defendants' gain\" (e.g., loss of key employees and institutional knowledge, an unstaffed OptiFill business, inability to bid on projects).",
+          "At oral argument Defendants described Central Fill as both a \"product\" and a \"machine or series of machines\" configured so that \"inputs can be given.\" From this the Court inferred that Central Fill involves a process, hardware and software.",
+          "Defendants contend that the basis for their 2019 meetings and diligence was the potential purchase of the OptiFill business. Negotiations over that purchase ended June 13, 2019.",
+          "On RFP No. 8, Defendants objected that \"interest\" was vague but did not challenge the term \"proposed purchase.\" On RFP No. 10, Plaintiffs' counsel represented that there had been turnover at ARxIUM.",
+          "Plaintiffs could not explain how they selected the five customers named in Deposition Topic No. 6.",
+          "Fact discovery was set to close January 30, 2026, and Plaintiffs moved to compel on January 28. The Court found Plaintiffs caused the four-month delay and could have sought relief sooner, but found no bad faith. Defendants acknowledged at argument that Plaintiffs needed to \"have their discovery.\""
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Responding parties should identify the specific term they find vague, state how they will interpret it, and produce on the portions they understand; bare vagueness and overbreadth objections will not support withholding or a protective order. Requesting parties should tie damages discovery to the loss theory actually pleaded, since the Court refused discovery into Defendants' gains and customer counts because the Complaint pleaded Plaintiffs' own harm.",
+        "standard_of_review": "Not stated as such. The Court applied the relevance and proportionality standard of Ct. Ch. R. 26(b)(1) and the expense-apportionment standard of Ct. Ch. R. 37(a)(4)(C)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404610"
+    },
+    {
+      "case_id": "de-404590",
+      "court": "chancery",
+      "date": "2026-12-09",
+      "docket": "C.A. No. 2024-0790-KSJM",
+      "judge": "McCormick, C.",
+      "name": "In re Paramount Global Class B Merger Litigation",
+      "ny_date": "2026-12-09",
+      "ny_processed_at": "2026-12-09T20:29:38-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [],
+        "authorities_cited": [
+          {
+            "authority": "Ct. Ch. R. 23(d)(4)(A)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Codifies the eight Hirt factors governing selection of class leadership.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Hirt v. U.S. Timberlands Serv. Co., 2002 WL 1558342 (Del. Ch. July 3, 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Source of the factors for choosing lead plaintiff and lead counsel.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Fox Corp. Deriv. Litig., 307 A.3d 979 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Leadership selection is a \"constructive hiring decision.\" Economic stakes create no formalistic rankings and may be considered in absolute terms and as a share of the plaintiff's portfolio.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Revlon, Inc. S'holders Litig., 990 A.2d 940 (Del. Ch. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted through Fox: the relevant question is whether a plaintiff owns a sufficient stake to give it an incentive to monitor counsel and play a meaningful role.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Invs. Bancorp, Inc. S'holder Litig., 2016 WL 4257503 (Del. Ch. Aug. 12, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A \"better\" complaint is one that provides more factual fodder to defeat a motion to dismiss.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Trulia, Inc. S'holder Litig., 129 A.3d 884 (Del. Ch. 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Policy against incentivizing wasteful litigation tropes; supported the concern that the NYC Funds' approach could be emulated as an end-run around Section 220.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Skechers Class Action Merger Litig., 2026 WL 2389156 (Del. Ch. Aug. 14, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fee-cap arrangements show that plaintiffs are mindful of protecting the class from excessive fees.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Books-and-records process that the Chicago/Rhode Island Group used and that the Court did not want to see circumvented.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Columbia Pipeline Gp., Inc. S'holder Litig., C.A. No. 12152-VCL (Del. Ch. May 25, 2016) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Selecting leadership is a hiring decision on behalf of the class.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Endeavor Gp. Hldgs., Inc. S'holders' Litig., 2025 WL 2754367 (Del. Ch. Sep. 29, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted through Skechers on fee caps.",
+            "role": "background"
+          },
+          {
+            "authority": "Ryan v. Mindbody, Inc., 2019 WL 4805820 (Del. Ch. Oct. 1, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A small ownership stake may reduce incentive to monitor counsel.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Del Monte Foods Co. S'holders Litig., 2010 WL 5550677 (Del. Ch. Dec. 31, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Mindbody on agency costs of small stakes.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Facebook, Inc. Deriv. Litig., 2021 WL 4552158 (Del. Ch. Oct. 5, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Fox on relative versus absolute stakes.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Viacom Inc. S'holders Litig., C.A. No. 2019-0948-KSJM (Del. Ch. July 25, 2023) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "BLBG and Robbins Geller's $122.5 million settlement against key defendants.",
+            "role": "background"
+          },
+          {
+            "authority": "In re CBS Corp. S'holder Class Action and Deriv. Litig., C.A. No. 2020-0111-SG (Del. Ch. Sep. 6, 2023) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Prickett and Kessler Topaz's $167.5 million settlement against key defendants.",
+            "role": "background"
+          },
+          {
+            "authority": "Metro. Water Reclamation Dist. Ret. Fund v. Paramount Glob., 2026 WL 1623142 (Del. Ch. June 5, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Chicago plaintiffs' successful Section 220 trial.",
+            "role": "background"
+          },
+          {
+            "authority": "State of R.I. Off. of Gen. Treasurer v. Paramount Glob., 331 A.3d 179 (Del. Ch. 2025), aff'd, 361 A.3d 900 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rhode Island's successful Section 220 action.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Two groups of institutional and individual plaintiffs, the NYC Funds and the Chicago/Rhode Island Group, cross-moved for appointment as lead plaintiffs and lead counsel in class litigation over the Paramount Global–Skydance merger, alleging that Shari Redstone forced through a sale unfair to Class B stockholders. Chancellor McCormick found nearly every Rule 23(d)(4)(A) factor neutral: both counsel teams were elite, both complaints were strong, the stakes counterbalanced, and both proposed fee caps. The Court appointed the Chicago/Rhode Island Group because it pursued successful Section 220 actions, while the NYC Funds obtained their pre-complaint documents through discovery received in exchange for withdrawing an injunction motion. The Court did not fault that approach here but declined to incentivize it as a potential end-run around Section 220.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 17
+        },
+        "core_legal_issue": "Whether, under the Hirt factors codified in Court of Chancery Rule 23(d)(4)(A), the NYC Funds or the Chicago/Rhode Island Group (and their counsel) should be appointed lead plaintiffs and lead counsel for Paramount Global's former Class B stockholders challenging the Paramount–Skydance Media, LLC merger, where the competing groups were otherwise evenly matched.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 11,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Factor four (performance to date) favored the Chicago/Rhode Island Group because it obtained documents through successful Section 220 enforcement actions.",
+              "evidence": "The fourth factor ... weighs in favor of the Chicago/Rhode Island Group. ... This policy determination is perhaps more of an “other matter” relevant to factor eight than a commentary on the performance in the litigation to date",
+              "field": "holding",
+              "index": null,
+              "opinion_says": "The Court found factors one, two, three, five, six, seven neutral, factor eight also neutral on fee caps, and said the Trulia-based policy concern weighed in favor of Chicago/Rhode Island, perhaps under factor eight rather than factor four.",
+              "problem": "The summary is mostly accurate and acknowledges the factor-four/eight ambiguity, but the Court's stated reason for favoring them was the policy concern about incentivizing end-runs around Section 220, not merely that they obtained documents through 220 actions.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "Counterbalancing portfolio-concentration evidence and fee-cap proposals can neutralize an opponent's larger absolute stake.",
+              "evidence": "I do not wish to incentivize the wasteful litigation trope that Trulia and other cases helped to reduce. ... this counterbalances the slightly smaller holding of the Chicago/Rhode Island Group in absolute terms.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court favored the Section 220 group on policy grounds despite finding the NYC approach appropriate, and found the portfolio concentration counterbalanced the smaller absolute stake; fee caps were neutral because both had them.",
+              "problem": "The Court found only the portfolio-concentration evidence counterbalanced the stake difference; fee caps were considered under factor eight, not as neutralizing the stake difference.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Chancellor appointed the Chicago/Rhode Island Group and its counsel as lead in what the Court called \"an extremely close call,\" and entered that group's proposed order simultaneously with the decision. The Court found factors one, two, three, five, six and seven neutral; on factor eight, the stage-based fee caps were also neutral. Factor four (performance to date) favored the Chicago/Rhode Island Group because it obtained documents through successful Section 220 enforcement actions. The NYC Funds instead withdrew their Section 220 demand, pursued an injunction over the illusory Project Rise offer, and traded withdrawal of that motion for targeted discovery that they used to bolster their complaint. The Court did not fault the NYC Funds: it credited their timely withdrawal and deemed their use of discovery typical and appropriate. It stated that no end-run around Section 220 occurred here. It nonetheless did not wish to incentivize others to use that approach as an end-run around Section 220, citing Trulia. The Court described this as a policy determination \"perhaps more of an 'other matter' relevant to factor eight,\" and it tipped the balance to an \"ever-so-slight\" advantage.",
+        "key_facts_and_concessions": [
+          "The NYC Funds withdrew their Section 220 demand to pursue an injunctive action over a competing and seemingly superior offer from Project Rise Partners. That offer \"turned out\" to be illusory, and the NYC Funds then withdrew their preliminary injunction motion \"in exchange for targeted discovery from the defense group.\"",
+          "The NYC Funds used that discovery to bolster their complaint \"to great effect\", including by citing sell-side valuation materials that the other plaintiffs could not access.",
+          "The Chicago/Rhode Island Group members brought successful Section 220 enforcement actions. The Chicago funds and Mendelsohn won at trial (2026 WL 1623142); Rhode Island prevailed on exceptions and on appeal (331 A.3d 179, aff'd, 361 A.3d 900) (fn. 8).",
+          "Both complaints were rated equally strong: 278 pages and 671+ paragraphs (NYC Funds) versus 272 pages and 591+ paragraphs (Chicago/Rhode Island). The NYC Funds assert a count against the special committee defendants, while the Chicago/Rhode Island Group instead pleads a fraud-on-the-committee theory.",
+          "On stakes, the NYC Funds held just under 2.5 million Class B shares (0.4%, about $27.4 million), a sliver of more than $300 billion in assets under management. The Chicago/Rhode Island Group held 1.58 million shares (0.2%, about $16.5 million), but one individual member invested 11% of his marketable-securities portfolio in Paramount.",
+          "The NYC Funds proposed Grant & Eisenhofer as sole lead counsel. The Chicago/Rhode Island Group proposed BLBG and Robbins Geller as co-lead counsel; those firms (and additional counsel Prickett and Kessler Topaz) previously litigated successfully against key defendants in Viacom and CBS.",
+          "Both groups proposed stage-based fee caps (fn. 13).",
+          "No one identified any conflict between counsel or the parties and class members."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "In a close leadership contest, the Court may favor the group that built its complaint through Section 220 enforcement over one that obtained comparable documents via discovery tied to an injunction motion, even where the latter approach was appropriate. Groups competing for lead should consider pursuing books-and-records demands rather than abandoning them. Counterbalancing portfolio-concentration evidence and fee-cap proposals can neutralize an opponent's larger absolute stake.",
+        "standard_of_review": "Hirt factors as set forth in Ct. Ch. R. 23(d)(4)(A), applied as a \"hiring decision on behalf of the Class\" and weighed as a whole."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404590"
+    },
+    {
+      "case_id": "de-404580",
+      "court": "chancery",
+      "date": "2026-12-09",
+      "docket": "C.A. No. 2026-0810-JTL",
+      "judge": "Laster V.C.",
+      "name": "Kaul v. CloudFlare, Inc.",
+      "ny_date": "2026-12-09",
+      "ny_processed_at": "2026-12-09T20:29:38-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "The Company's argument that \"inconsistent\" means \"contradictory\": rejected. Dictionaries treat contradiction as only one narrow kind of inconsistency, and reading \"adopt any provision . . . inconsistent with\" as contradiction would make it surplusage alongside \"amend or repeal.\"",
+          "The Company's surplusage rejoinder (fn. 87), that \"inconsistent with\" still reaches a new article directly contradicting Article V: rejected. That reading would offer little more than protection against obvious mistakes.",
+          "The Company's argument that \"[a]bsolutely nothing changes\" in Article V, as shown by a redline with no Article V markup: rejected. The redline shows only that Article V is not amended or repealed; it does not answer whether inconsistent provisions are adopted.",
+          "The Company's argument that the amendments neither permit anything Article V prohibits nor prohibit anything it allows: rejected. That would matter only under a contradiction standard, and the drafters chose \"inconsistent with.\"",
+          "The Company's slippery-slope argument that any new class or series of stock, or any share issuance, would trigger a supermajority vote: rejected under Airgas because the Court need not define everything consistent with Article V. Issuances within authorized Class A/B amounts are not inconsistent, Article IV is not covered, and some blank-check preferred uses must be consistent given Article VI.",
+          "The Company's argument that Phillips and Airgas are irrelevant because the Two-Thirds Provision refers to specified articles, not the charter's overall governance plan: rejected. The question is what \"inconsistent with\" means, and here it means inconsistent with the plan of governance envisioned by those articles.",
+          "The Company's attempt to distinguish Phillips as an equitable ruling (fn. 96): rejected. Chancellor Allen applied § 109(b) and conducted a Berle I analysis, mentioning equity only as an additional consideration.",
+          "The Company's argument that the plaintiff relies on the \"zeitgeist\" or \"spirit\" of Article V: rejected. The analysis compares the IPO Charter and the New Charter and turns on plain language.",
+          "The Company's oral-argument contention that the plaintiff dressed an unfairness claim in legal garb: rejected. Noncompliance with the Two-Thirds Provision is a Berle I claim, and the Berle II challenge is the subject of the separate, appealed case.",
+          "The Company's argument that the Two-Thirds Provision reaches only amendments requiring a board recommendation and stockholder vote (§§ 242/245), not § 151 designations, under the doctrine of independent legal significance: rejected. A § 151 filing is a charter amendment, Article X covers amendments made \"in the manner now or hereafter prescribed by statute,\" and § 102(b)(4) lets a charter require votes the DGCL does not."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "IPO Charter art. X (Two-Thirds Provision)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Requires a two-thirds vote to amend, repeal or adopt provisions inconsistent with Article V, and reserves amendment \"in the manner now or hereafter prescribed by statute,\" covering every statutory amendment method.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "IPO Charter art. V",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Establishes the dual-class plan of governance, with Class B conversion, transfer, Minimum Ownership Condition and Ownership Sunset mechanisms, against which inconsistency is measured.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 151(g)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A filed certificate of designations has the effect of amending the certificate of incorporation, so the New Preferred Designations are a charter amendment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(4)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A charter may require a stockholder vote for any corporate action, including a § 151 amendment the DGCL would not otherwise subject to a vote.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 109(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Bylaws may not be \"inconsistent with law or with the certificate of incorporation\"; read with § 394, its meaning of \"inconsistent with\" presents the same question as the Two-Thirds Provision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Phillips v. Insituform of N. Am., Inc., 1987 WL 16285 (Del. Ch. Aug. 27, 1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bylaws are inconsistent with a charter when, viewed together, they are incompatible with the plan of corporate governance the charter envisions; direct contradiction is not required.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Airgas, Inc. v. Air Prods. & Chems., Inc., 8 A.3d 1182 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A bylaw that frustrates the plan and purpose of a staggered-board charter provision is inconsistent with it, and a court need not define every permissible deviation to find a particular one inconsistent.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Centaur P'rs, IV v. Nat'l Intergroup, Inc., 582 A.2d 923 (Del. 1990)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "\"Inconsistent with\" can also encompass a direct conflict; a supermajority provision must be clear and unambiguous.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stream TV Networks, Inc. v. SeeCubic, Inc., 279 A.3d 323 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts consult dictionaries for plain meaning, and charter drafters who depart from statutory language intend a different meaning.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Osborn v. Kemp, 991 A.2d 1153 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contracts are read as a whole, giving each term effect, so as not to render any part surplusage.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Inconsistent, Black's Law Dictionary (12th ed. 2024)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "\"Inconsistent\" means \"not compatible with another fact or claim\" or \"[l]acking agreement among parts\"; other dictionaries treat contradiction as only a narrow sense of the word.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re COVID-Related Restrictions on Religious Servs., 285 A.3d 1205 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A permanent injunction requires actual success, an inadequate legal remedy and favorable equities; imminent irreparable harm is not required.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Warner Commc'ns Inc. v. Chris-Craft Indus., Inc., 583 A.2d 962 (Del. Ch. 1989)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Charter language closely tracking § 242(b)(2) (\"so as to affect . . . adversely\") reached only § 242 amendments; the Two-Thirds Provision instead uses bespoke language.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Doctrine of independent legal significance (Orzeck v. Englehart, 195 A.2d 375 (Del. 1963))",
+            "check": "verified",
+            "kind": "doctrine",
+            "proposition": "Action valid under one DGCL section is not tested by another section's requirements; this does not apply where the charter's vote requirement covers amendments by any statutory method.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "8 Del. C. § 242(b)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Issuing a new class does not, standing alone, trigger a class vote under § 242(b)(2), but the Two-Thirds Provision uses different language.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Elec. Workers Pension Fund, Local 103, I.B.E.W. v. Fox Corp., C.A. No. 2022-1007-JTL (Del. Ch. Mar. 29, 2023) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Traces the evolution and interpretation of § 242(b)(2).",
+            "role": "background"
+          },
+          {
+            "authority": "Stream TV Networks, Inc. v. SeeCubic, Inc., 2021 WL 4352732 (Del. Ch. Sep. 23, 2021) (ORDER)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Summary judgment on a declaratory judgment claim establishes actual success on the merits.",
+            "role": "background"
+          },
+          {
+            "authority": "Lorillard Tobacco Co. v. Am. Legacy Found., 903 A.2d 728 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts look to dictionaries for the plain meaning of undefined terms.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 56(a), (i)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Summary judgment standard; cross-motions without disputed facts are deemed a stipulation for decision on the record.",
+            "role": "background"
+          },
+          {
+            "authority": "Salama v. Simon, 328 A.3d 356 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Summary judgment suits charter construction; ambiguous management-drafted voting provisions are construed contra proferentem.",
+            "role": "background"
+          },
+          {
+            "authority": "Alta Berkeley VI C.V. v. Omneon, Inc., 41 A.3d 381 (Del. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Certificates of incorporation are contracts interpreted by their plain, ordinary meaning.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 245",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Mechanics for adopting a restated certificate that also amends the charter.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 394",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The DGCL is part of every corporation's charter.",
+            "role": "background"
+          },
+          {
+            "authority": "Telvest, Inc. v. Olson, 1979 WL 1759 (Del. Ch. Mar. 8, 1979)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sham-security doctrine, raised by the Court sua sponte but not reached.",
+            "role": "background"
+          },
+          {
+            "authority": "Fed. United Corp. v. Havender, 11 A.2d 331 (Del. 1940)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A merger may eliminate accrued preferred dividends that a charter amendment could not (cf. Keller v. Wilson & Co.).",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "A Class A stockholder of Cloudflare, Inc. challenged the Company's Recapitalization, which adds non-voting Class C stock and moves the Founders' control from ten-vote Class B to nine-vote New Preferred, as violating a charter provision requiring two-thirds approval to adopt provisions \"inconsistent with\" Article V; the parties cross-moved for summary judgment. Vice Chancellor Laster held that \"inconsistent with\" means incompatible with Article V's dual-class plan of governance, as Phillips and Airgas construed the same phrase in § 109(b), and that the amendments are inconsistent because they let the Founders shed economic exposure without the erosion of control Article V contemplates. The provision also covers the § 151(g) certificate of designations because Article X reaches amendments made by any statutory method, defeating the Company's independent-legal-significance argument, and the Court granted a permanent injunction.",
+        "citation_check": {
+          "not_checked": 3,
+          "not_found": 0,
+          "verified": 22
+        },
+        "core_legal_issue": "Whether Cloudflare's IPO Charter provision requiring a two-thirds vote to \"amend or repeal, or adopt any provision of this Amended and Restated Certificate inconsistent with, Article V\" (the Two-Thirds Provision) applies to a Recapitalization that (i) adds non-voting Class C stock and splits each Class A and Class B share via a § 245 restated charter approved by only a majority of voting power, and (ii) creates nine-vote New Preferred via a § 151(g) certificate of designations for which no stockholder vote was sought, so that the Founders shift voting control from Class B to New Preferred. The question turns on whether \"inconsistent with\" means incompatible or only contradictory, and whether the provision reaches § 151 amendments despite the doctrine of independent legal significance.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Plaintiff's motion for summary judgment granted; the Company's cross-motion denied. The Court held the Two-Thirds Provision clear and unambiguous: \"adopt any provision . . . inconsistent with\" Article V means adding provisions incompatible with the plan of corporate governance Article V establishes, not merely provisions that contradict it. Dictionary definitions read in context, the surplusage canon, and the § 109(b) precedents (Phillips, Airgas, Centaur) all supported that reading. The Charter Amendments are inconsistent with Article V because they introduce Class C shares, split the existing common, create the New Preferred and substitute it for Class B, circumventing Article V's conversion, transfer, minimum-ownership and sunset mechanisms. The provision reaches the § 151 amendment that filing the New Preferred Designations will effect, because Article X covers amendments by any statutory method and § 102(b)(4) permits such vote requirements; the doctrine of independent legal significance therefore \"has no purchase.\" The Court reserved whether authorizing a new class or series alone would be inconsistent. It did not reach Count II (disclosure) or whether the sham-security doctrine it raised sua sponte remains good law. A permanent injunction will issue barring the Company from effectuating the Recapitalization without complying with the Two-Thirds Provision: success on the merits followed from the declaratory ruling, no legal remedy is adequate (the Company did not argue otherwise), and any harm to the Company is self-inflicted. Within ten days the parties must submit an implementing order and a joint letter proposing a path to conclude the case, with competing positions and forms of order if they cannot agree.",
+        "key_facts_and_concessions": [
+          "Article X of the IPO Charter reserves the right to amend \"in the manner now or hereafter prescribed by statute,\" then requires two-thirds of outstanding voting power \"to amend or repeal, or adopt any provision of this Amended and Restated Certificate inconsistent with, Article V, Article VI, Article VII, Article VIII or this Article X\"; Article IV is not covered.",
+          "The § 245 amendments (Class C Authorization, Class C Split and Authorized Share Increases) received approximately 58% to 59% of outstanding voting power, never two-thirds. The Founders held 50.3%, and only 15.6% to 17.7% of the remaining voting power voted in favor.",
+          "The Company sought no stockholder vote for the New Preferred Designations or the Class B Exchange; under § 151(g), filing the designations will amend the New Charter.",
+          "Article V establishes the dual-class structure. Founders' control rests on Class B shares that convert on transfer to non-permitted holders, on a Founder's death or disability, and automatically under the Minimum Ownership Condition/Ownership Sunset (below 25% of IPO-time Class B holdings).",
+          "The New Preferred carries nine votes and is non-convertible and largely non-transferable. It is redeemed for no consideration under the Capital-at-Risk Requirement (Founders' Class A falling below 40% of post-Recapitalization holdings) and under new Service Requirements; the Class B Exchange shifts the Founders' control from Class B to New Preferred.",
+          "After the Recapitalization, the Founders can sell non-voting Class C shares without eroding control and can sell down from a 9.4% economic interest to 1.9%, rather than 3.4%, before the structure collapses.",
+          "The Company's own Proxy Statement described the transaction as ending the \"current dual-class stock structure\" and replacing it with a \"multi-class structure.\"",
+          "The Company did not argue that legal remedies were adequate, and it committed to defer implementation pending this case and the companion fiduciary case, In re Cloudflare (on appeal) (fn. 1)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a charter conditions adoption of provisions \"inconsistent with\" protected articles on a supermajority, test a restructuring by whether it lets the controller avoid those articles' governance mechanisms, not by whether it touches their text. Blank-check preferred designations are not a safe harbor, because a § 151(g) filing is a charter amendment and the provision reached amendments \"in the manner now or hereafter prescribed by statute.\" Drafters who want narrower protection should consider language tracking § 242(b)(2), which the Court indicated, citing Warner, might have given the Company a stronger argument.",
+        "standard_of_review": "Ct. Ch. R. 56(a). Because neither side identified a disputed material fact, the cross-motions were deemed under Rule 56(i) a stipulation for decision on the merits on the submitted record. Charter construction followed contract principles: plain meaning, read as a whole, avoiding surplusage. The permanent injunction required actual success on the merits, an inadequate remedy at law and a balance of equities favoring relief; imminent irreparable harm was not required."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404580"
+    },
+    {
+      "case_id": "de-404600",
+      "court": "chancery",
+      "date": "2026-12-09",
+      "docket": "C.A. No. 2025-0729-LM",
+      "judge": "Mitchell M.",
+      "name": "Yingchun Xue v. LCP CPTII LLC, et al.",
+      "ny_date": "2026-12-09",
+      "ny_processed_at": "2026-12-09T20:29:38-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that the Senior Loan's characterization and extension showed wrongdoing: rejected. The Court did not accept the Company's characterization merely because the Company offered it, but Plaintiff bears the burden, and disagreement without evidence supplies no credible basis.",
+          "Plaintiff's argument that the Wang Tianmai payments and the finder's fees were unauthorized and may have been funded with his $500,000 Capital Contribution: rejected. The payments fall within fees the LLC Agreement expressly authorizes; contractual authority alone is not dispositive, but Plaintiff identified no payment outside those provisions, and the record reflects the payments were authorized.",
+          "Plaintiff's purpose of investigating breaches of fiduciary duty: rejected. With fiduciary duties waived under § 3.4(e), that purpose reaches only conduct left actionable, such as fraudulent or reckless conduct under § 3.4(a), and Plaintiff neither alleged such conduct nor offered a credible basis to infer it.",
+          "Plaintiff's purposes of assessing financial condition, valuing his interest and confirming distributions: assumed proper. The Court declined to decide the Company's contention that they were pretextual or secondary, but found Plaintiff failed to show the additional categories were necessary and essential given the standard member information he already receives.",
+          "Purposes and requests Plaintiff first raised in the Complaint, his August 19, 2025 Response and his Pre-Trial Brief (e.g., the operating agreement, an amendment to the LLC Agreement, and records of suspicious multi-million-dollar transfers): not considered, because the Court evaluates the purposes stated in the demand.",
+          "Plaintiff's requests for meeting minutes, resolutions and written consents: rejected as not shown necessary and essential to any purpose, and moot because the Company credibly represented the records do not exist.",
+          "Plaintiff's request for narrower alternative relief: denied, because no additional category met the necessary-and-essential requirement.",
+          "Claims against LCP CPTII Manager LLC, Live in America and LCP Group: dismissed without prejudice on Plaintiff's concession. Section 18-305 runs only against the LLC, and Plaintiff identified no provision of the LLC Agreement extending information rights to affiliates (fn. 75)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "6 Del. C. § 18-305(a), (f), (g)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A member may obtain information \"from the limited liability company\" and sue in this Court if the LLC refuses; the LLC agreement may expand or restrict information rights; the statute does not reach managing members or affiliates.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Garner v. Authenticity.ai Investors, LLC, 334 A.3d 1108 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fishing-expedition, discovery-like requests are disfavored. Each category must be necessary and essential and stated with rifled precision, a burden not met where the plaintiff fails at trial to identify which requests remain outstanding and links all requests to all purposes.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Security First Corp. v. U.S. Die Casting & Development Co., 687 A.2d 563 (Del. 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Each category sought must be necessary and essential to a stated purpose and identified with rifled precision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Cornett v. Collectable Sports Assets LLC, 2025 WL 1531160 (Del. Ch. May 29, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An LLC agreement may expand or limit § 18-305 rights; investigating wrongdoing requires some evidence giving a credible basis, the lowest possible burden.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Seinfeld v. Verizon Communications, Inc., 909 A.2d 117 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Credible-basis standard for inspection to investigate wrongdoing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Durham v. Grapetree, LLC, 2019 WL 413589 (Del. Ch. Jan. 31, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court evaluates the purposes stated in the demand, not purposes advanced in later pleadings or briefing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sanders v. Ohmite Holdings, LLC, 17 A.3d 1186 (Del. Ch. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Assessing financial condition, valuing a member's interest and confirming distributions are recognized proper purposes.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Manian v. Nurish Digital, Inc., 2026 WL 250853 (Del. Ch. Jan. 30, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An inspection action may become moot when the company produces the categories sought or credibly represents that responsive records do not exist.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LLC Agreement § 3.4 and § 3.4(e)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Exculpation of Covered Persons and waiver of fiduciary duties limit the investigation-of-fiduciary-breach purpose to conduct left actionable, such as fraud or recklessness under § 3.4(a).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LLC Agreement § 2.11",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The Company pays Marketing Partner Fees and Migration Consultant Fees as Company Expenses; the challenged payments fall within those categories.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LLC Agreement Article IX (§§ 9.1-9.2)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The Managing Member maintains the books and records, but they remain the Company's; the provision does not extend information rights against affiliates.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sommerville S Trust v. USV Partners, LLC, 2002 WL 1832830 (Del. Ch. Aug. 2, 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A member must prove a proper purpose by a preponderance; a purpose is proper if reasonably related to the member's interest.",
+            "role": "background"
+          },
+          {
+            "authority": "Gill v. Regency Holdings, LLC, 2023 WL 4607070 (Del. Ch. June 26, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Once a proper purpose is shown, the company bears the burden of proving the actual predominant purpose is improper.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 220",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Invoked in the Second Demand and the Complaint but withdrawn at trial.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Expedited exceptions to the final report may be filed within three days.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Yingchun Xue, a pro se former member of LCP CPTII LLC, sued the Company and its affiliates under 6 Del. C. § 18-305 (after withdrawing a § 220 claim) seeking records about loan extensions, multi-million-dollar payments and finder's fees. After trial, the Magistrate in Chancery's final report recommended denying inspection: the Court considered only the Second Demand's purposes and found no credible basis for wrongdoing, a fiduciary-breach purpose largely foreclosed by the LLC Agreement's duty waiver, and no showing that further categories were necessary and essential. Remaining requests were moot because the records were produced or credibly represented not to exist, and claims against the affiliates were dismissed without prejudice on Plaintiff's concession.",
+        "citation_check": {
+          "not_checked": 3,
+          "not_found": 0,
+          "verified": 12
+        },
+        "core_legal_issue": "Whether a former member of LCP CPTII LLC, proceeding pro se under 6 Del. C. § 18-305 after receiving two productions, was entitled to inspect additional books and records. This turned on four questions: (i) whether the purposes stated in his Second Demand were supported by a credible basis to infer wrongdoing; (ii) whether an investigation of fiduciary breaches could support inspection where the LLC Agreement waives fiduciary duties; (iii) whether each additional category was necessary and essential to a proper purpose; and (iv) whether affiliates of the Company were proper defendants.",
+        "coverage_note": "",
+        "disposition": "recommended: denied",
+        "fact_check": {
+          "checked": 19,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate's final post-trial report concludes that Plaintiff has not established a right to inspect additional Company records and denies his request for inspection, including narrower alternative relief. Considering only the Second Demand's purposes, the report found three failures. First, Plaintiff offered no credible basis to infer wrongdoing as to the Senior Loan, the Wang Tianmai payments or the finder's fees, which fall within fees the LLC Agreement authorizes. Second, the fiduciary-breach purpose fails because § 3.4(e) waives fiduciary duties and Plaintiff alleged no fraudulent or reckless conduct. Third, even assuming the financial-condition, valuation and distribution purposes are proper (pretext not decided), Plaintiff did not show any additional category was necessary and essential beyond the standard member information he receives, and he did not identify at trial which categories remained outstanding. Claims for records already produced, or credibly represented not to exist given that the Company has no board, committees or stockholders, are moot. On Plaintiff's concession and because § 18-305 runs only against the LLC, claims against LCP CPTII Manager LLC, Live in America and LCP Group are dismissed without prejudice. The report states that judgment should be entered for Defendants, including the non-LLC defendants, on all claims. The report calls itself \"the Court's final post-trial report\"; expedited exceptions may be filed within three days under Rule 144, and the stay of exceptions to prior rulings is lifted. (Footnote 1 refers to a trial held March 16, 2026, while the body states trial was held October 7, 2026.)",
+        "key_facts_and_concessions": [
+          "Plaintiff withdrew his 8 Del. C. § 220 claim at trial and proceeded solely under 6 Del. C. § 18-305 (fn. 40).",
+          "The Company produced six of the ten requested categories, including financial statements, bank statements and reconciliations, distribution and allocation records, the general ledger and records of material transactions. It represented that the other four categories (member minutes and consents, cash flow statements, manager and member minutes and resolutions, and board or committee minutes on 2023-2024 third-party transactions) do not exist; the Company has no board, committee, stockholders or stockholder meetings.",
+          "LLC Agreement § 2.11 expressly authorizes payment of Marketing Partner Fees and Migration Consultant Fees as Company Expenses. The challenged ~$3.1 million in payments to an account in the name of Wang Tianmai (in connection with MBC Shanghai Co. Ltd.) and ~$3.5 million in referral or finder's fees fall within those categories, and Plaintiff identified no payment outside them.",
+          "LLC Agreement § 3.4(e) waives fiduciary duties of Covered Persons to the maximum extent the Act permits, leaving actionable only conduct such as fraudulent or reckless conduct under § 3.4(a); Plaintiff alleged no such conduct.",
+          "The Company characterized the Senior Loan as a preferred equity investment with no mandatory redemption date that did not involve Plaintiff's funds; Plaintiff offered no contrary evidence.",
+          "The Company consistently provides Plaintiff the same financial information it provides to all non-managing members (Tr. 51-52).",
+          "At trial, Plaintiff did not identify which Second Demand categories remained outstanding and did not tie each category to a stated purpose.",
+          "Plaintiff conceded that any inspection order should be directed solely to the Company and that the other defendants should be dismissed without prejudice (D.I. 69 at 24; Tr. 52)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A member seeking LLC records under § 18-305 should state every purpose in the demand itself and support any wrongdoing purpose with evidence, not mere disagreement with the company's account. Where the LLC agreement waives fiduciary duties, the member should frame the investigation around conduct the agreement leaves actionable, tie each category to a purpose, and identify at trial which categories remain outstanding.",
+        "standard_of_review": "Post-trial. The member must prove a proper purpose (one reasonably related to the member's interest) by a preponderance of the evidence; the burden then shifts to the company to show the actual predominant purpose is improper. Investigating wrongdoing requires a credible basis to infer that wrongdoing may have occurred. Each category sought must be necessary and essential to a proper purpose and identified with \"rifled precision.\""
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404600"
     }
   ],
   "ny_date": "2026-12-07"

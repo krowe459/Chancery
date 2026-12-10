@@ -2013,13 +2013,76 @@
       "name": "Bowman v. Duran-Mardigal, et al.",
       "processed_at": "2026-12-08T17:23:15-05:00",
       "status": "out_of_scope"
+    },
+    "de-404530": {
+      "court": "supreme",
+      "docket": "130, 2026",
+      "name": "Pinehurst, Samantha vs. Christian Pinehurst III",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404540": {
+      "court": "supreme",
+      "docket": "292, 2025",
+      "name": "Monroe v. State",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404550": {
+      "court": "supreme",
+      "docket": "100, 2026",
+      "name": "Lemon v. State",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404560": {
+      "court": "superior",
+      "docket": "N26A-09-003 DJB",
+      "name": "Wilson, III v. The Delaware Department of Insurance",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404570": {
+      "court": "supreme",
+      "docket": "332, 2026",
+      "name": "Cooper v. State",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404580": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0810-JTL",
+      "name": "Kaul v. CloudFlare, Inc.",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "ok"
+    },
+    "de-404590": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-0790-KSJM",
+      "name": "In re Paramount Global Class B Merger Litigation",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "ok"
+    },
+    "de-404600": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-0729-LM",
+      "name": "Yingchun Xue v. LCP CPTII LLC, et al.",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "ok"
+    },
+    "de-404610": {
+      "court": "chancery",
+      "docket": "C.A. No. 2023-0012-DG",
+      "name": "ARxIUM Inc., et al. v. Parata Systems, LLC, et al.",
+      "processed_at": "2026-12-09T20:29:38-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-08T17:23:15-05:00",
+  "last_checked_ny": "2026-12-09T20:29:38-05:00",
   "page_hashes": {
-    "chancery": "2150cdab51f3863368a0a4904b5bc5769353f23f5684f29dd08c0daddf0b6916",
-    "superior": "57a84a48afacffc6a55a529d34743b47cb21e8c26c921f15345dcd1c8dea9055",
-    "supreme": "25438fb44ee8caf70b0ece0eef13a623ed644f56a044019dac617222ab397fec"
+    "chancery": "58051028c38e262195271c975ae022cc0bbabb5f28a093cbaaa011d8d8bdc2b4",
+    "superior": "b8a50de363e453dd4ec12959f9826cc0c3e83247bd03820bb33304c406d2a782",
+    "supreme": "c294084444963ac0045964ba2aa50ec84a0d70401d15f7fe4f2a3f79b3728019"
   }
 }
