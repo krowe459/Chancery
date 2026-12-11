@@ -2076,13 +2076,76 @@
       "name": "ARxIUM Inc., et al. v. Parata Systems, LLC, et al.",
       "processed_at": "2026-12-09T20:29:38-05:00",
       "status": "ok"
+    },
+    "de-404620": {
+      "court": "superior",
+      "docket": "0908013580",
+      "name": "State v. Rivera",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404630": {
+      "court": "superior",
+      "docket": "1505024186",
+      "name": "State v. Robinson",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404640": {
+      "court": "superior",
+      "docket": "2210005359",
+      "name": "State v. Brewster",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404650": {
+      "court": "superior",
+      "docket": "2210005263",
+      "name": "State v. Murray",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404660": {
+      "court": "superior",
+      "docket": "2412007282; 2412008126",
+      "name": "State v. Daniels",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404680": {
+      "court": "chancery",
+      "docket": "C.A. No. 2021-0834-KSJM",
+      "name": "Nick Pearson et al. v. Smith Electric Vehicles Corp.",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "ok"
+    },
+    "de-404690": {
+      "court": "chancery",
+      "docket": "C.A. No. 2023-0400-MTZ",
+      "name": "Hossam Khunaizi v. George B. Holmes, et al.",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "ok"
+    },
+    "de-404700": {
+      "court": "supreme",
+      "docket": "400, 2026",
+      "name": "Lexington Insurance Company and National Union Fire Insurance Company of Pittsburgh, PA. vs. The Turner Corporation and Turner Construction Company",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404710": {
+      "court": "supreme",
+      "docket": "66, 2026",
+      "name": "Wright v. State",
+      "processed_at": "2026-12-10T23:23:58-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-09T20:29:38-05:00",
+  "last_checked_ny": "2026-12-10T23:23:58-05:00",
   "page_hashes": {
-    "chancery": "58051028c38e262195271c975ae022cc0bbabb5f28a093cbaaa011d8d8bdc2b4",
-    "superior": "b8a50de363e453dd4ec12959f9826cc0c3e83247bd03820bb33304c406d2a782",
-    "supreme": "c294084444963ac0045964ba2aa50ec84a0d70401d15f7fe4f2a3f79b3728019"
+    "chancery": "354c326460ea8b5fdfa9572df80e5f0cf4416d155b46108181c4986d621d850c",
+    "superior": "deb0fa82e87277fd610a4a302d843859da4f6ff6a3911000e40fe47bd50efef6",
+    "supreme": "48cc3627c7cf5892c4d7696aa48af217927e08b6f4b2fd88553013b4ebc64574"
   }
 }

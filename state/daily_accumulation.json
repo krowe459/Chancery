@@ -1159,6 +1159,339 @@
         "standard_of_review": "Post-trial. The member must prove a proper purpose (one reasonably related to the member's interest) by a preponderance of the evidence; the burden then shifts to the company to show the actual predominant purpose is improper. Investigating wrongdoing requires a credible basis to infer that wrongdoing may have occurred. Each category sought must be necessary and essential to a proper purpose and identified with \"rifled precision.\""
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404600"
+    },
+    {
+      "case_id": "de-404690",
+      "court": "chancery",
+      "date": "2026-12-10",
+      "docket": "C.A. No. 2023-0400-MTZ",
+      "judge": "Zurn V.C.",
+      "name": "Hossam Khunaizi v. George B. Holmes, et al.",
+      "ny_date": "2026-12-10",
+      "ny_processed_at": "2026-12-10T23:23:58-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that Fox disloyally accepted a sale at Park City's cost basis because of a liquidity need after Park City's 2021 losses: rejected. One bad year and a vague reference to \"catalysts\" do not show a conflict. Fox's \"significant liquidity\" remark concerned general buying opportunities in a recession, not unique external pressure, and Fox's conduct showed value maximization.",
+          "Plaintiff's argument that Holmes and McDermut tilted the process toward Murata through an early head start and Murata's access to the Market Analysis: rejected. The independent Board's competitive process put Murata \"back at the starting line\"; the Market Analysis gave no material informational advantage; and Qorvo and Qualcomm had done technical diligence on XBAR for two years.",
+          "Plaintiff's argument that Holmes's promise not to sign with Murata's competitors, linked to Centerview's instruction not to drive a Qorvo deal to closure, skewed the process: rejected. The promise concerned customers, not buyers, and was negotiation puffery. Holmes did not give the Centerview instruction, and Qorvo was reengaged, signed an NDA and did diligence before declining.",
+          "Plaintiff's argument that Holmes's backed-into projections tainted the Board's process or caused Centerview to undervalue Resonant: rejected. The Board valued Resonant by its worth to a strategic buyer, and the negotiations centered on that value.",
+          "Plaintiff's fraud-on-the-board theory that Holmes was conflicted because an activist recruited him, he feared losing his job over the CLA, he received merger payments and he planned around change-in-control taxes: rejected. Holmes was not beholden to Fox; he received only preexisting contractual severance and ordinary-course equity approved by an independent Compensation Committee; the tax planning did not increase his benefits; and the CLA pressure did not overcome the presumption of independence.",
+          "Plaintiff's argument that McDermut was conflicted or responsible for Holmes's conduct: rejected. There was no evidence Holmes controlled or dominated McDermut, and McDermut received only compensation to which he was always entitled.",
+          "Plaintiff's argument that the October 13 and October 27 analyses were reliable management projections requiring disclosure: rejected. They were aspirational TAM-based analyses (Fox's a \"call to arms\"), not reliable valuations, and the Board did not rely on them.",
+          "Plaintiff's argument, relying on Gilmartin and Appel, that the failure to disclose Fox's early views was misleading: rejected. Fox's October \"call to arms\" predated the formal process, and his October views were irrelevant to his January decision, so they were not material.",
+          "Plaintiff's argument that the statement that management prepared long-range projections \"for the first time\" was misleading: rejected, because management and the Board did not regard the October analyses as long-range projections (fn. 432).",
+          "Plaintiff's claim for compensatory damages on the disclosure breaches: rejected. Plaintiff did not prove the misstatements caused economic harm, since the Board extracted the maximum Murata would pay and no higher-value alternative existed."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Revlon, Inc. v. MacAndrews & Forbes Hldgs., Inc., 506 A.2d 173 (Del. 1986)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "In a cash sale, the board must take reasonable steps to obtain the best price reasonably available; enhanced scrutiny is the presumptive standard.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Mindbody, Inc. S'holder Litig., 332 A.3d 349 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A conflicted officer's conduct must affect the board process to create Revlon liability; failing to disclose that a buyer was invited in is material; Revlon framework and disclosure standards.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Baker Hughes Inc. Merger Litig., 2020 WL 6281427 (Del. Ch. Oct. 27, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The relevant question is whether officers tainted the decisionmaking of independent, disinterested directors, not whether they favored a buyer.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Teamsters Loc. 237 Additional Sec. Benefit Fund v. Caruso, 2021 WL 3883932 (Del. Ch. Aug. 31, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A conflicted CEO's role does not create Revlon liability where the independent board's process is adequate; disclosure claims are evaluated separately from Revlon.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Synthes, Inc. S'holder Litig., 50 A.3d 1022 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Large stockholders' interests are generally aligned with other stockholders; a desire for liquidity rarely creates a disabling conflict where all stockholders are treated equally.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Firefighters' Pension Sys. of City of Kansas City v. Presidio, Inc., 251 A.3d 212 (Del. Ch. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A liquidity conflict requires a desire for liquidity so strong that the fiduciary would leave money on the table.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "DrugCrafters, L.P. v. Loh, 2025 WL 3438408 (Del. Ch. Nov. 26, 2025) (quoting In re Oracle Corp. Deriv. Litig., 339 A.3d 1 (Del. 2025))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A fraud-on-the-board theory requires first showing that a conflicted fiduciary violated the duty of loyalty.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re PNB Hldg. Co. S'holders Litig., 2006 WL 2403999 (Del. Ch. Aug. 18, 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Reliable management projections are material in a cash-out merger; reliability is critical.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kihm v. Mott, 2021 WL 3883875 (Del. Ch. Aug. 31, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Projections are material only if the circumstances of their preparation make them reliable enough to aid stockholders.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dohmen v. Goodman, 234 A.3d 1161 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Compensatory damages for disclosure breaches require reliance, causation and damages; nominal damages do not.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Loudon v. Archer-Daniels-Midland Co., 700 A.2d 135 (Del. 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "At least nominal damages must be awarded where disclosure breaches impair stockholders' economic or voting rights.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(7)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Resonant's exculpatory provision forecloses damages claims against Fox for any breach of the duty of care.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 54(d)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Costs are allowed to the prevailing party; Defendants were awarded costs because Plaintiff prevailed only on the disclosure claims.",
+            "role": "background"
+          },
+          {
+            "authority": "In re PLX Tech. Inc. S'holders Litig., 2018 WL 5018535 (Del. Ch. Oct. 16, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Liquidity conflict found where the fiduciary's investment thesis depended on a short-term sale; no comparable facts as to Fox.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Gilmartin v. Adobe Res. Corp., 1992 WL 71510 (Del. Ch. Apr. 6, 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disclosure that all directors favored a merger was misleading where dissenting views went undisclosed; Fox's pre-process views were not material.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Appel v. Berkman, 180 A.3d 1055 (Del. 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Omitting an abstaining director's dissent was misleading; distinguished as to Fox's early views.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Goldstein v. Denner, 2022 WL 1671006 (Del. Ch. May 26, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Change-in-control benefits can create a conflict where a standalone option maximized value; no such evidence as to Holmes. Also cited for disclosure of circumstances casting doubt on projections' reliability.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "In re Micromet, Inc. S'holders Litig., 2012 WL 681785 (Del. Ch. Feb. 29, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Overly optimistic \"what-if\" internal projections need not be disclosed.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Toys \"R\" Us, Inc. S'holder Litig., 877 A.2d 975 (Del. Ch. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts do not police appearances of conflict lacking causal influence on the board's process; Revlon asks for reasonableness, not perfection.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Novell, Inc. S'holder Litig., 2013 WL 322560 (Del. Ch. Jan. 3, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Change-in-control benefits under preexisting agreements do not create a disqualifying interest.",
+            "role": "background"
+          },
+          {
+            "authority": "Pfeffer v. Redstone, 965 A.2d 676 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disclosure duty derives from care and loyalty; partial disclosure can require additional disclosure.",
+            "role": "background"
+          },
+          {
+            "authority": "Smith v. Van Gorkom, 488 A.2d 858 (Del. 1985)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Artful drafting cannot create the impression that the board knew intrinsic value when it lacked adequate information.",
+            "role": "background"
+          },
+          {
+            "authority": "Del. Const. art. IV, § 13(2)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Vice Chancellor Zurn sat by designation.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Former Resonant stockholder Khunaizi sued CEO Holmes and CFO McDermut (as officers) and director Fox over Resonant's $4.50-per-share cash sale to its only customer, Murata, and the case was tried for four days before Vice Chancellor Zurn, sitting by designation. The Court held that Holmes's missteps (soliciting Murata during a CLA dispute without Board knowledge and inventing projections) did not taint an independent, rigorous Board process that secured a 249% premium, so the Revlon claims failed; Fox had no liquidity conflict; and no officer conflict supported entire fairness. Holmes and McDermut nonetheless breached their disclosure duties by calling the offer \"unsolicited\" and presenting fabricated projections without disclosing their origins. Because no economic harm was proven, Plaintiff recovered only $1 in nominal damages and bears Defendants' costs.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 22
+        },
+        "core_legal_issue": "After trial, whether (i) Resonant's lead independent director Fox breached his duty of loyalty through a liquidity-driven conflict; (ii) CEO Holmes and CFO McDermut, as nonexculpated officers, tainted the independent Board's sale process to Murata under Revlon enhanced scrutiny or committed fraud on the board triggering entire fairness; and (iii) Holmes and McDermut breached their duty of disclosure in the Schedule 14D-9 Recommendation Statement by calling Murata's offer \"unsolicited\" and presenting fabricated December Projections without disclosing their origins, and if so what damages follow.",
+        "coverage_note": "",
+        "disposition": "judgment in part for each side",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for Defendants on Count II and on the Revlon and fraud-on-the-board theories; judgment against Holmes and McDermut on the disclosure claims, with $1 in nominal damages. Fox was not conflicted: his fund's 2021 losses showed no unique liquidity need, he pushed for a higher price and a competitive process, and no care claim was asserted against him, which exculpation would bar in any event. Under Revlon, Holmes's unauthorized solicitation of Murata, his no-sign promise (found to be puffery directed at customers) and his fabricated projections did not taint the independent Board's process. The Board ran a broad market check, gave all bidders the same diligence, valued Resonant by its strategic worth rather than the projections, and extracted Murata's highest price. Entire fairness was not triggered because Plaintiff did not prove Holmes or McDermut was conflicted. On disclosure, the October 13 and 27 analyses were unreliable and not relied on, and Fox's early views were immaterial. However, describing Murata's offer as \"unsolicited\" was a materially misleading partial disclosure, because Holmes had traded CLA concessions for Murata's start on an acquisition. Presenting the December Projections as though grounded in fact, when Holmes and McDermut knew their contrived origins, breached both officers' disclosure duties. Compensatory damages were denied for lack of proven economic harm, but nominal damages were awarded because stockholders were deprived of an informed tender decision. Each side bears its own attorneys' fees; Plaintiff bears the parties' costs as the non-prevailing party; the parties must submit a stipulated proposed final order and judgment.",
+        "key_facts_and_concessions": [
+          "In July 2021, while negotiating a CLA dispute with Murata, Holmes conceded five part numbers per device on condition that by July 30 Murata's management meet with its board about engaging a financial advisor and complete its internal \"Ringi\" acquisition-authorization process. The Board did not know of, and had not approved, Holmes's suggestion that Murata acquire Resonant.",
+          "Holmes hard-coded round-number revenue guesses (the What-If and Go It Alone Projections) with no formulas or inputs and could not recall their source. He then \"backed-into\" bottom-up and top-down inputs, including an arbitrary 75% to 64% execution-risk discount, to build the November Projections. The Board approved them as the December Projections, which Centerview used in its fairness analyses and shared with bidders.",
+          "The Board (all independent except Holmes) did not value Resonant on management's projections. It focused on the value of XBAR to a strategic buyer, and the Court found the Board did not use Holmes's projections to assess or negotiate Murata's offer.",
+          "The Board rejected Murata's $4.00 bid, formed a Special Committee and engaged Centerview. Centerview contacted eleven strategic buyers; three, including Qorvo and Qualcomm, signed NDAs and received the same diligence. Qorvo and Qualcomm declined over XBAR's commercial readiness, and the Board pushed Murata from $4.20 to a \"last, best and final\" $4.50, a 249% premium, which Murata's Tanino confirmed at trial was the highest price Murata would pay.",
+          "The Recommendation Statement, which Holmes and McDermut helped draft and McDermut signed, described Murata's first and second proposals as \"unsolicited.\" It presented the December Projections as long-range projections reflecting management's \"subjective judgment\" without disclosing their contrived origins.",
+          "Fox's Park City held about 5.2% of Resonant and returned negative 46.05% in 2021. Fox nonetheless recommended rejecting Murata's first bid, pressed for a competitive process, and proposed deprioritizing a Murata sale to close a Qorvo customer deal; the Court credited his testimony that his sole focus was maximizing stockholder value.",
+          "Plaintiff did not assert a duty of care claim against Fox (fn. 304), and Resonant's charter exculpated directors. Plaintiff did not sue other directors or argue the Board failed to oversee Holmes and McDermut (fn. 330). Plaintiff's care claim against Holmes and McDermut proceeded only under Revlon; any gross-negligence claim under the business judgment rule was \"underdeveloped\" (fn. 362).",
+          "Plaintiff did not argue McDermut knew Murata's offer was solicited, and the Court found McDermut unaware that Holmes had conditioned the CLA Addendum on Murata retaining a financial advisor (fn. 416)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Officers who help draft a recommendation statement face nonexculpated disclosure liability for describing an officer-solicited bid as \"unsolicited\" or presenting projections they know are fabricated, even where the board's process survives Revlon. Plaintiffs pressing officer-taint Revlon theories must prove the officer's conduct actually affected the independent board's process or price. Absent proof of a higher-value alternative, they should expect only nominal damages on disclosure breaches.",
+        "standard_of_review": "Post-trial, preponderance of the evidence. Revlon enhanced scrutiny was the presumptive standard for the change-of-control sale, with defendant fiduciaries bearing the burden to prove the reasonableness of the Board's process and action. Entire fairness via fraud on the board required first proving a conflicted fiduciary breached the duty of loyalty (Oracle). Disclosure materiality turned on whether there was a substantial likelihood that a reasonable stockholder would view the information as significantly altering the total mix. Compensatory damages required reliance, causation and damages; nominal damages did not."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404690"
+    },
+    {
+      "case_id": "de-404680",
+      "court": "chancery",
+      "date": "2026-12-09",
+      "docket": "C.A. No. 2021-0834-KSJM",
+      "judge": "McCormick, C.",
+      "name": "Nick Pearson et al. v. Smith Electric Vehicles Corp.",
+      "ny_date": "2026-12-10",
+      "ny_processed_at": "2026-12-10T23:23:58-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 145(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Permits indemnification of officers, sued by reason of that capacity, for expenses and judgments actually and reasonably incurred, if they acted in good faith and in a manner reasonably believed to be in or not opposed to the corporation's best interests.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Smith Electric Charter (Ex. A at 26)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Grants officers indemnification \"to the fullest extent permitted by Section 145\"; the Court focused on it as the most straightforward basis.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stifel Fin. Corp. v. Cochran, 809 A.2d 555 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Indemnification of expenses incurred in successfully prosecuting an indemnification suit is permissible under § 145(a); fees-on-fees are awarded if reasonable and proportionate to success.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Hauspie v. Stonington P'rs, Inc., 945 A.2d 584 (Del. 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Default judgment is warranted if the complaint's allegations, taken together, state a claim on which relief can be granted.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 55(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A party that fails to appear, plead or otherwise defend may be held in default and admits the well-pleaded facts.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 55(b)(4)(B)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "On entering default judgment, the Court may receive evidence to determine the amount of damages.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Transpolymer Indus., Inc. v. Chapel Main Corp., 582 A.2d 936, 1990 WL 168276 (Del. Sep. 18, 1990) (ORDER)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A corporation may appear in court only through a licensed attorney.",
+            "role": "background"
+          },
+          {
+            "authority": "Matthew v. Laudamiel, 2014 WL 12832265 (Del. Ch. May 22, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Artificial entities may not appear in the Court of Chancery without counsel.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 145(c)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The Court assumed Plaintiffs were not \"successful on the merits or otherwise\" in the UK Action as a whole (fn. 41).",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Self-represented former officers and directors Nick Pearson and Robin Mackie sought indemnification from Smith Electric Vehicles Corp. for defending a UK liquidators' fiduciary-breach action that held them liable for a Board-approved £179,409 transfer, plus fees-on-fees for this action. Smith Electric failed to retain replacement counsel and did not appear, so the Chancellor declared it in default and treated the action as a motion for default judgment. Relying on the Charter's grant of indemnification to the fullest extent of § 145, the Court held the admitted allegations satisfied § 145(a), including good faith given the Board's unanimous approval and instruction. On the evidence submitted, the Court awarded $738,449.99 in indemnification plus fees-on-fees under Stifel.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 8
+        },
+        "core_legal_issue": "Whether former officers and directors of Smith Electric Vehicles Corp., held in default after it failed to retain replacement counsel, were entitled to default judgment for indemnification under Smith Electric's Charter and 8 Del. C. § 145(a). The indemnification sought covered their fees and a judgment in a UK fiduciary-breach action over a Board-approved intercompany transfer, plus fees-on-fees for this action.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 11,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Default judgment entered against Smith Electric on both counts. Under the Charter and § 145(a), Plaintiffs incurred legal fees and a judgment as officers sued in the UK Action by reason of that capacity. The Complaint's allegations that the Board unanimously approved the £179,409 transfer and instructed Plaintiffs to effect it gave them ample basis to believe the transfer was not opposed to Smith Electric's best interests, so they acted in good faith. The Court found the UK fees reasonable in light of the complexity and duration of the litigation and standard commercial rates. It also awarded fees-on-fees under Stifel because Plaintiffs prevailed completely and the fees were reasonable. The Court assumed Plaintiffs were not wholly successful for § 145(c) purposes (fn. 41). In fn. 44 it expressly declined to address the general effect of a UK court's fiduciary-breach finding on § 145 indemnification, confining its analysis to Plaintiffs' allegations because Defendant did not appear. Award: $738,449.99 in indemnification split evenly, plus fees-on-fees of $7,108 to Pearson and $27,197.97 to Mackie, totaling $376,332.99 for Pearson and $396,422.96 for Mackie. The decision does not separately address the pre- and post-judgment interest requested in the Complaint.",
+        "key_facts_and_concessions": [
+          "The Smith Electric Board unanimously approved the transfer of Smith Technologies' funds to Smith Electric and instructed Plaintiffs to carry it out. It did so despite Pearson's and Mackie's concerns about Smith Technologies' £580,634.36 UK tax debt, and CFO Discenza assured them new funds would come in to pay it.",
+          "In the UK Action brought by Smith Technologies and its joint liquidators, the UK court held Pearson and Mackie jointly and severally liable for the £179,409 transfer to Smith Electric, but not for the £19,224 and £49,062 transfers to Smith Europe.",
+          "Plaintiffs were named in the UK Action because they were officers. The Charter grants officers indemnification \"to the fullest extent permitted by Section 145.\"",
+          "Smith Electric, which as an entity cannot appear in the Court of Chancery without counsel, failed to retain replacement counsel after its counsel withdrew. Withdrawal had been conditioned on counsel advising it of the risk of default.",
+          "Smith Electric did not appear at the April 22, 2026 status conference, even though its former counsel notified it of the hearing at the Court's request. The Court treated Plaintiffs' action as a motion for default judgment.",
+          "Plaintiffs' affidavits showed $442,260 in UK legal fees and a $296,189.99 judgment, for a total of $738,449.99. They also showed fees-on-fees of $7,108 (Pearson) and $27,197.97 (Mackie).",
+          "In fn. 41, the Court assumed that Plaintiffs, despite partial success in the UK Action, were not \"successful on the merits or otherwise\" in the suit as a whole for purposes of what the opinion calls \"mandatory advancement under Section 145(c).\" It therefore proceeded under permissive indemnification in § 145(a).",
+          "Plaintiffs, self-represented after their counsel withdrew in February 2024, had let the case sit dormant. They ignored a September 13, 2024 status request and responded only after the Court warned of dismissal in August 2025."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a corporate defendant fails to appear, indemnitees can obtain judgment by pleading facts that satisfy each § 145(a) element, notably good faith through board approval and direction of the challenged act, and then submitting affidavit proof of amounts. The Court expressly reserved what effect a foreign court's fiduciary-breach finding has on § 145 indemnification in a contested case, so contested matters may turn on that open question.",
+        "standard_of_review": "Ct. Ch. R. 55 default judgment: a party in default admits the complaint's well-pleaded facts, and plaintiffs are entitled to default judgment if the allegations, taken together, state a claim on which relief can be granted (Hauspie). The Court may receive evidence to set damages under Rule 55(b)(4)(B)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404680"
     }
   ],
   "ny_date": "2026-12-07"
