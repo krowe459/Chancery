@@ -1492,6 +1492,128 @@
         "standard_of_review": "Ct. Ch. R. 55 default judgment: a party in default admits the complaint's well-pleaded facts, and plaintiffs are entitled to default judgment if the allegations, taken together, state a claim on which relief can be granted (Hauspie). The Court may receive evidence to set damages under Rule 55(b)(4)(B)."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404680"
+    },
+    {
+      "case_id": "de-404750",
+      "court": "chancery",
+      "date": "2026-12-14",
+      "docket": "2026-0400-KHL",
+      "judge": "Lachmund V.C.",
+      "name": "Peter Buck et al. v. Andrew Shopfer et al.",
+      "ny_date": "2026-12-15",
+      "ny_processed_at": "2026-12-15T03:38:47-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' argument that the Direct Claims Settlement Agreement \"was entered as an Order of this Court\" in the Bragdon Litigation: rejected. The court's order approved only the Derivative Claims Settlement Agreement and did not pass judgment on the direct agreement, which was before the court only insofar as it affected the fairness of the derivative settlement.",
+          "Plaintiffs' argument that the Direct Claims Settlement Agreement designates this court as a forum for disputes: rejected, because parties may not confer subject matter jurisdiction by agreement.",
+          "Plaintiffs' argument that their request for an order compelling defendants to make a retraction supplies equitable jurisdiction: rejected. Equity lacks jurisdiction over defamation and disparagement claims, plaintiffs cited no authority for compelling a retraction, and any possibility of permanent mandatory injunctive relief on the contract claim is too remote to support jurisdiction."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Organovo Hldgs., Inc. v. Dimitrov, 162 A.3d 102 (Del. Ch. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Chancery jurisdiction exists only for an equitable claim, a request for equitable relief without an adequate legal remedy, or by statute (at 113). A theoretically possible but remote injunctive remedy cannot support jurisdiction (at 125-26).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Thompson v. Lynch, 990 A.2d 432 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Parties may not confer subject matter jurisdiction by agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "McMahon v. New Castle Assocs., 532 A.2d 601 (Del. Ch. 1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court realistically assesses the wrong alleged and the available remedy to determine whether a legal remedy is fully adequate.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Savage v. Savage, 920 A.2d 403 (Del. Ch. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The jurisdictional inquiry requires close examination of the claims and relief, not acceptance of an \"incantation of magic words\" sounding in equity.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "CapStack Nashville 3 LLC v. MACC Venture Partners, 2018 WL 3949274 (Del. Ch. Aug. 16, 2018); Preston Hollow Capital LLC v. Nuveen LLC, 216 A.3d 1 (Del. Ch. 2019); Organovo, 162 A.3d at 115",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A line of Chancery decisions holds that equity lacks subject matter jurisdiction over defamation and disparagement claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kramer v. Thompson, 947 F.2d 666 (3d Cir. 1991)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited in the Court's supplemental briefing order (Dkt. 14) as reversing a district court order compelling a retraction and questioning the constitutionality of such an order.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 1902",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Dismissal is without prejudice subject to plaintiffs' election to transfer the case to the Superior Court.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Crown Castle Fiber LLC v. City of Wilm., 2021 WL 2838425 (Del. Ch. July 8, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court of Chancery is a court of limited subject matter jurisdiction.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 23.1",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Required court review and approval of the Derivative Claims Settlement Agreement.",
+            "role": "background"
+          },
+          {
+            "authority": "Bragdon v. Bayshore Property Owners Association, Inc., C.A. No. 2017-0539-JTL",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The prior litigation whose settlement produced the Direct and Derivative Claims Settlement Agreements; its docket shows the court approved only the derivative settlement.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Former defendants in the Bragdon Litigation (Buck, Petz and Hoffman) sued Andrew Schopfer, a director of the Association, and the Association for breaching the non-disparagement terms of the Direct Claims Settlement Agreement. After defendants moved to dismiss, Vice Chancellor Lachmund requested supplemental briefing on subject matter jurisdiction. The Court held that the direct settlement was never approved or entered as a court order, that a forum clause cannot confer jurisdiction, and that a requested compelled retraction is too remote a remedy to support equity jurisdiction over what is in substance a disparagement-based contract claim. It dismissed without prejudice, subject to transfer to Superior Court under 10 Del. C. § 1902.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 9
+        },
+        "core_legal_issue": "Whether the Court of Chancery has subject matter jurisdiction over a breach of contract claim alleging that defendants breached the non-disparagement obligations of a direct-claims settlement agreement from prior Chancery litigation, where the agreement was filed with but not approved by the court, contains a forum clause designating the court, and plaintiffs seek a compelled retraction as equitable relief.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 13,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The complaint is dismissed without prejudice for lack of subject matter jurisdiction. None of the three jurisdictional buckets applies. The Bragdon court approved only the Derivative Claims Settlement Agreement and did not pass judgment on the Direct Claims Settlement Agreement, so the prior proceedings do not ground jurisdiction. The agreement's forum clause cannot confer jurisdiction. The requested retraction does not supply equitable jurisdiction, because equity lacks jurisdiction over defamation and disparagement claims, plaintiffs identified no precedent for compelling a retraction, and any possibility of permanent mandatory injunctive relief on the contract claim is too remote. The Court did not reach the merits of defendants' motion to dismiss. Under 10 Del. C. § 1902, plaintiffs may elect to transfer. To do so, they must, within 60 days, file a complaint and a certified copy of this action's docket in the Superior Court, discharge all costs incurred in the Court of Chancery, and make any deposits for costs in the Superior Court.",
+        "key_facts_and_concessions": [
+          "Plaintiffs assert only a breach of contract claim, alleging defendants made disparaging comments about them in breach of the Direct Claims Settlement Agreement from the Bragdon Litigation; they assert no other claims.",
+          "The Bragdon Litigation was settled through two agreements: the Direct Claims Settlement Agreement and the Derivative Claims Settlement Agreement. The former was made contingent on court approval of the latter.",
+          "Under Rule 23.1 the court reviewed and approved only the Derivative Claims Settlement Agreement. It required the Direct Claims Settlement Agreement to be filed solely to assess whether it improperly channeled benefits to the derivative plaintiff and counsel to the Association's detriment.",
+          "At the settlement hearing the Bragdon court observed that its approval had \"the contingent effect . . . of approving the direct claims settlement as well.\" The Court here held that the Bragdon court was not required to approve, and did not approve, the Direct Claims Settlement Agreement.",
+          "Plaintiffs here were defendants in the Bragdon Litigation. Defendant Andrew Schopfer is a director of the Association.",
+          "After reviewing the motion to dismiss submissions, the Court on its own requested supplemental briefing on subject matter jurisdiction (Dkt. 14). The parties filed that briefing (Dkts. 15, 16).",
+          "Despite the Court's prompting, plaintiffs identified no precedent authorizing a court to compel a retraction."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A breach claim under a direct-claims settlement that was filed in Chancery only so the court could evaluate a Rule 23.1 derivative settlement belongs in Superior Court; neither a Chancery forum clause nor a request for a compelled retraction will create equity jurisdiction over disparagement-based claims. Plaintiffs electing transfer under § 1902 should calendar the 60-day filing, docket and cost requirements.",
+        "standard_of_review": "Subject matter jurisdiction inquiry: equity jurisdiction exists only for an equitable claim, a request for equitable relief with no adequate remedy at law, or by statute. Where jurisdiction rests on requested equitable relief, the Court makes \"a realistic assessment of the nature of the wrong alleged and the remedy available\" (McMahon), not a \"perfunctory verification\" of \"magic words\" (Savage)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404750"
     }
   ],
   "ny_date": "2026-12-07"

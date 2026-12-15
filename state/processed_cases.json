@@ -2139,13 +2139,41 @@
       "name": "Wright v. State",
       "processed_at": "2026-12-10T23:23:58-05:00",
       "status": "out_of_scope"
+    },
+    "de-404720": {
+      "court": "supreme",
+      "docket": "509, 2026",
+      "name": "Nyanna Royales v. Department of Services for Children, Youth, and their Families",
+      "processed_at": "2026-12-15T03:38:47-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404730": {
+      "court": "supreme",
+      "docket": "189, 2026",
+      "name": "Blackstone Power & Natural Resources Holdco L.P. v. NextEra Energy Transmission Investments, LLC",
+      "processed_at": "2026-12-15T03:38:47-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404740": {
+      "court": "supreme",
+      "docket": "349, 2025",
+      "name": "Boyles v. State",
+      "processed_at": "2026-12-15T03:38:47-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404750": {
+      "court": "chancery",
+      "docket": "2026-0400-KHL",
+      "name": "Peter Buck et al. v. Andrew Shopfer et al.",
+      "processed_at": "2026-12-15T03:38:47-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-10T23:23:58-05:00",
+  "last_checked_ny": "2026-12-15T03:38:47-05:00",
   "page_hashes": {
-    "chancery": "354c326460ea8b5fdfa9572df80e5f0cf4416d155b46108181c4986d621d850c",
+    "chancery": "0b98f46814c0566a5bfc56c8d53935382711e904b3bc8521a0c271c1ace4b51d",
     "superior": "deb0fa82e87277fd610a4a302d843859da4f6ff6a3911000e40fe47bd50efef6",
-    "supreme": "48cc3627c7cf5892c4d7696aa48af217927e08b6f4b2fd88553013b4ebc64574"
+    "supreme": "18db1dd9d0750b20823f743ca6fb76a742a710b1249c6a63c6969d258917a17b"
   }
 }
