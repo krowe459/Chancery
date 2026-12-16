@@ -2167,13 +2167,104 @@
       "name": "Peter Buck et al. v. Andrew Shopfer et al.",
       "processed_at": "2026-12-15T03:38:47-05:00",
       "status": "ok"
+    },
+    "de-404760": {
+      "court": "supreme",
+      "docket": "297, 2026",
+      "name": "Bell, Ralph Tran vs. Lydia Hughes",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404770": {
+      "court": "supreme",
+      "docket": "133, 2026",
+      "name": "Carnevale v. State",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404780": {
+      "court": "supreme",
+      "docket": "25, 2026",
+      "name": "Lynam v. State",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404790": {
+      "court": "supreme",
+      "docket": "213, 2026",
+      "name": "McCrary v. State",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404800": {
+      "court": "supreme",
+      "docket": "298, 2026",
+      "name": "Simpkins v. State",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404810": {
+      "court": "supreme",
+      "docket": "390, 2026",
+      "name": "Wilson v. State",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404820": {
+      "court": "chancery",
+      "docket": "2025-0673-LWW",
+      "name": "Armadillo Financial Holdings III LP v. Tautfest Bond, PLLC, et al.",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "ok"
+    },
+    "de-404830": {
+      "court": "superior",
+      "docket": "N25C-01-330 MAA CCLD",
+      "name": "Davenport Investments, LLC v. Toro Real Estate Partners, LLC, et al.",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "ok"
+    },
+    "de-404840": {
+      "court": "supreme",
+      "docket": "205, 2026",
+      "name": "Martin Shaw v. NFP Ultimate Holdings, LLC, NFP Canada Corp., AON PLC, AON Reed Stenhouse, Inc.",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "ok"
+    },
+    "de-404850": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-1374-BWD",
+      "name": "Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "ok"
+    },
+    "de-404860": {
+      "court": "supreme",
+      "docket": "437, 2026",
+      "name": "Gupta, Lachhman Dass and Manjula Gupta vs. Citizens Bank, successor to Mellon Bank (DE) National Association",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404870": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-0427-NAC",
+      "name": "Valley Strong Credit Union v. Exeter Finance LLC,",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "ok"
+    },
+    "de-404880": {
+      "court": "supreme",
+      "docket": "46, 2026",
+      "name": "The State of Delaware, Upon the Relation of the Secretary of Transportation v. PITB, LLC and Stafford Street Capital, LLC",
+      "processed_at": "2026-12-16T15:16:21-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-15T03:38:47-05:00",
+  "last_checked_ny": "2026-12-16T15:16:21-05:00",
   "page_hashes": {
-    "chancery": "0b98f46814c0566a5bfc56c8d53935382711e904b3bc8521a0c271c1ace4b51d",
-    "superior": "deb0fa82e87277fd610a4a302d843859da4f6ff6a3911000e40fe47bd50efef6",
-    "supreme": "18db1dd9d0750b20823f743ca6fb76a742a710b1249c6a63c6969d258917a17b"
+    "chancery": "90f42eea63c3697f9077bd5a1295270e0d95a0fbcd1669467f3536cf3e4c7438",
+    "superior": "85fdf86acd8ad68b9cd02752b48eae5f807b8afdd347f8e0e6f83da61dca327d",
+    "supreme": "19837a650284633397b763c4db1f9a8c7f0881b79185393720d711a8dbfc7995"
   }
 }

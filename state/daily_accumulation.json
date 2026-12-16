@@ -1614,6 +1614,955 @@
         "standard_of_review": "Subject matter jurisdiction inquiry: equity jurisdiction exists only for an equitable claim, a request for equitable relief with no adequate remedy at law, or by statute. Where jurisdiction rests on requested equitable relief, the Court makes \"a realistic assessment of the nature of the wrong alleged and the remedy available\" (McMahon), not a \"perfunctory verification\" of \"magic words\" (Savage)."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404750"
+    },
+    {
+      "case_id": "de-404820",
+      "court": "chancery",
+      "date": "2026-12-15",
+      "docket": "2025-0673-LWW",
+      "judge": "Will V.C.",
+      "name": "Armadillo Financial Holdings III LP v. Tautfest Bond, PLLC, et al.",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T15:16:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Armadillo's argument that the cited acknowledgments trigger a six-year limitations period under 10 Del. C. § 8109: rejected as a basis for summary judgment. Section 8109 requires the signed writing itself to be the instrument on which the action is founded, and Counts I and II arise from the 2019 B-Note and Loan Agreement, which are governed by § 8106.",
+          "Armadillo's argument that the documents restart the three-year period under § 8106, so that Counts I and II are timely and TBPLLC is liable as a matter of law: not resolvable on summary judgment. Listing a liability on a balance sheet does not automatically establish an unequivocal recognition of an obligation to pay, and the context of the November 2022 transmission requires fact-finding at trial.",
+          "Defendants' proposed cross-motion that § 8106 governs and none of the documents is a legally sufficient acknowledgment: leave denied, because the October 2022 balance sheet presents a fact question that precludes judgment for either side."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "10 Del. C. § 8109",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Six-year period applies when a cause of action arises from an acknowledgment under the hand of the party of a subsisting demand.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Shen v. Li, 2023 WL 2053185 (Del. Super. Feb. 16, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 8109 requires that the signed writing itself be the instrument on which the action is founded.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 8106",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Three-year limitations period governs claims for breach of the B-Note and Loan Agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kojro v. Sikorski, 267 A.2d 603 (Del. Super. 1970)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Lifting or restarting the limitations period requires a clear, distinct and unequivocal acknowledgment of a subsisting debt and recognition of an obligation to pay it.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Windsor v. Hearn, 161 A. 288 (Del. 1932)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent an express promise, an admission must be unqualified and made under circumstances not excluding an intention to pay.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Tilton v. Stila Styles, LLC, 2025 WL 2355090 (Del. Super. July 22, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Whether an acknowledgment restarts the § 8106 period is assessed by evaluating financial statements in the context of the parties' broader course of dealing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re BGC P'rs, Inc. Deriv. Litig., 2021 WL 4271788 (Del. Ch. Sept. 20, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court will not weigh evidence on summary judgment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Orloff v. Shulman, 2007 WL 1862742 (Del. Ch. June 20, 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Leave to move for summary judgment is denied where such proceedings are apt to waste, rather than conserve, the resources of the parties and the court.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Telxon Corp. v. Meyerson, 802 A.2d 257 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "There is no \"right\" to a summary judgment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re El Paso Pipeline P'rs, L.P. Deriv. Litig., 2014 WL 2768782 (Del. Ch. June 12, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court may deny summary judgment where it is desirable to develop the facts more thoroughly at trial.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 56(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Summary judgment standard.",
+            "role": "background"
+          },
+          {
+            "authority": "D.R.E. 408",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Defendants invoke it as to the admissibility of the balance sheet allegedly sent during settlement negotiations.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "In a letter decision, Vice Chancellor Will denied both Armadillo's request for leave to move for partial summary judgment that its note and Loan Agreement claims against TBPLLC are timely, and defendants' conditional request to cross-move on their limitations defense. The Court explained that § 8109's six-year period applies only where the signed acknowledgment is itself the instrument sued on, and that these claims fall under § 8106. Whether an October 2022 balance sheet, allegedly sent during settlement negotiations, was an unequivocal acknowledgment restarting the three-year period is fact-intensive and must be tried. Summary judgment briefing four months before trial would also yield no meaningful efficiencies.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 12
+        },
+        "core_legal_issue": "Whether the Court should grant leave for cross-motions for partial summary judgment on the timeliness of Counts I and II (breach of the 2019 notes and Loan Agreement), where Armadillo contends TBPLLC's written acknowledgments of the debt trigger a six-year period under 10 Del. C. § 8109 or restart the three-year period under 10 Del. C. § 8106, and trial is four months away.",
+        "coverage_note": "",
+        "disposition": "denied",
+        "fact_check": {
+          "checked": 14,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Both requests for leave to move for partial summary judgment on Counts I and II are denied. Section 8109 does not apply because Counts I and II arise from the 2019 B-Note and Loan Agreement, not from a signed acknowledgment, so § 8106 governs. The Court set aside the February 2022 audit confirmation (which predates June 13, 2022), the tax returns (which do not identify Armadillo or the notes) and the internal ledgers (not shared before litigation). Even so, the October 2022 balance sheet sent November 17, 2022 creates a genuine issue: a balance-sheet listing does not automatically establish unequivocal recognition of an obligation to pay. Defendants' contention that it was sent during settlement negotiations also raises D.R.E. 408 and implied-promise questions that require fact-finding at trial. Separately, the motions would not streamline the case, because trial is four months away and the guaranty claims against Eric Tautfest and Monte Bond will require the same witnesses and evidence.",
+        "key_facts_and_concessions": [
+          "Armadillo accelerated the debt effective February 28, 2022 and filed this action more than three years later, on June 13, 2025.",
+          "An October 2022 balance sheet listing Armadillo's debt was sent to Armadillo on November 17, 2022, within three years of suit.",
+          "Defendants contend the balance sheet was sent during settlement negotiations, raising D.R.E. 408 admissibility issues and the question whether it reflects an implied promise to pay.",
+          "Counts I and II arise from alleged breaches of the 2019 B-Note and Loan Agreement, not from any signed acknowledgment.",
+          "The February 2022 audit confirmation predates June 13, 2022; the tax returns do not identify Armadillo or the notes; and the internal ledgers were not shared with Armadillo before this litigation.",
+          "In an April 10, 2026 bench ruling, the Court declined to dismiss Counts I and II as time-barred given the fact-intensive nature of the limitations analysis.",
+          "Trial is four months away. Armadillo's remaining claims, including breach of the guaranty against Eric Tautfest and Monte Bond, will require the same witnesses and evidence on the debt, course of dealing and financial records.",
+          "Defendants did not oppose Armadillo's request for leave if they were also granted leave to cross-move."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a limitations defense turns on whether a document such as a balance sheet unequivocally acknowledged the debt, prepare to try the context of its transmission (including any settlement-communication objection) rather than seeking leave for summary judgment shortly before trial. Do not rely on § 8109's six-year period unless the claim is founded on the signed acknowledgment itself.",
+        "standard_of_review": "Ct. Ch. R. 56(a) (no genuine dispute of material fact and entitlement to judgment as a matter of law). There is no \"right\" to summary judgment, and the Court may deny it where fuller factual development at trial is desirable. The Court also denies leave where summary judgment proceedings would waste rather than conserve resources."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404820"
+    },
+    {
+      "case_id": "de-404850",
+      "court": "chancery",
+      "date": "2026-12-15",
+      "docket": "C.A. No. 2025-1374-BWD",
+      "judge": "David, Bonnie W. V.C.",
+      "name": "Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T15:16:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's fraud theory that Rodriguez knew his promises were false when made: rejected. These are promises of future performance, and general averments of a culpable state of mind do not suffice. No timing allegations permit an inference of intent not to perform, and a later change of view does not show original insincerity.",
+          "Plaintiff's contention that the May 6 texts (including the \"face with tears of joy\" emoji) and Rodriguez's near-simultaneous execution of sole-director bylaws show he never intended to make Plaintiff a director: rejected. Neither supports a reasonable inference of intent not to perform.",
+          "Defendants' argument that promissory estoppel must satisfy Rule 9(b) because it rests on the same promises as the fraud claim: rejected. Defendants cited no Delaware authority, and Rule 9(b) does not reach promissory estoppel (fn. 6).",
+          "Defendants' argument that the at-will provisions of the CIIAA and CSPA preclude reasonable reliance on the promise that Plaintiff could return to MIT without consequence: rejected under Lord v. Souder, because at-will status does not per se bar promissory estoppel.",
+          "Defendants' argument that Plaintiff could not reasonably rely on governance and directorship promises absent from the written agreements: rejected. Neither agreement has an anti-reliance clause, the promises do not expressly contradict any term, and they were in addition to a relationship the agreements govern only in other respects.",
+          "Plaintiff's argument that the FCA's \"Manager\" should be read as \"director\" once the Company was formed as a corporation: rejected. \"Manager\" has a distinct LLC meaning under 6 Del. C. § 18-101(12), and Plaintiff cited no authority equating the terms.",
+          "Plaintiff's theory that Defendants breached the CSPA by terminating him to disrupt his Continuous Service Status: rejected for failure to identify any CSPA provision breached.",
+          "Plaintiff's Change of Control acceleration reading of CSPA § 3(a)(iv), and his response that acceleration requires a separate \"higher-order event\": rejected. Under his reading, any pre-January 1, 2025 repurchase would itself trigger acceleration, nullifying the express repurchase right. It would also produce absurd results confined to a two-holder, zero-vesting scenario.",
+          "Plaintiff's implied covenant theory that Defendants pretextually terminated him to strip his equity, invoking Pressman's falsified-records exception (fn. 8): rejected. The covenant cannot override express with-or-without-cause termination; his return to school was foreseeable and he could have bargained for protection. No fraud or record falsification was pleaded.",
+          "Defendants' argument that the CSPA and CIIAA govern Plaintiff's compensation and bar quantum meruit and unjust enrichment: rejected. Neither agreement purports to cover all compensation for his services; CIIAA § 8 says \"in part\" and the CSPA does not address wages."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Ct. Ch. R. 9(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Fraud must be pled with particularity; the rule does not apply to promissory estoppel.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Boulden v. Albiorix, Inc., 2013 WL 396254 (Del. Ch. Jan. 31, 2013, revised Feb. 7, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Promissory fraud requires specific facts permitting an inference that the promisor had no intention of performing when the promise was made; a later change of view and bare assertions of knowledge are insufficient.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dunn v. FastMed Urgent Care, P.C., 2019 WL 4131010 (Del. Ch. Aug. 30, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "General averments of culpable state of mind do not plead promissory fraud; failure to keep a promise does not prove it was false when made.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "World Energy, LLC v. Air Prods. & Chems., Inc., 2026 WL 1948840 (Del. Ch. July 6, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Particular disfavor for fraud claims based on unfulfilled promises; rejecting reliance on \"suspicious timing\" of non-performance.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lord v. Souder, 748 A.2d 393 (Del. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "At-will employment status does not per se preclude a promissory estoppel claim based on an assurance of non-termination.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Chrysler Corp. (Del.) v. Chaplake Hldgs., Ltd., 822 A.2d 1024 (Del. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Written contracts governing other aspects of a relationship do not foreclose promissory estoppel based on promises made in addition to that relationship.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Abry P'rs V, L.P. v. F & W Acq. LLC, 891 A.2d 1032 (Del. Ch. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent an explicit anti-reliance representation, the omission of a promise from a written agreement does not defeat reliance on extra-contractual statements.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "6 Del. C. § 18-101(12)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "\"Manager\" has a distinct statutory LLC meaning and is not synonymous with \"director.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wal-Mart Stores, Inc. v. AIG Life Ins. Co., 901 A.2d 106 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dismissal is proper where plaintiff identifies no express contract provision that was breached.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Manti Hldgs., LLC v. Authentix Acq. Co., 261 A.3d 1199 (Del. 2021); Osborn ex rel. Osborn v. Kemp, 991 A.2d 1153 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Read contracts as a whole, give effect to every term without rendering any illusory, and reject interpretations producing absurd results.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Fetras v. Richards, 2026 WL 2935242 (Del. Ch. Sept. 30, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant fills only unanticipated gaps and cannot impose workplace protections not secured at the bargaining table.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Nemec v. Shrader, 991 A.2d 1120 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fiduciary claims arising from the same facts as contractual obligations are superfluous; the implied covenant cannot rewrite a bad deal; elements of unjust enrichment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Chapter 7 Tr. Constantino Flores v. Strauss Water Ltd., 2016 WL 5243950 (Del. Ch. Sept. 22, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No reasonable reliance on oral representations expressly contradicted by a written agreement; the governance promises contradicted no term.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Albert v. Alex. Brown Mgmt. Servs., Inc., 2005 WL 2130607 (Del. Ch. Aug. 26, 2005); SerVaas v. Ford Smart Mobility LLC, 2021 WL 3779559 (Del. Ch. Aug. 25, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quantum meruit and unjust enrichment are dismissed where an express contract controls; here none controlled all compensation.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Renco Gp., Inc. v. MacAndrews AMG Hldgs. LLC, 2015 WL 394011 (Del. Ch. Jan. 29, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fiduciary claims cannot proceed in parallel with contract claims absent an independent basis.",
+            "role": "background"
+          },
+          {
+            "authority": "E.I. DuPont de Nemours & Co. v. Pressman, 679 A.2d 436 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Limited implied covenant application in the at-will context, including falsification of records to create grounds for termination (fn. 8).",
+            "role": "background"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Grunstein v. Silva, 2009 WL 4698541 (Del. Ch. Dec. 8, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of promissory estoppel.",
+            "role": "background"
+          },
+          {
+            "authority": "Greetham v. Sogima L-A Manager, LLC, 2008 WL 4767722 (Del. Ch. Nov. 3, 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Promissory estoppel must be proven at trial by clear and convincing evidence.",
+            "role": "background"
+          },
+          {
+            "authority": "Harmon v. State, Del. Harness Racing Comm'n, 62 A.3d 1198 (Del. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "At-will status did not bar promissory estoppel based on a reinstatement promise.",
+            "role": "background"
+          },
+          {
+            "authority": "Ryan v. Buckeye P'rs, L.P., 2022 WL 389827 (Del. Ch. Feb. 9, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Failure to identify a breached provision denies fair notice under Rule 8.",
+            "role": "background"
+          },
+          {
+            "authority": "Petrosky v. Peterson, 859 A.2d 77 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of quantum meruit.",
+            "role": "background"
+          },
+          {
+            "authority": "Allen v. Encore Energy P'rs, L.P., 72 A.3d 93 (Del. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Documents integral to and incorporated in the complaint may be considered.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Benjamin Carlson, an MIT student and co-founder, sued Jacob Rodriguez and Oligo Incorporated after Rodriguez named himself sole director, terminated Carlson when he returned to MIT, and the Company repurchased his unvested shares; Defendants moved to dismiss under Rule 12(b)(6). Vice Chancellor David dismissed the fraud claim because promissory fraud requires particularized facts showing no intent to perform when the promise was made. The Court sustained promissory estoppel because at-will terms and agreements lacking anti-reliance clauses or governance provisions do not foreclose reasonable reliance. The contract, implied covenant and fiduciary claims were dismissed: \"Manager\" is not \"director,\" the Change of Control reading would nullify the repurchase right, the covenant cannot override with-or-without-cause termination, and the fiduciary claim was duplicative. Quantum meruit and unjust enrichment survive because no contract covers all of Carlson's compensation.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether a former co-founder's amended complaint stated claims against Rodriguez and Oligo Incorporated for fraud, promissory estoppel, breach of the FCA and CSPA, breach of the implied covenant, breach of fiduciary duty, quantum meruit and unjust enrichment. The claims rest on promises of equal governance, a board seat, and that returning to MIT would not affect his position, followed by his termination and the Company's repurchase of his unvested shares under an at-will CSPA.",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion to dismiss granted as to Counts II (FCA), III (fraud/fraudulent inducement), IV (CSPA), V (implied covenant) and VIII (fiduciary duty); denied as to Counts I (promissory estoppel), VI (quantum meruit) and VII (unjust enrichment).\n\nFraud failed because the alleged misrepresentations were promises of future performance. Plaintiff pled no particularized facts, timing or otherwise, supporting an inference that Rodriguez lacked intent to perform when he made them; the emoji texts and same-day bylaws do not supply one.\n\nPromissory estoppel survives under the ordinary pleading standard. At-will terms do not per se defeat reliance on a non-termination promise (Lord). The governance and board-seat promises contradict no term of the CIIAA or CSPA, which lack anti-reliance clauses and govern other aspects of the relationship. Plaintiff will bear a clear-and-convincing burden at trial.\n\nThe FCA claim failed because \"Manager\" does not mean \"director.\" Plaintiff conceded no breach from incorporating rather than forming an LLC, and he pled no implied-covenant theory that the parties would have agreed to a directorship.\n\nThe CSPA claim failed for two reasons. The Continuous Service Status theory identified no breached provision. The Change of Control acceleration reading is unreasonable because it would nullify the express pre-vesting repurchase right and yield absurd results.\n\nThe implied covenant cannot override express with-or-without-cause termination, since Plaintiff's return to school was foreseeable and could have been bargained for. The fiduciary claim lacked any basis independent of the alleged contractual and quasi-contractual rights.\n\nQuantum meruit and unjust enrichment survive because neither the CSPA nor the CIIAA purports to cover all of Plaintiff's compensation for services.",
+        "key_facts_and_concessions": [
+          "Plaintiff alleges Rodriguez repeatedly promised equal governance, a co-director seat, and that continued MIT attendance through graduation would not affect his status at Oligo. The Amended Complaint does not allege with any specificity when the MIT promise was made.",
+          "On May 6, 2024, Rodriguez texted that \"[t]here is a board of directors with me currently holding all seats\" (with a \"face with tears of joy\" emoji). The same day, Rodriguez executed bylaws designating himself sole director; Plaintiff alleges this happened either earlier that day or \"within hours\" after the exchange.",
+          "The CIIAA and CSPA, which Plaintiff signed June 5, 2024, provide for at-will employment and a Company repurchase option on termination \"for any reason . . . with or without cause.\" Neither contains an anti-reliance clause or addresses governance rights.",
+          "The FCA contemplated an LLC and provided that each Founder would be appointed a \"Manager\" (spelled \"Mangers\" in the FCA); Rodriguez instead incorporated Oligo Incorporated as sole incorporator. Plaintiff conceded he does not allege the FCA was breached by forming a corporation rather than an LLC (AB at 29), and he brought no implied-covenant claim on that theory.",
+          "On September 17, 2024, after Plaintiff returned to MIT for his final semester, Rodriguez emailed that \"the board\" had terminated Plaintiff. The email cited the need for a full-time, onsite Co-Founder and said the Company would repurchase the unvested shares; under the four-year schedule, no shares vested until January 1, 2025.",
+          "Plaintiff's acceleration theory: the repurchase was a \"Change of Control\" because it made Rodriguez the beneficial owner of all outstanding voting securities, so his termination without Cause triggered 100% vesting.",
+          "CIIAA § 8 states that Plaintiff's compensation reflects \"in part\" his IP obligations. The CSPA does not cover wages.",
+          "Plaintiff did not argue that, absent the FCA and CSPA, Rodriguez's fiduciary duties would compel electing him a director or bar his termination."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Companies papering founder equity on at-will stock purchase and invention assignment forms should add an express anti-reliance clause and address governance expectations in writing, because otherwise oral board-seat and non-termination promises can sustain promissory estoppel and quasi-contract claims even where fraud fails. Founders should bargain for express directorship and leave protections that fit the entity actually formed, since LLC-style \"Manager\" rights and the implied covenant will not supply them.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable-conceivability standard (accept well-pleaded allegations, including vague ones giving notice, and draw reasonable inferences for plaintiff). Ct. Ch. R. 9(b) particularity applied to the fraud count; for promissory fraud, Plaintiff must plead specific facts supporting an inference that the promisor had no intent to perform when the promise was made."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404850"
+    },
+    {
+      "case_id": "de-404870",
+      "court": "chancery",
+      "date": "2026-12-15",
+      "docket": "C.A. No. 2025-0427-NAC",
+      "judge": "Cook V.C.",
+      "name": "Valley Strong Credit Union v. Exeter Finance LLC,",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T15:16:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Valley Strong's primary argument that the flow-funding program was a partnership under the TRPA: rejected. Valley Strong pleaded only one of five factors (contribution of property) and failed the most important ones, profit-sharing and control.",
+          "Valley Strong's argument that the A&R Agreement's \"economic return for Valley Strong\" requirement, and Exeter's statement that the parties \"(collectively) will receive the benefit\" of the Nissan pass-through, show profit-sharing: rejected. Those allegations concern the economic properties of the loan portfolios and the volume of loans originated.",
+          "Valley Strong's reliance on repeated \"partner\"/\"partnership\" statements as an expression of intent: rejected as informal, friendly statements lacking legal significance under Ingram.",
+          "Valley Strong's argument that the Governance Structure shows shared control, including that the parties' control \"extended beyond the operation of their own individual compan[ies]\": rejected. That allegation appears nowhere in the Complaint and is not a reasonable inference from the facts pleaded.",
+          "Valley Strong's reliance on Malone v. Patel for the point that frequent meetings satisfy the control factor: rejected as misplaced, because Malone did not involve a dispute over whether a partnership existed (fn. 132).",
+          "Valley Strong's argument that the A&R Agreement's indemnification provisions show an agreement to share losses: rejected. Indemnification allocates risk, which if anything cuts against loss-sharing, and the insurance and limitation-of-liability provisions confirm the factor is not met. The Court declined to decide the novel Texas-law question.",
+          "Valley Strong's fallback argument that close cooperation and the Governance Structure created a special or confidential relationship: rejected as describing an ordinary commercial relationship between sophisticated parties with no disparity in bargaining power.",
+          "Valley Strong's reliance on Texas Taco Cabana for the point that alleging reliance on the defendant's promises pleads a special relationship: rejected. The quote was taken out of context, and that case rested on an informal fiduciary relationship arising from personal circumstances.",
+          "Valley Strong's pleaded request for a constructive trust and disgorgement on its unjust enrichment claim (Count VI) as a basis for equitable jurisdiction: rejected. These are fleeting, unadorned references, and the claim in substance seeks money damages.",
+          "Valley Strong's request for an equitable accounting: rejected as a cursory reference. An accounting is unavailable absent a fiduciary relationship under Delaware law, no contractual accounting right is pleaded under Texas law, and the damages are readily calculable through ordinary discovery."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Tex. Bus. Orgs. Code § 152.052",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Texas Revised Partnership Act five-factor test for partnership formation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ingram v. Deere, 288 S.W.3d 886 (Tex. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The TRPA factors are applied under a totality-of-the-circumstances test. Informal \"partner\" usage is insufficient. Control means the right to make executive decisions. Loss-sharing is not required. Lending reputation can be a contribution of property.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Westside Wrecker Serv., Inc. v. Skafi, 361 S.W.3d 153 (Tex. App. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Shared profits and shared control are the most important factors. Parties that share an opportunity but keep their own revenues do not share profits, and separate insurance with no shared liabilities defeats the loss factor.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Barrow-Shaver Res. Co. v. Carrizo Oil & Gas, Inc., 590 S.W.3d 471 (Tex. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Texas does not recognize an implied covenant of good faith and fair dealing in every contract; it requires a fiduciary or special relationship.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Cent. Sav. & Loan Ass'n v. Stemmons N.W. Bank, N.A., 848 S.W.2d 232 (Tex. App. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Special relationships arise from necessary trust or an imbalance of bargaining power. One business entity's trust in, and reliance on, another's contractual promise does not create one.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "GTE Mobilnet of S. Tex. Ltd. P'ship v. Telecell Cellular, Inc., 955 S.W.2d 286 (Tex. App. 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sophistication and lack of disparity in bargaining power weigh against a special relationship; Texas courts are reluctant to extend the duty beyond insurer-insured relationships.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Pitts v. Rivas, 709 S.W.3d 517 (Tex. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Informal fiduciary duties between business parties require a special relationship existing prior to, and apart from, the agreement sued on; absent a partnership, no fiduciary duty arises here.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Airborne Freight Corp. v. C.R. Lee Enters., Inc., 847 S.W.2d 289 (Tex. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The elements of Texas negligent misrepresentation do not require a special equitable relationship.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Buescher v. Landsea Homes Corp., 2023 WL 5994144 (Del. Ch. Sept. 15, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The requirement of special equities is what vests exclusive Chancery jurisdiction over Delaware negligent misrepresentation claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Parseghian v. Frequency Therapeutics, Inc., 2022 WL 2208899 (Del. Ch. June 21, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court first tests the sole equitable claim, then the remaining relief. Unjust enrichment is a legal claim. A bare reference to a constructive trust does not open the Court to a money-damages claim. Clean-up jurisdiction is declined when the equitable claims are dismissed early.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Clark v. Teeven Hldg. Co., 625 A.2d 869 (Del. Ch. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A declaratory judgment claim requires an underlying basis for equity jurisdiction.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "T.F.W. Mgmt., Inc. v. Westwood Shores Prop. Owners Ass'n, 79 S.W.3d 712 (Tex. App. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No contractual accounting right exists where the agreement is silent, and an equitable accounting is improper where standard discovery affords adequate relief.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Tex. Taco Cabana, L.P. v. Taco Cabana of N.M., 304 F. Supp. 2d 903 (W.D. Tex. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A special relationship found where the franchisor told a franchisee undergoing cancer treatment to concentrate on his health; it rested on an informal fiduciary relationship absent here.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Malone v. Patel, 397 S.W.3d 658 (Tex. App. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Did not apply the TRPA formation factors because the existence of the partnership was undisputed.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Enhabit, Inc. v. Nautic P'rs IX, L.P., 2024 WL 4929729 (Del. Ch. Dec. 2, 2024), aff'd, 2026 WL 3737907 (Del. Dec. 3, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A constructive trust was needed there because damages rested on unreliable projections; here any benefit has already been received and the loan values are calculable (fn. 184).",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Crim Truck & Tractor Co. v. Navistar Int'l Transp. Corp., 823 S.W.2d 591 (Tex. 1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Trust in a business counterparty's performance, or a cordial, long-standing relationship, is not a confidential relationship (fn. 158).",
+            "role": "background"
+          },
+          {
+            "authority": "FinClusive Cap., Inc. v. Q2 Software, Inc., 2021 WL 5225860 (Del. Super. Oct. 28, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Superior Court lacks jurisdiction over a Texas implied covenant claim that arises from fiduciary duty.",
+            "role": "background"
+          },
+          {
+            "authority": "Houle v. Casillas, 594 S.W.3d 524 (Tex. App. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Texas implied covenant and fiduciary duty claims share the threshold question of whether a fiduciary duty exists.",
+            "role": "background"
+          },
+          {
+            "authority": "Fed. Land Bank Ass'n of Tyler v. Sloan, 825 S.W.2d 439 (Tex. 1991)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Texas negligent misrepresentation is a common-law action submitted to juries.",
+            "role": "background"
+          },
+          {
+            "authority": "Fortis Advs. LLC v. Dialog Semiconductor PLC, 2015 WL 401371 (Del. Ch. Jan. 30, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Equitable fraud requires a special relationship or need for an equitable remedy; fn. 171 notes Count V would fail under Delaware law.",
+            "role": "background"
+          },
+          {
+            "authority": "Int'l Bus. Machs. Corp. v. Comdisco, Inc., 602 A.2d 74 (Del. Ch. 1991)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A practical view of the complaint governs, not claim labels.",
+            "role": "background"
+          },
+          {
+            "authority": "Maka v. Musial, 2024 WL 2374483 (Del. Ch. May 23, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No equitable accounting exists between contractual counterparties.",
+            "role": "background"
+          },
+          {
+            "authority": "Roth v. Sotera Health Co., 2024 WL 4260649 (Del. Ch. Sept. 23, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent a fiduciary relationship, accountings are a needless relic given modern discovery.",
+            "role": "background"
+          },
+          {
+            "authority": "Rizzo ex rel. JJ&B, LLC v. Joseph Rizzo & Sons Const. Co., 2007 WL 1114079 (Del. Ch. Apr. 10, 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Reluctance to exercise clean-up jurisdiction after early resolution of the equitable claims.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Coinmint, LLC, 261 A.3d 867 (Del. Ch. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court has a duty to examine subject matter jurisdiction and may raise it sua sponte.",
+            "role": "background"
+          },
+          {
+            "authority": "10 Del. C. § 1902",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Authorizes election to transfer the remaining claims to the Superior Court.",
+            "role": "background"
+          },
+          {
+            "authority": "Savor, Inc. v. FMR Corp., 812 A.2d 894 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Freedman v. Adams, 2012 WL 1345638 (Del. Ch. Mar. 30, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The A&R Agreement is incorporated by reference into the Complaint.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Valley Strong Credit Union sued Exeter Finance LLC over the end of a near-prime auto-loan flow-funding program, asserting eight Texas-law claims. Exeter moved to dismiss under Rule 12(b)(6), and the Court sua sponte raised subject matter jurisdiction. Vice Chancellor Cook held that Valley Strong failed to plead a partnership under the TRPA factors or a special relationship, so the implied covenant and fiduciary duty claims (its only equitable claims) were dismissed. The remaining claims, including Texas negligent misrepresentation and unjust enrichment with nominal constructive-trust, disgorgement and accounting requests, seek money damages, so the Court declined clean-up jurisdiction and will dismiss them unless Valley Strong elects to transfer them to the Superior Court within 60 days.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 28
+        },
+        "core_legal_issue": "Whether Valley Strong pleaded a partnership or other special relationship with Exeter under Texas law sufficient to sustain its only equitable claims (implied covenant and fiduciary duty), and, if not, whether the Court of Chancery has subject matter jurisdiction over the remaining Texas-law contract, tort and quasi-contract claims, given the Complaint's requests for a constructive trust, disgorgement, an equitable accounting and a declaratory judgment.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "so it did not reach Exeter's Rule 12(b)(6) challenge to them",
+              "evidence": "Valley Strong has failed to plead four of the five factors... Counts II and III of the complaint fail to state a claim... Valley Strong may elect to transfer this action within 60 days",
+              "field": "holding",
+              "index": null,
+              "opinion_says": "The Court dismissed Counts II and III, found no jurisdiction over the remaining claims, and declined clean-up jurisdiction. It never says it 'did not reach Exeter's Rule 12(b)(6) challenge' to the remaining claims.",
+              "problem": "The opinion makes no statement about not reaching the 12(b)(6) challenge to the remaining claims; this explicit holding is added, though it is implied by the dismissal for lack of jurisdiction.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Counts II (implied covenant) and III (breach of fiduciary duty) were dismissed under Rule 12(b)(6). Under Texas law the implied covenant exists only with a fiduciary or special relationship, and Valley Strong pleaded neither a partnership nor a special relationship. It pleaded only one of the five TRPA factors (contribution of property, deemed reasonably conceivable) and failed the most important ones, shared profits and control. The relationship was an ordinary commercial one between sophisticated parties, and fiduciary duties cannot arise without a partnership (fn. 164, Pitts). The Court held that the remaining claims (Counts I, IV, V, VI, VII and VIII) do not invoke equity jurisdiction, so it did not reach Exeter's Rule 12(b)(6) challenge to them. Texas negligent misrepresentation lacks the special-equities requirement of Delaware equitable fraud. Unjust enrichment in substance seeks readily calculable money damages, and the bare references to a constructive trust and disgorgement do not suffice. The accounting request is cursory and unwarranted, and the declaratory judgment count requires an independent equitable basis. The Court declined clean-up jurisdiction because the only equitable claims were dismissed at the pleading stage. Valley Strong may elect within 60 days to transfer under 10 Del. C. § 1902; otherwise the remaining claims will be dismissed for lack of subject matter jurisdiction. The parties must file a joint form of proposed implementing order within ten business days.",
+        "key_facts_and_concessions": [
+          "The parties agree Texas law governs both the tort-based and contract-based claims; the A&R Agreement contains a Texas choice-of-law provision (§ 9.02).",
+          "The Complaint does not allege that the parties pooled and divided profits. Valley Strong bought loans to back its own ABS offerings, and Exeter received origination and servicing fees.",
+          "The Governance Structure's operations, credit and steering committee meetings are alleged only to \"review\" program performance; no executive decision-making at those meetings is alleged.",
+          "The \"partner\"/\"partnership\" allegations are a compilation of informal uses of those words by executives and employees; no legally significant holding out (joint lease, bank account, tax filings, insurance) is alleged.",
+          "The A&R Agreement requires each party to obtain its own insurance (§ 3.06) and contains a limitation of liability (§ 9.12) and indemnification provisions (§§ 7.02, 8.01).",
+          "Both parties are sophisticated finance-industry players with sophisticated counsel; no disparity in bargaining power is alleged.",
+          "\"Constructive trust\" appears only twice in the Complaint, without elaboration. The Complaint nowhere asserts that money damages are inadequate, and the value of the loans Valley Strong says it should have been offered appears readily calculable.",
+          "Before oral argument, the Court sua sponte asked the parties to address subject matter jurisdiction absent a fiduciary relationship; it heard argument on May 4, 2026, with a follow-up hearing on September 15, 2026."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "When foreign law governs, test whether each claim actually carries equitable character under that law. Here Texas negligent misrepresentation and unjust enrichment did not, and a Texas implied covenant claim depended entirely on a fiduciary or special relationship. A partnership theory resting on informal \"partner\" talk, review-only governance meetings and fee arrangements will not hold Chancery jurisdiction. Plaintiffs invoking a constructive trust or accounting must plead specific facts showing money damages are inadequate (e.g., Enhabit-type uncertainty), not merely name the remedy.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability for Counts II and III. For the remaining claims, Ct. Ch. R. 12(b)(1), raised sua sponte by the Court, with Valley Strong bearing the burden of establishing subject matter jurisdiction; the Court takes a practical view of the complaint to determine the true substance of the relief sought."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404870"
+    },
+    {
+      "case_id": "de-404840",
+      "court": "supreme",
+      "date": "2026-12-15",
+      "docket": "205, 2026",
+      "judge": "Zurn J.",
+      "name": "Martin Shaw v. NFP Ultimate Holdings, LLC, NFP Canada Corp., AON PLC, AON Reed Stenhouse, Inc.",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T15:16:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Shaw's argument that fraudulent concealment tolled the limitations period was rejected. He did not plead who made the only specific statement (attributing it to NFP, not an individual) or when any allegedly fraudulent statement was made. His other concealment allegations were conclusory or group-pleaded, which fails Rule 9(b)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "10 Del. C. § 8106",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The three-year limitations period runs from the wrongful act and applied, at least by analogy, to Shaw's claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kraft v. WisdomTree Invs., Inc., 145 A.3d 969 (Del. Ch. 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The statute of limitations applies strictly to legal claims seeking legal relief, and by analogy to legal claims seeking equitable relief; the § 8106 period runs from the wrongful act.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 9(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Fraudulent concealment must be pled with particularity, although state of mind may be alleged generally.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LGM Hldgs., LLC v. Schurder, 340 A.3d 1134 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Mere silence is insufficient for fraudulent concealment, but a misleading or incomplete partial disclosure can rise to actual artifice.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ryan v. Gifford, 918 A.2d 341 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraudulent concealment requires an affirmative act of concealment, meaning an actual artifice or a misrepresentation intended to put the plaintiff off the trail of inquiry.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Abry P'rs V, L.P. v. F&W Acq. LLC, 891 A.2d 1032 (Del. Ch. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 9(b) requires pleading the time, place and contents of the false representation, the speaker's identity, and what the speaker intended to gain.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Winklevoss Cap. Fund, LLC v. Shaw, 2019 WL 994534 (Del. Ch. Mar. 1, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Tolling by fraudulent concealment requires pleading the concealment, and how it prevented discovery, with the particularity required for an affirmative fraud claim.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lebanon Cnty. Empls.' Ret. Fund v. Collis, 287 A.3d 1160 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Simply alleging that a defendant engaged in fraudulent concealment is insufficient.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Trenwick Am. Litig. Tr. v. Ernst & Young, L.L.P., 906 A.2d 168 (Del. Ch. 2006), aff'd, 931 A.2d 438 (Del. 2007) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The particularity requirement exists so that defendants are not subjected to fraud claims simply because business plans did not work out as hoped.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Reid v. Spazio, 970 A.2d 176 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Laches dismissals are reviewed de novo; laches requires the claimant's knowledge, unreasonable delay, and resulting prejudice to the defendant.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Ebix, Inc. S'holder Litig., 2014 WL 3696655 (Del. Ch. July 24, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "When a limitations period is applied by analogy, it runs from the harm, and a claim filed after it has run is presumptively untimely.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Forman v. CentrifyHealth, Inc., 2019 WL 1810947 (Del. Ch. Apr. 25, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Absent tolling, untimely claims proceed only in extraordinary circumstances, and prejudice is presumed once the analogous limitations period expires.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dismissals are reviewed de novo.",
+            "role": "background"
+          },
+          {
+            "authority": "Feldman v. Cutaia, 951 A.2d 727 (Del. 2008)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The reasonable-certainty dismissal standard (quoted through Reid).",
+            "role": "background"
+          },
+          {
+            "authority": "Homestore, Inc. v. Tafeen, 888 A.2d 204 (Del. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The elements of laches (quoted through Reid).",
+            "role": "background"
+          },
+          {
+            "authority": "Jacam Chem. Co. 2013, LLC v. Jacam Chem. Co. Inc., 2024 WL 960180 (Del. Ch. Mar. 1, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The elements of Rule 9(b) pleading.",
+            "role": "background"
+          },
+          {
+            "authority": "KnighTek, LLC v. Jive Commc'ns, Inc., 225 A.3d 343 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 9(b) particularity puts defendants on notice of what statement, by whom and when, they must defend.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Tyson Foods, Inc., 919 A.2d 563 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A misleading partial disclosure can be actual artifice (quoted through LGM).",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Martin Shaw, a former unitholder of NFP Ultimate Holdings, LLC whose units NFP repurchased at $170 under a call option, appealed the Court of Chancery's dismissal on laches (Shaw v. NFP Ultimate Hldgs., LLC, 2026 WL 1140476 (Del. Ch. Apr. 24, 2026); the order does not name the trial judge) of his contract, implied covenant, unjust enrichment and fraudulent concealment/inducement claims. In an order by Justice Zurn, the Supreme Court held that 10 Del. C. § 8106 applied by analogy and expired three years after the undisputed June 15, 2021 accrual date, before Shaw filed in either Ontario or Delaware. Fraudulent concealment did not toll the period because Shaw identified no individual speaker and no date for any misrepresentation and otherwise relied on conclusory and group pleading. With the analogous period expired, unreasonable delay and prejudice were presumed, and the dismissal was affirmed.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 18
+        },
+        "core_legal_issue": "Whether Shaw's legal claims arising from NFP's June 15, 2021 call-option repurchase of his units at the 2020 Valuation price, first filed in Ontario in July 2024 and refiled in Chancery in May 2025, were barred by laches applying 10 Del. C. § 8106 by analogy, which turned on whether he pled fraudulent concealment with Rule 9(b) particularity sufficient to toll the period.",
+        "coverage_note": "",
+        "disposition": "affirmed",
+        "fact_check": {
+          "checked": 11,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Affirmed. The Court treated Shaw's claims as legal claims, so the three-year period of 10 Del. C. § 8106 applied at least by analogy. That period ran from the undisputed June 15, 2021 accrual date and expired June 15, 2024, before Shaw filed in Ontario (July 2024) or Delaware (May 23, 2025). His claims were therefore timely only if a tolling doctrine or extraordinary circumstances applied. Fraudulent concealment failed under Rule 9(b): the only specific statement was attributed to \"NFP\" rather than an identified individual, no date was pled for any allegedly fraudulent statement, and the other allegations were conclusory or group-pleaded. With the analogous period expired, the laches elements followed: Shaw knew of the distribution by September 2022, the late filing was presumptively unreasonable delay, and prejudice is presumed. The Court did not separately address the trial court's finding of inquiry notice by January 1, 2022.",
+        "key_facts_and_concessions": [
+          "Shaw does not dispute the trial court's finding that his injury accrued on June 15, 2021, when NFP exercised its call option and repurchased his units at $170.00 each, a price matching the December 31, 2020 third-party report (the \"2020 Valuation\").",
+          "Shaw first sued in July 2024 in Ontario, even though the Agreement's forum selection clause required filing in the Court of Chancery. He discontinued that action and refiled in Delaware on May 23, 2025. Both filings came after the three-year period ran on June 15, 2024.",
+          "The only specific statement Shaw identified, that the 2021 valuation would occur \"later in the year\" and that the 2020 figure remained accurate, was attributed to \"NFP\" rather than an individual speaker, and no date was pled for it.",
+          "Shaw's remaining concealment allegations were conclusory and attributed to NFP or, by group pleading, to all \"Defendants.\"",
+          "Shaw alleges the NFP board contemporaneously authorized a cash distribution of roughly 15 percent of the 2020 Valuation, paid to remaining unitholders in late June or early July 2021. He learned of it in or about September 2022 and emailed Michael about it on October 4, 2022.",
+          "Although Shaw facially sought rescission and specific performance, the Court treated his claims as legal claims focused on roughly $2 million in damages, so the statute of limitations applied, at least by analogy.",
+          "Shaw brought only the unjust enrichment claim against AON and AON Reed (NFP's successors), and he dropped a breach of fiduciary duty claim below (fn. 22)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A plaintiff relying on fraudulent concealment to save claims filed after the analogous three-year period must plead the specific misstatement, the individual who made it and when, rather than attributing an assurance to the entity or to \"Defendants\" collectively. Absent such pleading, Delaware courts will presume both unreasonable delay and prejudice once the analogous period expires.",
+        "standard_of_review": "De novo review of a dismissal under Rule 12(b)(6), including dismissal on laches; all reasonable inferences are drawn for the plaintiff; dismissal is proper only if it appears with reasonable certainty that the plaintiff could not recover under any set of facts that could be proven to support the claims."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404840"
+    },
+    {
+      "case_id": "de-404830",
+      "court": "superior",
+      "date": "2026-12-15",
+      "docket": "N25C-01-330 MAA CCLD",
+      "judge": "Adams J.",
+      "name": "Davenport Investments, LLC v. Toro Real Estate Partners, LLC, et al.",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T15:16:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Davenport's request for nominal damages: rejected as a new argument barred on Rule 59(e). Nominal damages are discretionary when not requested, and Davenport never requested them. The Court refused the \"gamesmanship\" of using reargument to relitigate its defective damages case for fee-shifting advantage.",
+          "Davenport's prior material breach theory based on Defendants closing on March 29, 2019, before the April 5, 2019 termination letter: rejected. The LOI was terminated on the March 16, 2019 call, so the repayment obligation ripened before the March 29 breach.",
+          "Davenport's reliance on the March 28, 2019 email authorizing use of the Due Diligence Deposit: rejected. The email was made in failed settlement negotiations, was at most an offer duplicating LOI Section 8, and in any event predated Defendants' breach.",
+          "Davenport's argument that Defendants breached as early as March 15, 2019 by discussing an alternate transaction without Davenport (the \"get davenport out of the deal\" email): rejected as a rehash. The March 15 and 16 events were a termination Defendants were entitled to make, not a breach.",
+          "Davenport's contention that any March 15, 2019 breach was material: rejected. Davenport never applied the Level 4 Yoga/Restatement § 241 materiality factors, either in post-trial briefing or in the Motion.",
+          "Davenport's prior material breach theory as now framed: treated as not presented and waived (fn. 26). It was absent from the opening post-trial brief, the reply was perfunctory, and the argument now made was never made post-trial.",
+          "Davenport's arguments that negotiations broke down because Defendants failed to make good faith efforts to facilitate its due diligence: rejected as new or rehashed. They show no overlooked law or misapprehended facts, and the Court reaffirmed that Defendants acted in good faith while Davenport wavered.",
+          "Davenport's argument that expectation damages were available: rejected as a rehash of issues decided in detail in the post-trial opinion."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Super. Ct. Civ. R. 59(e)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Governs motions for reargument.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Snipe v. Boulden Servs., LLC, 2024 WL 550095 (Del. Super. Feb. 8, 2024) (quoting State v. Brinkley, 132 A.3d 839 (Del. Super. 2016))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Reargument is granted only if the Court overlooked precedent or legal principles or misapprehended law or facts such as would have changed the outcome.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bell v. Fisher, 2012 WL 1995843 (Del. Super. Apr. 16, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware litigants cannot use Rule 59(e) to raise new arguments; applied to bar the nominal damages request.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Blevins v. Metzgar, 2017 WL 2709748 (Del. Super. June 22, 2017) (citing Woodward v. Farm Family Cas. Ins. Co., 2001 WL 1456865 (Del. Super. Aug. 24, 2001))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Reargument should not be used to rehash arguments already decided.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Blattman v. C3, Inc., 846 F. App'x 149 (3d Cir. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Under Delaware law, awarding nominal damages is discretionary if they are not requested; a court need not award them where they were not sought in the claim for relief or in post-trial briefing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LaPoint v. AmerisourceBergen Corp., 2007 WL 2565709 (Del. Ch. Sept. 4, 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Where damages cannot be estimated with reasonable certainty despite breach, the court \"may\" award nominal damages (cited through Blattman).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Level 4 Yoga, LLC v. CorePower Yoga, LLC, 2022 WL 601862 (Del. Ch. Mar. 1, 2022), aff'd, 287 A.3d 226 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Materiality is determined by weighing consequences in light of custom in performing similar contracts, using the Restatement § 241 factors.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Restatement (Second) of Contracts § 241",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Its five factors guide the material breach analysis, which Davenport never undertook.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Murphy v. State, 632 A.2d 1150 (Del. 1993); Emerald P'rs v. Berlin, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Failure to raise an issue in the opening brief generally waives it; issues not briefed are deemed waived.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Roca v. E.I. du Pont de Nemours & Co., 842 A.2d 1238 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Issues adverted to in a perfunctory manner without developed argumentation are deemed waived; courts will not do counsel's work.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LOI Section 8",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The Due Diligence Deposit is repayable upon termination, except the portion actually needed to pay costs incurred before termination.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Davenport Invs., LLC v. Toro Real Estate P'rs, LLC, 2026 WL 3216971 (Del. Super. Oct. 27, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The post-trial opinion's findings on breach without damages, the termination, good faith, expectation damages and the Due Diligence Deposit, which the Court reaffirmed.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bowen v. E.I. duPont de Nemours & Co., 879 A.2d 920 (Del. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 59(e) lets the trial court correct legal or factual errors before an appeal.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "After a post-trial opinion found that Davenport Investments, LLC proved Toro Real Estate Partners, LLC and the other Defendants breached an LOI but proved no damages, and awarded Defendants return of a $100,000 Due Diligence Deposit, Davenport moved for reargument under Rule 59(e). The Court denied the motion. Nominal damages had never been requested, and their award is discretionary when not sought. Davenport's repayment obligation ripened on the March 16, 2019 termination, before Defendants' March 29 breach, which defeated its prior material breach defense. Its arguments on good faith negotiations and expectation damages merely rehashed issues already decided.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 11
+        },
+        "core_legal_issue": "Whether, on reargument under Superior Court Civil Rule 59(e) after a post-trial decision finding breach of the LOI but no proven damages, Davenport could obtain (i) nominal damages it never requested, in order to improve its position on contractual prevailing-party fee-shifting, or (ii) reconsideration of the Court's rulings on the Due Diligence Deposit/prior material breach, Defendants' good faith in negotiations, and the unavailability of expectation damages.",
+        "coverage_note": "",
+        "disposition": "denied",
+        "fact_check": {
+          "checked": 19,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion for reargument denied in full. Nominal damages: the request was a new argument barred under Rule 59(e). Because Davenport never requested nominal damages and failed to prove actual damages, an award was discretionary and unwarranted, and the Court refused to let Davenport use reargument to manufacture a breach of contract win for prevailing-party fee-shifting purposes. Due Diligence Deposit: the LOI was terminated on the March 16, 2019 call, triggering repayment under Section 8. Defendants' breach (finalizing the deal and closing on March 29, 2019) came later, so there was no prior material breach. The March 28 settlement-context email authorization did not help Davenport. The March 15-16 discussions were a permissible termination, not a breach, and in any event Davenport never analyzed materiality. Footnote 26 adds that the theory was waived, being absent from the opening post-trial brief and perfunctory in reply. Because Davenport proved no pre-termination costs, the full Deposit must be repaid. The good faith and expectation damages arguments were new or rehashed and showed no overlooked law or misapprehended facts. The Court noted that fee-shifting under the contract's prevailing-party provision remains to be addressed but did not decide it.",
+        "key_facts_and_concessions": [
+          "After trial the Court found Davenport established a breach of the LOI but failed to prove damages, because it relied solely on an inapplicable expectation damages theory after Vice Chancellor Glasscock had warned that the theory was not viable.",
+          "Davenport never requested nominal damages before, during, or after trial, and offered no evidence for an alternative reliance damages theory.",
+          "Davenport admitted its goal in seeking nominal damages was to secure a win on the breach of contract claim and so better its position when the Court addresses fee-shifting under the contract's prevailing-party provision (Mot. ¶ 10).",
+          "On the March 16, 2019 call, \"DiRenzo called John Quinn and terminated Davenport.\" Under LOI Section 8 the Due Diligence Deposit was repayable upon termination, so Davenport's repayment obligation was triggered March 16, 2019.",
+          "Defendants breached only later, when they finalized an acquisition deal and closed on the first of the Properties without Davenport on March 29, 2019. The April 5, 2019 letter from Defendants' counsel came afterward.",
+          "The March 28, 2019 email authorizing Davenport to use the Due Diligence Deposit was made in unsuccessful settlement negotiations. LOI Section 8 already excused repayment of amounts \"actually needed to pay costs incurred prior to [the] termination.\"",
+          "Davenport presented no trial evidence that it had \"paid or incurred\" due diligence expenses (fn. 19), so the entire $100,000 Due Diligence Deposit had to be repaid.",
+          "Davenport's opening post-trial brief never mentioned \"material breach\". Its reply raised the theory in two uncited sentences focused on the termination, with no analysis of the material breach factors (fn. 26)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Plead and brief nominal damages and any alternative (e.g., reliance) damages theory before the post-trial decision, especially where a contractual prevailing-party fee provision may turn on winning the breach claim. Reargument will not cure the omission. A prior material breach defense must be developed in the opening post-trial brief, with record citations, an analysis of timing against when the counterparty's obligation ripened, and application of the Restatement § 241 factors.",
+        "standard_of_review": "Super. Ct. Civ. R. 59(e): reargument is granted only if the Court overlooked precedent or legal principles, or misapprehended the law or facts such as would have changed the outcome. The motion may not raise new arguments or rehash arguments already decided."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404830"
     }
   ],
   "ny_date": "2026-12-07"
