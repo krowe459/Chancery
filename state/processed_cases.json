@@ -2328,13 +2328,48 @@
       "name": "Selective Way Insurance Company v. House of Cheatham, LLC",
       "processed_at": "2026-12-17T12:12:46-05:00",
       "status": "out_of_scope"
+    },
+    "de-405020": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-1247-NAC",
+      "name": "In re Agiliti, Inc. Stockholder Litigation",
+      "processed_at": "2026-12-17T16:11:50-05:00",
+      "status": "ok"
+    },
+    "de-405050": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-1137-TJF --&-- 2026-1280-TJF",
+      "name": "Cindy Chen Delano v. Invictus Special Situations Domestic I, L.P. --&-- Invictus Global Management, LLC v. Invictus Special Situations Master I, L.P.",
+      "processed_at": "2026-12-17T16:11:50-05:00",
+      "status": "ok"
+    },
+    "de-405060": {
+      "court": "chancery",
+      "docket": "N22C-01-182 MAA CCLD",
+      "name": "In re AmerisourceBergen Corp. (n/k/a Cencora) Delaware Insurance Litigation",
+      "processed_at": "2026-12-17T16:11:50-05:00",
+      "status": "ok"
+    },
+    "de-405110": {
+      "court": "superior",
+      "docket": "K26C-04-021 JJC",
+      "name": "Taylor v. Lemadawn Healthcare Staffing LLC, et al.",
+      "processed_at": "2026-12-17T16:11:50-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405120": {
+      "court": "superior",
+      "docket": "2508003118 2409013023",
+      "name": "State v. Smith",
+      "processed_at": "2026-12-17T16:11:50-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-17T12:12:46-05:00",
+  "last_checked_ny": "2026-12-17T16:11:50-05:00",
   "page_hashes": {
-    "chancery": "3d59e5fafafe9ab30737cf2f8b2a8d1bbbfed9a02e762770a4eda0db155ab53c",
-    "superior": "48fd9924e66ede36d3c67010595beafe35e714d3be59eb038edf6953340ecfb5",
+    "chancery": "8ea7400d4aff8702d413eaef4c775761ec0d0427d94539e73e59638dc73d4ea7",
+    "superior": "e641d460233b6d8148e83f02f1c73b621a6ff8c3ddc71ac3f468a59b0e6c62ca",
     "supreme": "81eb42679e7fbb007b8fcbef1112c0ae5ebcd8a0301e5fd76b37fcd65cba048c"
   }
 }
