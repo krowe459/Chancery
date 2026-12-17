@@ -2563,6 +2563,435 @@
         "standard_of_review": "Super. Ct. Civ. R. 59(e): reargument is granted only if the Court overlooked precedent or legal principles, or misapprehended the law or facts such as would have changed the outcome. The motion may not raise new arguments or rehash arguments already decided."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=404830"
+    },
+    {
+      "case_id": "de-404950",
+      "court": "chancery",
+      "date": "2026-12-16",
+      "docket": "C.A. No. 2024-0538-JTL",
+      "judge": "Laster V.C.",
+      "name": "In re Irrevocable Resignation Bylaw Litigation",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T20:46:40-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' argument that the IRBs are void ab initio and so immune from timeliness defenses: rejected. Under Moelis the IRBs are at most voidable because a charter-based equivalent could be adopted under § 102(b)(1).",
+          "Plaintiffs' argument that § 141(b)'s second sentence authorizes only irrevocable resignations conditioned on failing a reelection vote and is exclusive: rejected. The sentence is enabling and silent on other irrevocable resignations; the 2006 synopsis and contemporaneous practitioner commentary say it does not address other contexts.",
+          "Plaintiffs' argument that § 141(b)'s first sentence (conditional resignations) covers only revocable resignations: rejected. The sentence is silent on revocability, and read in light of the policy favoring private ordering it does not prohibit irrevocable future-effective resignations.",
+          "Plaintiffs' argument that § 141(k) makes stockholder removal exclusive and that IRBs let directors remove fellow directors: rejected. § 141(k) is enabling; under Milliken and the doctrine of independent legal significance, a charter-based qualification requiring an irrevocable resignation operates as disqualification or resignation, not removal, even when the board administers it.",
+          "Plaintiffs' argument that § 211(b)'s annual-meeting requirement would be nullified if directors could trigger resignations and fill the vacancies: rejected. § 211(b) governs how candidates become directors, not how directors cease to serve; Dillon v. Berg was distinguished as involving a secret, undated resignation given as a quid pro quo.",
+          "Plaintiffs' assertion, in a single sentence of one footnote, that the Blade plaintiff sent Blade a letter challenging its IRB within three years of adoption: not addressed, because the argument was presented in a cursory and elliptical manner (fn. 99)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Moelis & Co. v. W. Palm Beach Firefighters' Pension Fund, 360 A.3d 215 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An arrangement is voidable, not void, if it could lawfully have been accomplished by another means such as a charter provision; voidable acts are subject to laches; filing after the analogous limitations period is presumptively unreasonable and prejudicial; adopting a governance arrangement is a discrete act for accrual purposes; the challenger bears the burden on voidness.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(1)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A charter may contain any provision defining, limiting and regulating directors' powers if not contrary to Delaware law; this encompasses a requirement of an irrevocable conditional resignation as a condition of service.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(d)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Charter provisions may depend on facts ascertainable outside the instrument, including a determination by any person or body, so a board determination can serve as the resignation trigger.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 141(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The conditional-resignation and reelection-vote irrevocability sentences are enabling, not exclusive; the charter or bylaws may prescribe director qualifications.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 141(k)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Stockholder removal is an enabling provision that does not exclude charter-based disqualification mechanisms.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 211(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The annual-meeting requirement addresses how directors are elected, not how they cease to serve, so it does not conflict with a charter-based IRB.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 8106(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A three-year limitations period applies to an action based on a statute or on a promise, including a charter-based claim.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stroud v. Milliken Enters., Inc., 585 A.2d 1306 (Del. Ch. 1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Charter-based director qualifications with automatic cessation, administered by the board, are \"akin to a resignation—not a removal\" and do not violate § 141(k).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lehrman v. Cohen, 222 A.2d 800 (Del. 1966)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A charter provision adopted under § 141(a) can reshape directors' powers and duties without an improper delegation, so a charter-based IRB would not offend fiduciary policy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sterling v. Mayflower Hotel Corp., 93 A.2d 107 (Del. 1952)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "\"Not contrary to the laws of this State\" means the provision may not transgress a statutory enactment or a public policy settled by the common law or implicit in the DGCL.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kraft v. WisdomTree Invs., Inc., 145 A.3d 969 (Del. Ch. 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The statute of limitations governs legal claims seeking legal relief; laches applies to equitable claims with heavy weight given to the analogous statutory period.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. S.B. 322 syn., 143d Gen. Assem. (2006)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The 2006 amendments to § 141(b) \"do not . . . address whether resignations submitted in other contexts may be made irrevocable.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dillon v. Berg, 326 F. Supp. 1214 (D. Del. 1971)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Its invalidation of a secret, undated resignation given to the CEO as a quid pro quo does not reach an openly disclosed charter-based IRB.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Levey v. Brownstone Asset Mgmt., LP, 76 A.3d 764 (Del. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Filing after the analogous limitations period is presumptively unreasonable delay.",
+            "role": "background"
+          },
+          {
+            "authority": "ISN Software Corp. v. Richards, Layton & Finger, P.A., 226 A.3d 727 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware follows the occurrence rule for accrual.",
+            "role": "background"
+          },
+          {
+            "authority": "Lebanon Cty. Empls.' Ret. Fund v. Collis, 287 A.3d 1160 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Describes the discrete act, continuing wrong and separate accrual methods.",
+            "role": "background"
+          },
+          {
+            "authority": "Orzeck v. Englehart, 195 A.2d 375 (Del. 1963)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Doctrine of independent legal significance.",
+            "role": "background"
+          },
+          {
+            "authority": "Manti Hldgs., LLC v. Authentix Acq. Co., 261 A.3d 1199 (Del. 2021); Salzberg v. Sciabacucchi, 227 A.3d 102 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Public policy favoring private ordering in charters.",
+            "role": "background"
+          },
+          {
+            "authority": "Klaassen v. Allegro Dev. Corp., 2013 WL 5739680 (Del. Ch. Oct. 11, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dictum that a director serving under a CEO-seat charter provision would cease to serve on termination as CEO.",
+            "role": "background"
+          },
+          {
+            "authority": "Kurz v. Holbrook, 989 A.2d 140 (Del. Ch. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Directors cannot remove fellow directors, including by board-shrinking bylaw.",
+            "role": "background"
+          },
+          {
+            "authority": "AB Stable VIII LLC v. Maps Hotels & Resorts One LLC, 2020 WL 7024929 (Del. Ch. Nov. 30, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A court need not address cursory, elliptical arguments.",
+            "role": "background"
+          },
+          {
+            "authority": "Dollens v. Goosehead Ins., Inc., 365 A.3d 352 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Discusses \"hypothetical legal significance\" and the challenger's burden under Moelis.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Stockholders of fourteen Delaware corporations sought declarations that IRBs requiring stockholder nominees to deliver irrevocable resignations triggered by board determinations are void under 8 Del. C. §§ 141(b), 141(k) and 211(b). In supplemental briefing requested after Moelis, seven companies that adopted their IRBs more than three years before suit sought dismissal on laches. Vice Chancellor Laster held that, because a charter-based equivalent could be adopted under § 102(b)(1) without violating any of the cited provisions or settled public policy, the IRBs are voidable rather than void, so Moelis's presumptions of unreasonable delay and prejudice bar the untimely facial challenges.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 21
+        },
+        "core_legal_issue": "Whether stockholders' facial challenges to irrevocable resignation bylaws (IRBs), filed more than three years after seven companies (the Laches Firms) adopted them, are barred by laches under Moelis. That turns on whether the IRBs are void or merely voidable, which in turn depends on whether a functionally equivalent charter provision could be adopted under 8 Del. C. § 102(b)(1) without violating Sections 141(b), 141(k) or 211(b) or a settled public policy.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Laches Firms' motion is granted and the challenges to their IRBs are dismissed as untimely. The claims are legal claims seeking legal relief subject to the three-year period of 10 Del. C. § 8106(a). Under Moelis, adopting a bylaw is a discrete act, so the claims accrued on adoption, and filing more than three years later is presumptively unreasonable and prejudicial. Plaintiffs invoked no tolling doctrine or extraordinary circumstances. The IRBs are at most voidable because a functionally equivalent provision could be adopted in the charter under § 102(b)(1), with a board determination as the trigger under § 102(d). Such a provision would not transgress § 141(b) (enabling and silent, confirmed by the 2006 synopsis), § 141(k) (enabling; a charter-based qualification requiring an irrevocable resignation is disqualification, not removal, under Milliken), or § 211(b) (governs election, not cessation). Nor would it offend fiduciary-duty policy, because charter modification of board authority under § 141(a) correspondingly modifies directors' duties (Lehrman; Moelis). The Court did not decide whether the IRBs themselves comply with the DGCL, only that they are not void. Fn. 67 questions the provenance of the presumption-of-prejudice rule for equitable claims but treats it as binding after Moelis. The parties must submit a final order, agreed as to form, resolving the action as to the Laches Firms within ten days; the Court suggested it presumably would be a Rule 54(b) order and directed the parties to confer on that point.",
+        "key_facts_and_concessions": [
+          "Each Laches Firm (Acuity, Avantor, Blade, Corpay, Huntington, NOV, Robert Half) adopted its IRB between January 28, 2016 and May 7, 2021, and each suit was filed between May 23 and July 17, 2024, more than three years after adoption.",
+          "Each complaint seeks a declaratory judgment that the IRB is facially invalid and void because it violates 8 Del. C. §§ 141(b), 141(k) and 211(b).",
+          "Most IRBs require a stockholder nominee's irrevocable resignation that becomes effective on a board determination of a Misleading Statement Trigger or a Breach Trigger; NOV's and Blade's IRBs apply to all stockholder nominees, not just proxy-access nominees.",
+          "Blade's IRB specifies no trigger and requires only an \"irrevocable, contingent resignation . . . in a form acceptable to the Board of Directors.\"",
+          "Plaintiffs did not invoke any tolling doctrine or argue extraordinary circumstances; they relied solely on the IRBs being void ab initio (fn. 99).",
+          "Plaintiffs do not challenge Acuity's art. I, § 9(m), which makes the board the binding interpreter of the proxy-access bylaw; fn. 45 notes that questions could be raised as to its validity.",
+          "The laches defense was raised in supplemental briefing that the Court requested sua sponte after Moelis and the AES/Owens Corning decisions; no one objected to the request.",
+          "The Court characterized the claims as legal claims (statutory or contractual, since the DGCL is part of every charter) seeking declaratory and rescissory relief available at law."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Stockholders mounting facial voidness challenges to bylaws should sue within three years of adoption, or squarely plead tolling or extraordinary circumstances in the body of the brief rather than a footnote, because after Moelis a voidness theory fails if a functionally equivalent provision could lawfully appear in the charter under § 102(b)(1). Companies defending older governance provisions should assert laches and identify a hypothetical charter-based equivalent, leaving the challenger to carry its burden of showing that none is available.",
+        "standard_of_review": "Motion to dismiss for failure to state a claim. Facts are drawn from the complaints and judicially noticeable materials, with all reasonable inferences to plaintiffs. Under Moelis, filing after the analogous limitations period is presumptively unreasonable delay and presumptively prejudicial, even where the case can be decided as a matter of law. The challenger bears the burden of showing that no lawful means (e.g., a charter provision) could accomplish the challenged arrangement."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404950"
+    },
+    {
+      "case_id": "de-404940",
+      "court": "chancery",
+      "date": "2026-12-16",
+      "docket": "C.A. No. 2024-1068-KSJM",
+      "judge": "McCormick, C.",
+      "name": "In re Roblox Corporation Derivative Litigation",
+      "ny_date": "2026-12-16",
+      "ny_processed_at": "2026-12-16T20:46:40-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' Caremark red-flag theory (Board ignored safety metrics and acted in bad faith by prioritizing age-up, community self-moderation and cheaper automation): rejected. The Board received updates showing improvement, kept monitoring and considered new safety approaches. Questioning the wisdom of those decisions does not support an inference that the Board completely ignored the issues in bad faith.",
+          "Defendants' argument that the Company disclosed most of the information before the Direct Listing (e.g., Prospectus warning that COVID-era growth was not representative): rejected. Those disclosures gave no context against the age-up strategy, and no financials disclosed profitability by age group.",
+          "Defendants' argument that trade timing negates scienter because sales were made through the Direct Listing, after financial disclosures, or under 10b5-1 plans: rejected. The Board allegedly possessed the MNPI before electing the Direct Listing and before entering the 10b5-1 plans.",
+          "Defendants' argument, quoting Karp, that finding scienter would make all direct-listing insider sales \"intrinsically suspect\": rejected. The trades are suspect not because they occurred in a direct listing but because the Board chose the Direct Listing ten days after receiving the MNPI.",
+          "Defendants' argument, relying on Guttman, that stock sales cannot be a \"personal benefit\" for demand futility on a Brophy claim: rejected. Coinbase and Paradise rejected that categorical reading, and Guttman turned on \"cursory\" allegations.",
+          "Defendants' argument that treating sales as a personal benefit creates a pleading shortcut that lets cursory allegations evade Rule 23.1: rejected. Here the benefits are tied to a well-pled, particularized Brophy claim.",
+          "Plaintiffs' Brophy claims against Bronstein, Donato, Messing, Sturman and Tolley: rejected as threadbare and conclusory. Nothing alleges these officers were present at the December 8 meeting or aware of the Direct Listing scheme, and insider status alone does not show the trades were motivated by MNPI.",
+          "Plaintiffs' unjust enrichment claim against Defendants with no surviving predicate fiduciary claim (Mastantuono, Wong and the five dismissed officers): rejected."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "In re Caremark Int'l Inc. Deriv. Litig., 698 A.2d 959 (Del. Ch. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Oversight liability where directors knew or should have known of the risk leading to corporate trauma.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stone v. Ritter, 911 A.2d 362 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Caremark liability requires bad faith; sets out the two prongs (information-system and red-flag).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "South v. Baker, 62 A.3d 1 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Red flags are a proxy for knowledge; directors who balance safety and compliance costs get deference \"even if they fall short in the attempt.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Brophy v. Cities Serv. Co., 70 A.2d 5 (Del. Ch. 1949)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fiduciary duty not to trade on material inside information.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Oracle Corp. Deriv. Litig., 867 A.2d 904 (Del. Ch. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Brophy requires possession of material nonpublic information and trading motivated in whole or part by it; materiality standard and its contextual factors.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Clovis Oncology, Inc. Deriv. Litig., 2019 WL 4850188 (Del. Ch. Oct. 1, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Unusually large, suspiciously timed trades inconsistent with past practice support scienter; Brophy is a species of unjust enrichment.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "United Food & Com. Workers Union v. Zuckerberg, 262 A.3d 1034 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Universal three-question, director-by-director demand futility test; demand is excused if the answer is yes for at least half the board.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "L.A. City Empls.' Ret. Sys. v. Sanford, 352 A.3d 276 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Substantial likelihood of liability is shown by a claim meeting Rule 12(b)(6) on particularized facts; demand analysis may be consolidated for counts sharing a factual predicate.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Grabski ex rel. Coinbase Glob., Inc. v. Andreessen, 2024 WL 390890 (Del. Ch. Feb. 1, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Materiality of a benefit depends on amount, recipient's wealth and circumstances; Guttman does not deny that stock sales can be a material personal benefit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Hanna v. Paradise, 2025 WL 1836642 (Del. Ch. July 3, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Reading Guttman to foreclose a material personal benefit alone from rendering a director interested in a Brophy claim is inconsistent with Zuckerberg.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re MultiPlan Corp. S'holders Litig., 268 A.3d 784 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A payout above half a million dollars is presumptively material at the pleading stage, so no wealth allegations are needed for Lee's $6.7M in sales.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Frank v. Elgamal, 2014 WL 957550 (Del. Ch. Mar. 10, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A duplicative unjust enrichment claim survives where the fiduciary duty claim survives.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Guttman v. Huang, 823 A.2d 492 (Del. Ch. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited for Brophy scienter factors (trade size relative to holdings, lockup expiration). Its holding that sales are not a personal interest for demand futility was limited to its cursory allegations.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Cent. Labs.' Pension Fund v. Karp, 349 A.3d 1165 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Defendants quoted it to argue direct-listing sales are not intrinsically suspect; the Court held the sales here were suspect because of timing relative to the MNPI.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Marchand v. Barnhill, 212 A.3d 805 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Pleading bad faith; plaintiff-friendly inferences at the demand futility stage.",
+            "role": "background"
+          },
+          {
+            "authority": "Orman v. Cullman, 794 A.2d 5 (Del. Ch. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "$3.3 million is not immaterial as a matter of law.",
+            "role": "background"
+          },
+          {
+            "authority": "Rosenblatt v. Getty Oil Co., 493 A.2d 929 (Del. 1985)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Substantial-likelihood materiality standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) reasonable conceivability standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 12(b)(6) and 23.1",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Grounds for the motion to dismiss.",
+            "role": "background"
+          },
+          {
+            "authority": "Aronson v. Lewis, 473 A.2d 805 (Del. 1984); Rales v. Blasband, 634 A.2d 927 (Del. 1993)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precursor demand futility tests blended by Zuckerberg.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 141(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Directors manage the corporation's business and affairs.",
+            "role": "background"
+          },
+          {
+            "authority": "In re INFOUSA, Inc. S'holders Litig., 953 A.2d 963 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Plaintiff must show a majority of the board could not consider demand.",
+            "role": "background"
+          },
+          {
+            "authority": "Totta v. CCSB Fin. Corp., 2021 WL 4892218 (Del. Ch. Oct. 20, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Judicial notice of SEC filings for limited purposes.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Roblox stockholders sued derivatively, asserting Caremark claims over child-safety failures, Brophy claims over more than $800 million in insider sales through and after the March 2021 Direct Listing, and unjust enrichment. Defendants moved to dismiss under Rules 12(b)(6) and 23.1. Chancellor McCormick dismissed the Caremark claim because the Board's continued monitoring and safety initiatives defeat any inference of bad faith. The Brophy and unjust enrichment claims were sustained against four directors, the CFO and the General Counsel/Corporate Secretary, based on the Board's receipt of undisclosed age-group monetization data ten days before choosing a lockup-free Direct Listing. Demand was excused under Zuckerberg prongs one and two, with the Court rejecting a categorical reading of Guttman.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether a derivative complaint stated (i) a Caremark red-flag claim against the Roblox directors over child-safety failures, and (ii) Brophy insider-trading claims against the directors and officers who sold stock in and after the Direct Listing; and whether demand was futile under Zuckerberg prongs one and two. On prong one, the question was whether directors' large stock sales can be a material personal benefit despite Guttman.",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 19,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion granted in part and denied in part. Count I (Caremark) is dismissed under Rule 12(b)(6), so the Court did not reach demand futility on it. The Board received updates showing safety improvements, kept monitoring through 2023 and considered new approaches, so the complaint does not support an inference of bad-faith inaction. Count II (Brophy) survives against David, Gregory, Carvalho, Lee, Guthrie and Reinstra. The Board allegedly received MNPI on December 8, 2020 about under-13 users' outsized share of Bookings, never disclosed by age group. The February 2022 stock drop and analyst reaction make materiality reasonably conceivable. Scienter follows from the switch to a lockup-free Direct Listing ten days later and the massive sales that followed. Lee's later, smaller trades suffice at the pleading stage because Lee approved the Direct Listing and the Board kept withholding the information after Guthrie's September 2021 warning. Guthrie supplied the MNPI and then touted age-up progress publicly. Reinstra's knowledge as Corporate Secretary is imputed, and the Court found Reinstra \"likely would have been present\" for the Direct Listing decision. Count II is dismissed as to Bronstein, Donato, Messing, Sturman and Tolley. Count III (unjust enrichment) tracks Count II and is dismissed as to Mastantuono, Wong and those five officers. Demand is excused under Zuckerberg prong two because four of seven Demand Board members (David, Gregory, Carvalho, Lee) face a substantial likelihood of liability on particularized allegations. Demand is also excused under prong one because their sales proceeds, obtained through well-pled misconduct, are a reasonably conceivable material personal benefit, and Guttman does not categorically bar that conclusion.",
+        "key_facts_and_concessions": [
+          "On December 8, 2020, CFO Guthrie presented the Board with the 2021 Plan. It emphasized the centrality of under-13 (\"Core9to12\") users to retention and Bookings and projected sign-ups returning to pre-COVID levels. Roblox never disclosed Bookings or ABPDAU by age group, although it reported DAU and Hours Engaged by age.",
+          "Ten days later, on December 18, 2020, the Board abandoned the IPO for a Direct Listing. That avoided any lockup and the underwriting scrutiny of a traditional IPO. No 10b5-1 plans were adopted until at least 10 days after the March 10, 2021 Direct Listing, and the insider trading policy was approved May 26, 2021.",
+          "Between March 10, 2021 and February 15, 2022, David sold about $267.6M, Gregory $101.1M, Carvalho $39.4M and Lee (through Altos) $6.7M of stock. Plaintiffs allege avoided losses of $106M, $17.6M, $8.3M and $3.4M. Fn. 18: Lee's trades were never under a 10b5-1 plan because the Altos entities were ineligible.",
+          "At the September 9, 2021 Board meeting, Guthrie said user growth would outpace Bookings because older users spend less. Internal metrics then showed 60% to 70% of Bookings came from under-13 users. Publicly, Guthrie had called spending trends across age groups \"incredibly similar.\"",
+          "The December 2021 and February 2022 disclosures (falling ABPDAU, slowing Bookings) were followed by a roughly 50% stock drop and analyst comments questioning management's credibility and noting insider sales. The Court called this the \"best indicator of materiality.\"",
+          "Safety red flags first reached the Board in March 2021, when only 23.57% of Egregious Abuse Reports were actioned. The Board received updates in May and December 2021 showing improvement (about 63% actioned by December 2021). The Board and its committees kept reviewing metrics through 2022 and 2023 and considered the Civility policy and AI moderation.",
+          "Plaintiffs conceded at oral argument that they advance only a red-flag Caremark theory (fn. 53).",
+          "The Demand Board had seven members: the six Director Defendants and non-party Jason Kilar. Four had to be disabled."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Under this decision, insider sales timed close to a board's receipt of MNPI and to a board decision that avoids lockups can support Brophy scienter and also count as a material personal benefit under Zuckerberg prong one when tied to a well-pled Brophy claim. Plaintiffs suing non-director officers should plead each officer's presence when the information was shared or awareness of the plan, since insider status alone was not enough. On the oversight side, boards facing safety red flags should keep a record of follow-up reporting and measurable improvement, which defeated the Caremark claim here.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability. Ct. Ch. R. 23.1 particularized pleading under the Zuckerberg universal test, applied director by director. Substantial likelihood of liability is shown by a claim that meets Rule 12(b)(6) based on particularized facts."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404940"
     }
   ],
   "ny_date": "2026-12-07"

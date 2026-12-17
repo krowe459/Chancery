@@ -2258,13 +2258,48 @@
       "name": "The State of Delaware, Upon the Relation of the Secretary of Transportation v. PITB, LLC and Stafford Street Capital, LLC",
       "processed_at": "2026-12-16T15:16:21-05:00",
       "status": "out_of_scope"
+    },
+    "de-404910": {
+      "court": "superior",
+      "docket": "S24C-02-038 CAK",
+      "name": "Crazy Horse v. McQueen Classics, Inc.",
+      "processed_at": "2026-12-16T20:46:40-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404920": {
+      "court": "superior",
+      "docket": "2204007572",
+      "name": "State v. Bradley",
+      "processed_at": "2026-12-16T20:46:40-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404930": {
+      "court": "superior",
+      "docket": "9604013921 9605020926",
+      "name": "State v. Lucas",
+      "processed_at": "2026-12-16T20:46:40-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404940": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-1068-KSJM",
+      "name": "In re Roblox Corporation Derivative Litigation",
+      "processed_at": "2026-12-16T20:46:40-05:00",
+      "status": "ok"
+    },
+    "de-404950": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-0538-JTL",
+      "name": "In re Irrevocable Resignation Bylaw Litigation",
+      "processed_at": "2026-12-16T20:46:40-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-16T15:16:21-05:00",
+  "last_checked_ny": "2026-12-16T20:46:40-05:00",
   "page_hashes": {
-    "chancery": "90f42eea63c3697f9077bd5a1295270e0d95a0fbcd1669467f3536cf3e4c7438",
-    "superior": "85fdf86acd8ad68b9cd02752b48eae5f807b8afdd347f8e0e6f83da61dca327d",
+    "chancery": "3d59e5fafafe9ab30737cf2f8b2a8d1bbbfed9a02e762770a4eda0db155ab53c",
+    "superior": "48fd9924e66ede36d3c67010595beafe35e714d3be59eb038edf6953340ecfb5",
     "supreme": "19837a650284633397b763c4db1f9a8c7f0881b79185393720d711a8dbfc7995"
   }
 }
