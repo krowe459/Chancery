@@ -2259,6 +2259,13 @@
       "processed_at": "2026-12-16T15:16:21-05:00",
       "status": "out_of_scope"
     },
+    "de-404890": {
+      "court": "supreme",
+      "docket": "145, 2026",
+      "name": "Singer, Caroline vs. Anthony Williams",
+      "processed_at": "2026-12-17T12:12:46-05:00",
+      "status": "out_of_scope"
+    },
     "de-404910": {
       "court": "superior",
       "docket": "S24C-02-038 CAK",
@@ -2293,13 +2300,41 @@
       "name": "In re Irrevocable Resignation Bylaw Litigation",
       "processed_at": "2026-12-16T20:46:40-05:00",
       "status": "ok"
+    },
+    "de-404960": {
+      "court": "supreme",
+      "docket": "394, 2026",
+      "name": "Cropper v. State",
+      "processed_at": "2026-12-17T12:12:46-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404970": {
+      "court": "supreme",
+      "docket": "175, 2026",
+      "name": "Michael Robert Marchner, Jr. v. Bryant R. Riley et al. and B. Riley Financial, Inc.",
+      "processed_at": "2026-12-17T12:12:46-05:00",
+      "status": "out_of_scope"
+    },
+    "de-404980": {
+      "court": "supreme",
+      "docket": "256, 2026",
+      "name": "Deutsche Bank AG v. Universal Logistic Matters, S.A.",
+      "processed_at": "2026-12-17T12:12:46-05:00",
+      "status": "ok"
+    },
+    "de-404990": {
+      "court": "supreme",
+      "docket": "169, 2026",
+      "name": "Selective Way Insurance Company v. House of Cheatham, LLC",
+      "processed_at": "2026-12-17T12:12:46-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-16T20:46:40-05:00",
+  "last_checked_ny": "2026-12-17T12:12:46-05:00",
   "page_hashes": {
     "chancery": "3d59e5fafafe9ab30737cf2f8b2a8d1bbbfed9a02e762770a4eda0db155ab53c",
     "superior": "48fd9924e66ede36d3c67010595beafe35e714d3be59eb038edf6953340ecfb5",
-    "supreme": "19837a650284633397b763c4db1f9a8c7f0881b79185393720d711a8dbfc7995"
+    "supreme": "81eb42679e7fbb007b8fcbef1112c0ae5ebcd8a0301e5fd76b37fcd65cba048c"
   }
 }

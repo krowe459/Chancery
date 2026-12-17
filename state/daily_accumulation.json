@@ -1,4 +1,125 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-404980",
+      "court": "supreme",
+      "date": "2026-12-17",
+      "docket": "256, 2026",
+      "judge": "Zurn J.",
+      "name": "Deutsche Bank AG v. Universal Logistic Matters, S.A.",
+      "ny_date": "2026-12-17",
+      "ny_processed_at": "2026-12-17T12:12:46-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "The Bank's argument that CPR was not entitled to the bond: expressly held not waived, contrary to the trial court's \"overdue\" finding. The Bank raised it promptly in August 2024 when the bond became an issue, and the Court did not see when it could have been raised earlier. Its 2025 and 2026 repetitions \"might have been imprudent or in vain\" but were not waived.",
+          "The Bank's argument that, as a matter of law, only the party enjoined by a TRO can collect on the bond under Rule 65(c): rejected on law-of-the-case grounds without reaching the general legal question. The 2018 bond was set to cover CPR's harm, the Bank listed CPR on the bond, and the unappealed 2025 order squarely held the bond benefited CPR.",
+          "The Bank's argument that the TRO was not wrongful: rejected. The TRO became wrongful when it was dissolved after the jurisdictional rulings, the Bank's claims were dismissed and the appeals were dismissed, and CPR could have demanded the Proceeds but for the injunction.",
+          "The Bank's argument that CPR failed to prove actual damages without \"an itemized damages schedule, declaration, expert analysis, investment records, or other documentary evidence\": rejected. Such evidence is unnecessary to calculate the interest rate or the time enjoined, the Bank identified no evidentiary gaps, and Rule 65(c) does not bar relying on the bond-setting methodology.",
+          "The Bank's argument that CPR's \"double recovery\" foreclosed recovery: rejected. Post-judgment interest on the arbitration award did not accrue until the TRO was lifted.",
+          "The Bank's public policy argument that the award rewards SHI's \"debtor evasion\": unpersuasive, because \"the Court enjoined a party over which it lacked personal jurisdiction, and that injunction harmed the enjoined party.\"",
+          "The Bank's argument that the trial court failed to heed equitable factors: rejected. Rule 65(c) does not mandate that the trial court consider additional factors, and the Court deferred to the trial court's discretion."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Ct. Ch. R. 65(c)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A TRO movant must give security to pay the costs and damages sustained by any party found to have been wrongfully enjoined or restrained; the rule does not bar using the bond-setting methodology to measure damages or mandate consideration of additional equitable factors.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Delaware Dep't of Nat. Res. & Env't Control v. Food & Water Watch, 246 A.3d 1134 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Law of the case is established when a legal principle is applied to an issue on facts that remain constant in the same litigation, and it applies to decisions that arise again in the same court in the same proceeding.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Frederick-Conaway v. Baird, 159 A.3d 285 (Del. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted through Food & Water Watch for the law-of-the-case doctrine.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Emerald Partners v. Berlin, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Wrongfulness is reviewed de novo and damages for abuse of discretion. An injunction is wrongful if reversed or if the enjoined party always had the right to act. Rule 65(c) focuses on harm to the restrained party. The court may weigh objective factors, including resources and the applicant's good faith, in deciding whether to apply the presumption favoring damages.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Emerald Partners v. Berlin, 712 A.2d 1006 (Del. Ch. 1997), aff'd, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Defendants were wrongfully enjoined because the injunction was dissolved.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "City of Miami Gen. Empls.' v. Comstock, 2016 WL 4464156 (Del. Ch. Aug. 24, 2016), aff'd on other grounds, 158 A.3d 885 (Del. 2017) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Definition of a wrongful injunction, and an implicit but rebuttable presumption in favor of damages for a wrongful injunction.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Guzzetta v. Serv. Corp. of Westover Hills, 7 A.3d 467 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Damages are those proximately caused by the injunction, proven by a preponderance of the evidence, and are not fully ascertainable until vacatur; the trial court may hold an evidentiary hearing if necessary.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "De novo review of legal questions; abuse-of-discretion review of the damages remedy.",
+            "role": "background"
+          },
+          {
+            "authority": "Cede & Co. v. Technicolor, Inc., 884 A.2d 26 (Del. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A law-of-the-case determination is reviewed de novo.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Deutsche Bank AG appealed Court of Chancery orders of March 27 and May 26, 2026 (the order does not name the judicial officer) that denied its motion to release a $1 million TRO bond and granted CPR's motion to release the bond to CPR. The TRO had restrained the Partnership from distributing Proceeds owed to CPR on the Interest for almost seven years before the Bank's case failed for lack of jurisdiction. The Supreme Court held that the Bank had not waived its challenge, but affirmed because an unappealed 2025 order had already held the bond was for CPR's benefit, making that the law of the case. It also held the TRO wrongful, found no abuse of discretion in the time-value damages award, and rejected the Bank's double-recovery, debtor-evasion and equitable arguments.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 9
+        },
+        "core_legal_issue": "Whether the Court of Chancery properly released a $1 million TRO bond under Ct. Ch. R. 65(c) to CPR, a party the TRO did not enjoin, where (i) the Bank's challenge to CPR's eligibility had been addressed in an earlier unappealed order, (ii) the TRO was dissolved after the Court of Chancery found it lacked personal and in rem jurisdiction, and (iii) CPR's damages rested on the time value of the withheld Proceeds.",
+        "coverage_note": "",
+        "disposition": "affirmed",
+        "fact_check": {
+          "checked": 18,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Affirmed. The Court disagreed with the trial court that the Bank's challenge to CPR's eligibility was \"overdue\" and essentially waived: the Bank raised it promptly in August 2024. The Court nonetheless affirmed the March 27 and May 26, 2026 orders on law-of-the-case grounds. The 2018 bond was set to cover CPR's lost time value; the Bank listed CPR on the bond; and the unappealed February 28, 2025 order addressed the Bank's 2024 argument head-on, repeatedly stating the bond benefited CPR even though the TRO enjoined the Partnership. The Court did not decide the Bank's broader proposition that only an enjoined party may recover on a TRO bond. On de novo review, the TRO was wrongful under Rule 65(c): it was dissolved after the trial court found no personal or in rem jurisdiction, the Bank's claims were dismissed and the appeals were dismissed, and CPR could have demanded the Proceeds but for the injunction. The Court found no abuse of discretion in awarding the full $1 million on the time value of the withheld distributions without itemized evidence. Rule 65(c) does not mandate consideration of additional equitable factors, there was no double recovery because arbitral post-judgment interest was suspended during the TRO, and the debtor-evasion policy argument failed.",
+        "key_facts_and_concessions": [
+          "The January 31, 2018 TRO barred the Partnership (not CPR) from distributing the Proceeds attributable to the Interest. The trial court set the $1 million bond to cover the lost time value of the Proceeds over an anticipated three months at the legal rate, grossed up from $740,000 for the enjoined securities' \"volatility.\"",
+          "On February 6, 2018, the Bank posted the bond, naming the Partnership, GP, SHI and CPR as enjoined parties.",
+          "The Bank first argued that CPR was not entitled to the bond in its August 2, 2024 opposition to CPR's motion to dissolve the TRO and recover against the bond.",
+          "The February 28, 2025 letter order vacated the TRO and rolled the TRO bond into a supersedeas bond. It stated the bond \"was not to protect Devon Park, which made no claim on the funds, but instead to protect CPR\" and was \"clearly for the benefit of CPR.\"",
+          "The Bank did not appeal the 2018 or 2025 orders (fn. 45), and it dismissed its appeal from the dismissal of its claims.",
+          "The TRO stayed in effect almost seven years. The trial court found it lacked personal jurisdiction over CPR (June 30, 2021), declined in rem jurisdiction over the Interest two years later, and dismissed the Bank's remaining claims on January 29, 2025.",
+          "The Bank does not contest that its claims were unsuccessful.",
+          "The arbitrator awarded CPR $52,963,977 and suspended accrual and payment of post-judgment interest while the TRO remained in effect. CPR noted that its true time-value damages far exceed the $1 million bond."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "When the Court of Chancery rules on whom an injunction bond protects, as in an order rolling a TRO bond into a supersedeas bond, the bond applicant should appeal that ruling, because later motions on the same question will be met with law of the case. An applicant that names a non-restrained party on the bond and accepts a bond sized to that party's time-value harm should expect that methodology to support a full recovery once the injunction proves wrongful.",
+        "standard_of_review": "Questions of law, including the law-of-the-case determination and whether the injunction was wrongful, de novo; the choice and measurement of a damages remedy for abuse of discretion; the equities of imposing damages under the judicial discretion standard."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=404980"
+    }
+  ],
+  "ny_date": "2026-12-17"
 }
