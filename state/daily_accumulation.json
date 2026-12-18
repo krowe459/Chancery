@@ -542,6 +542,196 @@
         "standard_of_review": "De novo on the record, under the order appointing the Special Magistrate (D.I. 359 ¶ 12), unless otherwise provided by the Court's rules or by statute."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405060"
+    },
+    {
+      "case_id": "de-405150",
+      "court": "chancery",
+      "date": "2026-12-17",
+      "docket": "C.A. No. 2026-0410-CDW (LWW)",
+      "judge": "Will V.C.",
+      "name": "Jefferies LLC v. Mountain State Energy Holdings, LLC",
+      "ny_date": "2026-12-17",
+      "ny_processed_at": "2026-12-17T19:32:00-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "MSEH's argument that a Member must exercise managerial authority or act \"on behalf of\" MSEH to qualify as an Indemnitee, inferred from Sections 5.1, 5.2 and 7.2(e): rejected. Section 7.2(a) covers \"each of the Protected Persons,\" including Members. MSEH's reading would impose a limitation absent from the operative text and would conflict with Section 7.2(c) (MSEH as indemnitor of first resort for certain Member constituents) and Section 7.2(d) (preserving advancement rights of former Members).",
+          "MSEH's argument, relying on Manti, that Article IX imposes negative \"refrain\" covenants rather than \"performance\" responsibilities: rejected as misreading both Manti and the LLC Agreement. Manti recognized an appraisal waiver as imposing \"contractual responsibilities\" and a binding \"duty.\"",
+          "MSEH's argument that covered responsibilities must be owed to MSEH: rejected. Section 7.2(a)(i) is not limited to responsibilities owed solely to MSEH, and Article IX in any event imposes affirmative duties running to both offerees and the Company (Sections 9.5(a), 9.6(b)).",
+          "MSEH's argument that fees on fees are unavailable because Section 7.2(b) covers only expenses incurred \"in defending\" a covered proceeding: rejected. That phrase identifies the expenses subject to advancement and does not exclude fees incurred in successfully enforcing the right, given the agreement's \"fullest extent permitted\" indemnification language.",
+          "MSEH's separate exception to the Final Report's reliance on Parfi and Fresh Express (fn. 28): overruled along with the scope exception. Fresh Express was distinguished because the parties there agreed an \"on behalf of the Company\" limitation applied to advancement, and board approval was required for a member to act in that capacity (fn. 23).",
+          "MSEH's argument that Section 7.2(a)'s good-faith proviso is a condition to advancement: waived because it was not renewed in the exceptions briefing (fn. 14).",
+          "MSEH's unclean hands and equitable estoppel defenses: waived because they were not renewed in the exceptions briefing (fn. 14)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "LLC Agreement §§ 7.1(a), 7.2(a)-(e), 7.3(c)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Members are Protected Persons and Indemnitees. Section 7.2(a)(i) disjunctively covers actions arising from \"the affairs of the Company\" or from the Indemnitee's performance of its \"responsibilities hereunder.\" Section 7.2(b) mandates advancement on a written undertaking. Section 7.3(c) preserves Members' obligation to comply with the agreement's express terms.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LLC Agreement §§ 9.1, 9.5(a), 9.6(b)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Article IX imposes affirmative transfer, ROFO-notice and compliance-certificate duties running to offerees and the Company; these are Members' \"responsibilities hereunder.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "6 Del. C. §§ 18-108, 18-1101(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Freedom of contract governs LLC advancement. The LLC Act creates no default right to advancement or fees on fees, so the agreement controls.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Emerald P'rs v. Berlin, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Issues not briefed are deemed waived; applied to the arguments MSEH did not renew in its exceptions briefing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Shorenstein Hays-Nederlander Theatres LLC Appeals, 213 A.3d 39 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Construe the agreement as a whole, giving effect to each term and avoiding surplusage or absurdity.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Holistic contract construction; cited for rejecting a reading of \"affairs of the Company\" that would collapse distinctions drawn elsewhere in the agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Benchmark Invs. LLC v. Pacer Advisors, Inc., 364 A.3d 686 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Use of different language in different sections suggests an intentional distinction in meaning.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Stifel Fin. Corp. v. Cochran, 809 A.2d 555 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fees on fees principles apply when interpreting broad indemnification and advancement provisions in alternative entity agreements.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "DeLucca v. KKAT Mgmt., L.L.C., 2006 WL 224058 (Del. Ch. Jan. 23, 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Drafters of agreements conferring broad indemnification and mandatory advancement must clearly tailor the agreement to exclude fees on fees. The Final Report also cited it for a broad reading of \"affairs,\" a construction the Court did not adopt.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "GMF ELCM Fund L.P. v. ELCM HCRE GP LLC, 2021 WL 4313430 (Del. Ch. Sept. 22, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An LLC agreement indemnifying to the \"fullest extent permitted by law\" requires fees on fees where they are not expressly excluded.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Morgan v. Grace, 2003 WL 22461916 (Del. Ch. Oct. 29, 2003); Barr v. Genesis CMG Hldgs., LLC, 2025 WL 3720720 (Del. Ch. Dec. 23, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "LLC advancement language covering expenses incurred \"in defending\" a proceeding does not preclude fees on fees for successfully enforcing the right.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "City of Newark v. Donald M. Durkin Contracting, Inc., 305 A.3d 674 (Del. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The phrase \"arising out of\" is broad.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Manti Hldgs., LLC v. Authentix Acq. Co., Inc., 261 A.3d 1199 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Enforced a stockholder's appraisal waiver as a voluntary concession rather than a performance obligation \"unilaterally foisted\" on stockholders. It does not place refrain covenants outside a party's contractual \"responsibilities.\"",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Fresh Express Vegetable, LLC v. Latitude 36 Foods, LLC, 2026 WL 907264 (Del. Ch. Apr. 2, 2026) (ORDER)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Advancement was denied where the parties agreed an \"on behalf of the Company\" limitation applied and board approval was required for a member to act in that capacity; no such limitation appears in Section 7.2(a).",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Parfi Hldg. AB v. Mirror Image Internet, Inc., 817 A.2d 149 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Distinguishes, in the arbitration context, the nature of the rights asserted from the conduct giving rise to the claims; cited for the point that MSEH's involvement does not make the suit concern its affairs.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(2), 144(e); DiGiacobbe v. Sestak, 743 A.2d 180 (Del. 1999)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "De novo review of exceptions on the record before the Magistrate.",
+            "role": "background"
+          },
+          {
+            "authority": "Holifield v. XRI Inv. Hldgs. LLC, 304 A.3d 896 (Del. 2023); Grace v. Ashbridge LLC, 2013 WL 6869936 (Del. Ch. Dec. 31, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Unambiguous LLC advancement provisions are enforced as written.",
+            "role": "background"
+          },
+          {
+            "authority": "Brick v. Retrofit Source, LLC, 2020 WL 4784824 (Del. Ch. Aug. 18, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts defer to contracting parties to create and limit LLC advancement and indemnification rights.",
+            "role": "background"
+          },
+          {
+            "authority": "Danenberg v. Fitracks, Inc., 58 A.3d 991 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited for including procedures for resolving ongoing advancement requests in the implementing order.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Jefferies LLC, a Member of Mountain State Energy Holdings, LLC, sought advancement for a New York suit brought by fellow Member Trilogy over alleged ROFO circumvention. A Magistrate in Chancery's Final Report recommended summary judgment for Jefferies, and MSEH took exceptions. On de novo review, Vice Chancellor Will overruled the exceptions, holding that Members qualify as Indemnitees without acting in a managerial capacity and that the suit arises from Jefferies' performance of its \"responsibilities hereunder,\" namely its Article IX ROFO and transfer obligations. The Court rejected the Final Report's broad reading of \"affairs of the Company\" without deciding that clause, and rested the fees-on-fees award on the agreement's text rather than on policy.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 17
+        },
+        "core_legal_issue": "Whether a non-managing Member of MSEH is entitled to mandatory advancement under Section 7.2(b) of the LLC Agreement for a New York suit by another Member alleging that it circumvented ROFO and transfer procedures, which turns on (i) whether Members qualify as \"Indemnitees\" without acting in a managerial capacity or on the Company's behalf, (ii) whether the suit arises out of or in connection with the Indemnitee's performance of its \"responsibilities hereunder\" under Section 7.2(a)(i), and (iii) whether fees on fees are recoverable although Section 7.2(b) covers expenses incurred \"in defending\" a proceeding.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 18,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "MSEH's exceptions are overruled, the Final Report is adopted and confirmed subject to modified reasoning, Jefferies' motion for summary judgment is granted and MSEH's cross-motion is denied, with entitlement to advancement, fees on fees and prejudgment interest. (1) Members are Indemnitees without any managerial or \"on behalf of\" requirement. The Court declined to adopt the Final Report's statement that Section 7.2(b) extends advancement to Members \"unconditionally,\" because a Member must also be defending a proceeding within Section 7.2(a)(i) or (ii) and deliver a written undertaking (fn. 27). (2) The Court declined to adopt the Final Report's dictionary-based construction of \"affairs of the Company.\" It found that expansive reading in tension with Sections 5.1, 5.2, 10.2 and the narrower phrasing of Section 7.2(a) relative to Section 7.1(a), and noted that MSEH's involvement in the New York Action does not show it concerns MSEH's affairs. The Court did not decide whether that clause is satisfied, because Section 7.2(a)(i) is disjunctive. Under the second clause, a non-managing Member's \"responsibilities hereunder\" include its contractual obligations, which Section 7.3(c) preserves, including the Article IX ROFO and transfer duties. Trilogy's breach, compelled-compliance, fraud and unjust enrichment claims therefore arise out of or in connection with Jefferies' performance of those responsibilities. (3) The Final Report had awarded fees on fees on policy grounds without addressing the text. The Court grounded the award in the agreement's \"fullest extent permitted\" indemnification language combined with mandatory advancement, under Stifel and DeLucca; the \"in defending\" phrase identifies the advanceable expenses and does not exclude fees for successful enforcement. Within five business days the parties must confer on and file a proposed implementing order consistent with paragraph 27 of the Final Report, including procedures for resolving ongoing advancement requests before the Magistrate.",
+        "key_facts_and_concessions": [
+          "Jefferies LLC is a Member of MSEH. Section 7.1(a) defines \"Protected Person\" to include \"the Members, Managers, [and] officers,\" and Section 7.2(a) defines \"Indemnitee\" as a Protected Person.",
+          "Trilogy Portfolio Company, LLC, another MSEH Member, sued Jefferies in New York state court. Trilogy claims Jefferies induced it to forgo its Section 9.5 ROFO on two acquisitions and sought to circumvent the ROFO procedures on a third. Four of its seven counts are for breach of the LLC Agreement, and it seeks orders compelling compliant ROFO offer notices and declaring prior transfers void.",
+          "Section 7.3(c) eliminates Member fiduciary duties but preserves \"the obligation of each Member to act in compliance with the express terms of this Agreement.\" Those terms include the Article IX transfer restrictions and ROFO procedures, under which Section 9.5(a) requires a compliant written ROFO offer notice and Section 9.6(b) requires prior notice and a compliance certificate to MSEH.",
+          "Section 5.2 provides that non-managing Members \"take no part in the management of the business and affairs of the Company.\"",
+          "Section 7.1(a) exculpates acts \"in connection with the conduct of the affairs of the Company or otherwise in connection with [the LLC] Agreement or the matters contemplated hereby,\" but the italicized phrase is omitted from Section 7.2(a).",
+          "The LLC Agreement mandates indemnification \"[t]o the fullest extent permitted under applicable law and the Act\" alongside mandatory advancement and does not expressly exclude fees on fees.",
+          "Jefferies demanded advancement on March 12, 2026 and provided a written undertaking to repay. MSEH rejected the demand, and Jefferies sued on March 26. The July 27 Final Report recommended summary judgment for Jefferies on entitlement, fees on fees and prejudgment interest.",
+          "In its exceptions briefing, MSEH did not renew its arguments that Section 7.2(a)'s good-faith proviso is a condition to advancement or that unclean hands and equitable estoppel bar relief (fn. 14)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Drafters who want to limit Member advancement to managerial or on-behalf-of conduct, carve out disputes among Members over transfer or ROFO obligations, or exclude fees on fees must say so expressly. Here, \"responsibilities hereunder\" reached a non-managing Member's contractual transfer duties, and \"fullest extent permitted\" indemnification language carried fees on fees despite \"in defending\" wording. Claimants should not rely on a broad reading of \"affairs of the Company\" where the agreement uses narrower phrasing in its advancement clause than elsewhere; the Court found such a reading in tension with the agreement.",
+        "standard_of_review": "De novo review of exceptions to a Magistrate in Chancery's Final Report on the record before the Magistrate (Ct. Ch. R. 144(b)(2), 144(e)); the underlying cross-motions for summary judgment presented contract interpretation on an undisputed paper record, so no further hearing was held."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405150"
     }
   ],
   "ny_date": "2026-12-17"

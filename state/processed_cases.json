@@ -2363,13 +2363,34 @@
       "name": "State v. Smith",
       "processed_at": "2026-12-17T16:11:50-05:00",
       "status": "out_of_scope"
+    },
+    "de-405130": {
+      "court": "superior",
+      "docket": "2410004403",
+      "name": "State v. Hutt",
+      "processed_at": "2026-12-17T19:32:00-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405140": {
+      "court": "superior",
+      "docket": "2412010456",
+      "name": "State v. Lowe",
+      "processed_at": "2026-12-17T19:32:00-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405150": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0410-CDW (LWW)",
+      "name": "Jefferies LLC v. Mountain State Energy Holdings, LLC",
+      "processed_at": "2026-12-17T19:32:00-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-17T16:11:50-05:00",
+  "last_checked_ny": "2026-12-17T19:32:00-05:00",
   "page_hashes": {
-    "chancery": "8ea7400d4aff8702d413eaef4c775761ec0d0427d94539e73e59638dc73d4ea7",
-    "superior": "e641d460233b6d8148e83f02f1c73b621a6ff8c3ddc71ac3f468a59b0e6c62ca",
+    "chancery": "9e2b614194374d4207df1f856f465923fd1825c3b513ae50afac14f22cf3dc3a",
+    "superior": "4e8a7b8eb8a9939f446b2682630f6fb049744dafff0de03e4d3e511753f9532a",
     "supreme": "81eb42679e7fbb007b8fcbef1112c0ae5ebcd8a0301e5fd76b37fcd65cba048c"
   }
 }
