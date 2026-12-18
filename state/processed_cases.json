@@ -2329,12 +2329,33 @@
       "processed_at": "2026-12-17T12:12:46-05:00",
       "status": "out_of_scope"
     },
+    "de-405000": {
+      "court": "supreme",
+      "docket": "500, 2026",
+      "name": "Sanders v. State",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405010": {
+      "court": "supreme",
+      "docket": "501, 2026",
+      "name": "Wharton v. State",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
+    },
     "de-405020": {
       "court": "chancery",
       "docket": "C.A. No. 2024-1247-NAC",
       "name": "In re Agiliti, Inc. Stockholder Litigation",
       "processed_at": "2026-12-17T16:11:50-05:00",
       "status": "ok"
+    },
+    "de-405030": {
+      "court": "supreme",
+      "docket": "434, 2026",
+      "name": "Wal-Ikram v. State",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
     },
     "de-405050": {
       "court": "chancery",
@@ -2349,6 +2370,20 @@
       "name": "In re AmerisourceBergen Corp. (n/k/a Cencora) Delaware Insurance Litigation",
       "processed_at": "2026-12-17T16:11:50-05:00",
       "status": "ok"
+    },
+    "de-405090": {
+      "court": "supreme",
+      "docket": "168, 2026",
+      "name": "Scruggs, Joyce vs. Just Food For Dogs IAB",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405100": {
+      "court": "supreme",
+      "docket": "502, 2026",
+      "name": "Ayala v. State",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
     },
     "de-405110": {
       "court": "superior",
@@ -2391,13 +2426,55 @@
       "name": "Amy Mina v. Council of the Unit Owners of the Tides Condominium Association",
       "processed_at": "2026-12-18T11:46:11-05:00",
       "status": "ok"
+    },
+    "de-405170": {
+      "court": "chancery",
+      "docket": "2025-1426-KHL",
+      "name": "Coral-CS/Ltd. Associates v. Ascend Coral Metro LLC, Michael D. Wohl, Dean Borg, and Nominal Defendant Coral Metro Resi, LLC",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "ok"
+    },
+    "de-405180": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-1288-PAF",
+      "name": "Sun Holdings, LLC et al. v. Acon Investments, L.L.C.",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "ok"
+    },
+    "de-405190": {
+      "court": "superior",
+      "docket": "2108008574",
+      "name": "State v. Campos-Santos",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405200": {
+      "court": "superior",
+      "docket": "N26C-02-622 SKR CCLD",
+      "name": "HASH Asset Management Ltd. v. DMA LABS, INC.",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "ok"
+    },
+    "de-405210": {
+      "court": "superior",
+      "docket": "N25C-05-263 SKR CCLD",
+      "name": "Mogo Inc. v. Cricket Media, Inc.",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "ok"
+    },
+    "de-405220": {
+      "court": "superior",
+      "docket": "N26C-01-448 KMM",
+      "name": "Investview, Inc. et al. v. UIU Holdings LLC et al.",
+      "processed_at": "2026-12-18T16:08:37-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-18T11:46:11-05:00",
+  "last_checked_ny": "2026-12-18T16:08:37-05:00",
   "page_hashes": {
-    "chancery": "14db841ea13b9934baa83c246465ce1db0824f46cb2b638e05f17fc4ee6ec65b",
-    "superior": "4e8a7b8eb8a9939f446b2682630f6fb049744dafff0de03e4d3e511753f9532a",
-    "supreme": "81eb42679e7fbb007b8fcbef1112c0ae5ebcd8a0301e5fd76b37fcd65cba048c"
+    "chancery": "056958e5d3d340ab95b327177193da7cf021b11ee533b45782d7dc4de9ec5fa8",
+    "superior": "bb66a88028fde65681a0daddef786db970205be181f46069ae675c32fdd442f7",
+    "supreme": "ae2769093317ab6765bcf85c05d3e2cb64c1de176ef992a1da8279a68c82e0d3"
   }
 }
