@@ -1,4 +1,204 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-405160",
+      "court": "chancery",
+      "date": "2026-12-18",
+      "docket": "2025-0845-CCB",
+      "judge": "Brittingham M.",
+      "name": "Amy Mina v. Council of the Unit Owners of the Tides Condominium Association",
+      "ny_date": "2026-12-18",
+      "ny_processed_at": "2026-12-18T11:46:11-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Respondent's argument that the Council had power under the Declaration, the COR and applicable law to regulate short-term rentals by Council-enacted regulation: rejected, because each challenged rule conflicts with the governing documents and so required a formal amendment.",
+          "Respondent's alternative course-of-performance/acquiescence argument, based on a decade of Board-adopted rental resolutions and the claim that Petitioner succeeded to the pre-purchase contracts: found \"wholly unpersuasive\" (fn. 48).",
+          "Respondent's contention that Declaration § 9(l) gives the Council broad authority to regulate, limit and terminate pets, supporting the tenant pet ban: rejected. Under Declaration § 19 and Yeilding, an owner's common-element rights pass to the tenant with the lease, so the Council may address nuisance animals but may not deny tenants pets that owners may keep.",
+          "Respondent's contention that the $1,250 charge is a permissible administrative fee rather than an assessment: rejected. Whatever its label, the fee is not for processing lease registrations, the only fee the documents authorize, and the Board lacks authority to charge renting owners for maintenance and reserve funding.",
+          "Respondent's argument that shortening the lease-submission period from ten to five days is de minimis and, absent injury or undue burden, warrants no equitable relief: rejected; the change is not de minimis and requires the amendment process (fn. 88).",
+          "Petitioner's argument that the fee violates the COR's 25% cap on annual assessment increases: not reached, because the Board had no authority to impose the fee at all (fn. 84).",
+          "Petitioner's request for a permanent injunction: denied, because the record does not show irreparable harm, and a declaration of unenforceability may make further relief unnecessary.",
+          "Petitioner's request to shift attorneys' fees under 25 Del. C. § 81-417, on the ground that the Board ignored her repeated attempts to make it follow the governing documents: denied, because no showing was made that Respondent acted unreasonably, arbitrarily and capriciously, or engaged in unreasonable litigation conduct.",
+          "Respondent's preliminary position that the action is not properly maintained against the Council rather than the Association: mooted by its trial stipulation that the two are \"one in the same\" (fn. 1)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Declaration §§ 2(b), 2(t), 9(l), 9(o), 16, 18, 19",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Recognize leasing rights, limit Council rules to those not in conflict with the governing documents, permit two domestic pets, set a ten-day lease submission period with a lease-processing fee, provide that percentage interests pass with a leased unit, and require a 67% owner vote plus 51% mortgagee approval to amend.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Code of Regulations art. III, § 2; art. V, § 10; art. VIII, §§ 1, 3; art. XII, §§ 1, 4",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Council rulemaking is limited to rules consistent with the UPA, the Declaration and the COR; amendment requires a 67% owner vote; mortgagee consent is required for leasing restrictions and assessment increases over 25%.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "25 Del. C. § 2207",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Council authority to alter the code of regulations is subject to the right of a majority of unit owners to change its actions; adopting the cap by Board vote alone violated the UPA.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Council of Unit Owners of Pilot Point Condo. v. Realty Growth Invs., 436 A.2d 1268 (Del. Ch. 1981), aff'd, 453 A.2d 450 (Del. 1982)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A Code of Regulations cannot abrogate or limit rights and duties set out in the UPA.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Parsons v. Strohminger, 2025 WL 3779148 (Del. Super. Dec. 31, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Changes to lease duration require a formal amendment to the declaration; the amendment there was valid only because it received more than the required 67% vote, unlike here.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Yeilding v. Council of Ass'n of Unit Owners of Pelican Cove Condo., 2022 WL 1161347 (Del. Ch. Apr. 20, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Where common-element interests are leased with the unit, rules may not treat tenants' rights as inferior to owners'; also cited for the permanent injunction standard.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "22 Del. C. § 2205 (as cited)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A unit owner or lessee may use the common elements for their intended purpose, which limits the Board's ability to alter common-element rights.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Council of Dorset Condo. Apartments v. Gordon, 801 A.2d 1 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A declaration and code of regulations form an ordinary contract under the UPA, to be read as a whole so that every term is given effect.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Abercrombie v. Davies, 130 A.2d 338 (Del. 1957)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An agreement is invalid as a whole where its fundamental arrangement is unenforceable.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "1 Williston on Contracts § 3:5 (4th ed.)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Invalidity of some provisions does not itself void an instrument; severability is assessed in context.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "25 Del. C. § 81-417",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Permits an award of costs and reasonable attorneys' fees to a person adversely affected by another's failure to comply with the declaration or bylaws.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bragdon v. Bayshore Prop. Owners Ass'n, Inc., 251 A.3d 661 (Del. Ch. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 81-417 sets a lower standard than the bad-faith exception but is permissive; fee-shifting fits unreasonable, arbitrary and capricious conduct or unreasonable litigation conduct.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "25 Del. C. § 81-119",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Applies § 81-417 to preexisting common interest communities.",
+            "role": "background"
+          },
+          {
+            "authority": "Seabreak Homeowners Ass'n v. Gresser, 517 A.2d 263 (Del. Ch. 1986)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Restrictive covenant claims are contractual.",
+            "role": "background"
+          },
+          {
+            "authority": "Cove on Herring Creek Homeowners' Ass'n v. Riggs, 2005 WL 1252399 (Del. Ch. May 19, 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Same.",
+            "role": "background"
+          },
+          {
+            "authority": "Vills. of Five Points Ventures, LLC v. Vills. of Five Points Prop. Owners Ass'n, Inc., 2020 WL 6689973 (Del. Ch. Nov. 13, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Same.",
+            "role": "background"
+          },
+          {
+            "authority": "10 Del. C. §§ 6501–6513; Paul v. Rockpoint Gp., LLC, 2024 WL 89643 (Del. Ch. Jan. 9, 2024)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Statutory declaratory judgment jurisdiction.",
+            "role": "background"
+          },
+          {
+            "authority": "Abbott v. Vavala, 284 A.3d 77 (Del. 2022) (TABLE) (quoting Diebold Comput. Leasing, Inc. v. Com. Credit Corp., 267 A.2d 586 (Del. 1970))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Chancery declaratory jurisdiction requires an underlying basis for equity jurisdiction.",
+            "role": "background"
+          },
+          {
+            "authority": "Capano III v. Draper Subdivision Ass'n, 2019 WL 3938704 (Del. Ch. Aug. 20, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Declaratory judgment is routine in property-rights disputes.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Exceptions may be taken to the final report.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "A unit owner at The Tides Condominium in Rehoboth Beach sued the Council of the Unit Owners for a declaration and permanent injunction against a February 2025 Board resolution restricting short-term rentals, and the matter was tried before a Magistrate in Chancery. The Magistrate concluded that the license cap, minimum stays, tenant pet ban, $1,250 rental fee and five-day lease deadline each conflict with the Declaration and COR and required a 67% owner and 51% mortgagee amendment, and rejected the Council's course-of-performance defense. Because the other rules depend on the invalid ones, the whole Resolution was declared unenforceable. Injunctive relief and § 81-417 fee-shifting were denied, but costs were awarded.",
+        "citation_check": {
+          "not_checked": 3,
+          "not_found": 0,
+          "verified": 17
+        },
+        "core_legal_issue": "Whether the three-member Council of the Unit Owners of the Tides Condominium Association could adopt the February 2025 Resolution (a 27-unit rental license cap, seasonal minimum stays, a tenant pet ban, a $1,250 annual \"administrative fee\" on owners renting for under six months, and a five-day lease-submission deadline) as Council rules and regulations, where the Declaration and COR limit Council rulemaking to rules that do not conflict with the UPA, the Declaration or the COR, and require a 67% unit-owner vote plus 51% first-lien mortgagee consent to amend.",
+        "coverage_note": "",
+        "disposition": "recommended: granted in part and denied in part",
+        "fact_check": {
+          "checked": 20,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Final report (\"exceptions may be taken under Court of Chancery Rule 144\"): declaratory judgment granted; permanent injunction denied; fee-shifting denied; costs awarded to Petitioner as prevailing party. Each of the five challenged rules conflicts with the Declaration and the COR and so could be adopted only by formal amendment (67% of owners and 51% of first-lien mortgagees), not by a three-member Board vote. The license cap restricts leasing, which the documents permit and which the COR treats as a mortgagee-protected interest; it also violates 25 Del. C. § 2207. The minimum stay restriction imposes a duration limit the documents lack (following Parsons). The tenant pet ban denies tenants a right owners hold that passes with the lease under Declaration § 19 and Yeilding. The $1,250 fee exceeds the only authorized fee, one to process lease registration, so the 25% assessment cap argument was not reached. The five-day deadline contradicts the documents' express ten-day period. Because the remaining rules refer to and depend on the invalid ones, the entire February 2025 Resolution is inseverable and unenforceable. An injunction was denied for lack of shown irreparable harm, since the declaration may suffice. Fees under § 81-417 were denied because no unreasonable, arbitrary and capricious, or unreasonable litigation conduct was shown.",
+        "key_facts_and_concessions": [
+          "The Resolution was passed only by unanimous vote of the three-member Board at the February 2025 meeting, with no unit-owner vote and no mortgagee consent; Petitioner had asked the Board to submit the proposed regulation to a community vote.",
+          "The Declaration (§ 2(b)) and the COR expressly recognize owners' right to lease units and impose no limits on the number of rental units or lease duration; Council rulemaking authority (Decl. § 2(t); COR art. III, § 2; art. V, § 10) is limited to rules that do not conflict with the UPA, the Declaration or the COR.",
+          "Declaration § 18 requires a 67% unit-owner vote plus written approval by first-lien mortgagees on at least 51% of mortgaged units to amend; COR art. XII, § 1 requires a 67% owner vote; COR art. XII, § 4 requires 51% first-lien mortgagee consent for material amendments affecting mortgagee interests, defined to include any restrictions on leasing and assessment increases over 25%.",
+          "Declaration § 9(o) and COR art. VIII, § 3 give owners ten days to supply a lease and authorize only a \"reasonable administrative fee to process such registration of each lease.\"",
+          "Rental fees escalated from $350 (December 2014) to $750 (November 2019, with half going to reserves for wear and tear); the February 2025 Resolution recast the charge for the first time as a $1,250 \"administrative fee,\" due with the January assessment and charged only to owners who rent.",
+          "Declaration § 9(l) permits up to two small, orderly domestic pets per unit, subject to Council rules; Declaration § 19 provides that Percentage Interests are \"deemed conveyed, leased or encumbered with the Unit.\"",
+          "The Council stipulated at trial that it and the Association are \"one in the same\" (fn. 1).",
+          "According to Respondent, the 30% cap was chosen so that every owner who had historically rented would qualify for a license (fn. 49). The Court did not address the Resolution's \"legislative findings\" because the Resolution violates the governing documents regardless (fn. 18)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a declaration or code expressly permits leasing and sets fixed terms, a condominium council that wants to cap rentals, impose minimum stays, bar tenant pets owners may keep, shorten lease-submission deadlines, or charge renters for maintenance and reserves (beyond lease-processing costs) should proceed by formal amendment with the required owner and mortgagee approvals; a history of unchallenged Board resolutions will not substitute. Because cross-references among rules led the Court to invalidate the whole resolution, drafting each rule to stand on its own may help valid rules survive the loss of others.",
+        "standard_of_review": "Post-trial decision on claims for declaratory judgment and permanent injunction. Governing documents were construed as contracts, read as a whole to give effect to every term. A permanent injunction requires actual success on the merits, irreparable harm, and a balance of harms favoring relief, with the equities supporting the relief sought. Fee-shifting under 25 Del. C. § 81-417(a) is permissive and within the Court's broad discretion. The trial burden of proof is not stated."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405160"
+    }
+  ],
+  "ny_date": "2026-12-18"
 }

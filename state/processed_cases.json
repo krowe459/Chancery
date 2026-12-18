@@ -2384,12 +2384,19 @@
       "name": "Jefferies LLC v. Mountain State Energy Holdings, LLC",
       "processed_at": "2026-12-17T19:32:00-05:00",
       "status": "ok"
+    },
+    "de-405160": {
+      "court": "chancery",
+      "docket": "2025-0845-CCB",
+      "name": "Amy Mina v. Council of the Unit Owners of the Tides Condominium Association",
+      "processed_at": "2026-12-18T11:46:11-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-17T19:32:00-05:00",
+  "last_checked_ny": "2026-12-18T11:46:11-05:00",
   "page_hashes": {
-    "chancery": "9e2b614194374d4207df1f856f465923fd1825c3b513ae50afac14f22cf3dc3a",
+    "chancery": "14db841ea13b9934baa83c246465ce1db0824f46cb2b638e05f17fc4ee6ec65b",
     "superior": "4e8a7b8eb8a9939f446b2682630f6fb049744dafff0de03e4d3e511753f9532a",
     "supreme": "81eb42679e7fbb007b8fcbef1112c0ae5ebcd8a0301e5fd76b37fcd65cba048c"
   }
