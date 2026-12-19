@@ -1406,6 +1406,216 @@
         "standard_of_review": "Superior Court Civil Rule 12(b)(6): well-pleaded allegations accepted as true and reasonable inferences drawn for the non-movant; dismissal where the claimant could not recover under any reasonably conceivable set of circumstances. Conclusory allegations and unreasonable inferences are not accepted, and documents incorporated into the pleading may be considered. Waiver must be pleaded by facts that clearly and unmistakably establish it."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405210"
+    },
+    {
+      "case_id": "de-405250",
+      "court": "chancery",
+      "date": "2026-12-18",
+      "docket": "C.A. No. 2026-0779-BWD",
+      "judge": "David, Bonnie W. V.C.",
+      "name": "SBV, LLC v. Joth Ricci, Patrick Criteser, and Burgerville USA LLC",
+      "ny_date": "2026-12-18",
+      "ny_processed_at": "2026-12-18T19:28:34-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "SBV's argument that a § 18-110 proceeding is confined to the LLC Agreement: rejected. The test is whether the claims would help decide the proper composition of the board, and here reviewing the Side Letter and the Consulting Services Agreement was necessary to do so.",
+          "SBV's argument that the Side Letter does not bind it because Brenneke never assented: rejected. Assent is judged objectively; Brenneke delivered signed execution pages, failure to read is no defense, and SBV later acknowledged the Side Letter as a contract.",
+          "SBV's argument that enforcing the Side Letter would \"supplant\" or amend the LLC Agreement: rejected. The two are not in tension; the LLC Agreement says who holds the removal power, and the Side Letter governs how SBV must exercise it as to one seat.",
+          "SBV's argument that the LLC Agreement's integration clause (§ 13.4) excludes the Side Letter: rejected. The Side Letter is not a prior statement but a separate contract executed at the same time.",
+          "SBV's argument that breach of the Side Letter at most yields a contract remedy in a separate plenary action, and that the Court cannot reach it absent a Concentric counterclaim: rejected. That approach makes no practical sense, is contrary to § 18-110's purpose of promptly fixing board composition, and the Court cannot rule on SBV's requested declaration without considering the Side Letter.",
+          "Burgerville's argument that SBV is bound by the Consulting Services Agreement as a third-party beneficiary: rejected. Burgerville identified no provision conferring a direct benefit on SBV, and raising capital on Ricci's name is only an indirect benefit.",
+          "Burgerville's equitable estoppel argument: rejected. There was no reasonable reliance, because Ricci knew SBV could remove Sponsor Managers without cause and was not a party to the Consulting Services Agreement; estoppel cannot override the express bargain. The estoppel defense to relief failed for the same reasons.",
+          "Burgerville's argument that SBV \"adopted\" the Consulting Services Agreement because Brenneke signed it: rejected. Brenneke signed for Burgerville, not SBV.",
+          "Burgerville's argument that Ricci's removal was for an inequitable purpose (to facilitate self-dealing and block the Special Committee): rejected. No link was shown between the complained-of conduct and the proper identity of the managers, and there was no deception or weaponizing of SBV's own improper acts. The unclean hands defense failed for the same reasons.",
+          "Burgerville's acquiescence defense: rejected. Burgerville identified no complained-of act, and keeping Ricci for twenty-two months was consistent with SBV's at-will removal right."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "6 Del. C. § 18-110(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The Court of Chancery may determine the validity of any appointment or removal of an LLC manager.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LLC Agreement § 5.1(c)-(d)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "SBV designates three Sponsor Managers and has the sole right to remove them at any time with or without cause, despite the three-year initial term.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lynch v. Gonzalez Gonzalez, 2020 WL 3422399 (Del. Ch. June 22, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The key question for cognizability in a § 18-110 action is whether the claims, if meritorious, would help decide the proper composition of the board.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Eagle Force Hldgs., LLC v. Campbell, 187 A.3d 1209 (Del. 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Intent to be bound is judged objectively, and a signed writing is the most persuasive evidence of that intent.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Graham v. State Farm Mut. Auto. Ins. Co., 565 A.2d 908 (Del. 1989)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Failure to read a contract does not justify avoiding it.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Am. Legacy Found. v. Lorillard Tobacco Co., 831 A.2d 335 (Del. Ch. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Only parties to a contract are bound by it.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bako Pathology LP v. Bakotic, 288 A.3d 252 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of third-party beneficiary status.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Chapter 7 Tr. Constantino Flores v. Strauss Water Ltd., 2016 WL 5243950 (Del. Ch. Sept. 22, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A third-party beneficiary must directly benefit; sets out the elements of binding a non-party by estoppel.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wildfire Prods., L.P. v. Team Lemieux LLC, 2022 WL 2342335 (Del. Ch. June 29, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Equitable estoppel cannot override an express contractual bargain.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "PPG Indus., Inc. v. Westlake Corp., 2026 WL 3549672 (Del. Ch. Nov. 18, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Non-parties may adopt a contract only if the contract contemplates adoption by non-signatories.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Avgiris Bros., LLC v. Bouikidis, 2022 WL 4672075 (Del. Ch. Sept. 30, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Equitable objections fail without a link between the conduct complained of and the managers' proper identities; collateral matters are not resolved in a § 18-110 proceeding.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Klaassen v. Allegro Dev. Corp., 106 A.3d 1035 (Del. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of acquiescence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lehr v. Aspen Power P'rs LLC, 2026 WL 865854 (Del. Ch. Mar. 30, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A § 18-110 proceeding is summary and limited to the validity of actions to elect or remove a manager; cited to deny SBV's requests to void Board and Special Committee actions.",
+            "role": "background"
+          },
+          {
+            "authority": "Ropko v. McNeill, 2026 WL 732727 (Del. Ch. Mar. 16, 2026); Roccia v. Mugica, 2020 WL 7765340 (Del. Ch. Dec. 29, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 18-110 courts have read side letters and employment agreements together with the LLC agreement.",
+            "role": "background"
+          },
+          {
+            "authority": "Genger v. TR Invs., LLC, 26 A.3d 180 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts may consider other agreements in deciding board composition but cannot rescind transactions in a summary proceeding.",
+            "role": "background"
+          },
+          {
+            "authority": "Bäcker v. Palisades Growth Cap. II, L.P., 246 A.3d 81 (Del. 2021) (quoting Schnell v. Chris-Craft Indus., Inc., 285 A.2d 437 (Del. 1971))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Inequitable action does not become permissible simply because it is legally possible.",
+            "role": "background"
+          },
+          {
+            "authority": "ITG Brands, LLC v. Reynolds Am., Inc., 2023 WL 6383240 (Del. Ch. Oct. 2, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An acquiescence defense fails where no complained-of act is identified.",
+            "role": "background"
+          },
+          {
+            "authority": "D.R.E. 901(a); D.R.E. 1003",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Side Letter authenticated by Brenneke and Reppenhagen; a duplicate is admissible absent a genuine authenticity question (fn. 34).",
+            "role": "background"
+          },
+          {
+            "authority": "Haywood v. AmBase Corp., 2005 WL 2130614 (Del. Ch. Aug. 22, 2005); Auriga Cap. Corp. v. Gatz Props., 40 A.3d 839 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "American Rule; bad-faith fee shifting is extraordinary (fn. 117).",
+            "role": "background"
+          },
+          {
+            "authority": "Bold St. Peters, L.P. v. Bold on Boulevard LLC, 2024 WL 4825169 (Del. Ch. Nov. 19, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The plaintiff bears a preponderance burden under § 18-110.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "SBV, the Sponsor Member of Burgerville USA LLC, sought a declaration under 6 Del. C. § 18-110 that it validly removed Sponsor Managers Criteser and Ricci; Burgerville, Criteser and intervenor Concentric opposed, and Vice Chancellor David ruled after a one-day trial. The Court held that § 18-110 reaches contracts beyond the LLC Agreement that bear on board composition, and that a Side Letter SBV signed required it to act at Concentric's direction as to Criteser's seat, so that removal was invalid. Ricci's removal stood because the LLC Agreement allows at-will removal and SBV was not bound by the Company's Consulting Services Agreement with Ricci, and the equitable defenses failed. Requests to void Board and Special Committee actions exceeded the summary proceeding.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 19
+        },
+        "core_legal_issue": "Whether, in a 6 Del. C. § 18-110 proceeding, a Sponsor Member's at-will right under the LLC Agreement to remove its designated managers was constrained by (i) a contemporaneous Side Letter obligating it to designate, remove and replace one Sponsor Manager only at Concentric's direction, and (ii) a Consulting Services Agreement between the Company and Ricci (to which SBV was not a party) giving Ricci a three-year term as Executive Chair; and whether equitable defenses barred an otherwise valid removal.",
+        "coverage_note": "",
+        "disposition": "judgment for plaintiff",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Ricci knew SBV could remove Sponsor Managers without cause and was not a party to the Consulting Services Agreement",
+              "evidence": "Ricci knew ... that the LLC Agreement expressly permits SBV to remove a Sponsor Manager with or without cause and that SBV is not a party to the Consulting Services Agreement.",
+              "field": "arguments_rejected_or_waived",
+              "index": 6,
+              "opinion_says": "Ricci knew SBV could remove without cause and that SBV, not Ricci, was a non-party to the CSA.",
+              "problem": "The opinion says SBV is not a party to the CSA; Ricci is a party to it, so the claim misstates who the non-party is.",
+              "verdict": "contradicted"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for SBV declaring that it validly removed Ricci as a Sponsor Manager; judgment for Defendants on all other claims. Criteser's removal was invalid because the Side Letter, to which SBV objectively assented, binds SBV to designate, remove and replace the Designated Manager only at Concentric's direction, and Concentric gave no such direction. The Side Letter does not conflict with LLC Agreement § 5.1(d) and is not barred by the integration clause, and its effect is properly decided in the § 18-110 proceeding. Ricci's removal was valid because § 5.1(d) permits removal at any time notwithstanding the three-year initial term, and SBV is not bound by the Consulting Services Agreement under third-party beneficiary, estoppel or adoption theories. Equitable defenses (inequitable purpose, estoppel, unclean hands, acquiescence) failed. SBV's requests to void the Board's March 19 deferral, the formation of the Special Committee and the Committee's actions were denied as beyond the scope of § 18-110. SBV's bad-faith fee-shifting request was denied, and each side bears its own fees (fn. 117). The parties must submit a proposed form of order.",
+        "key_facts_and_concessions": [
+          "Side Letter § 1 requires SBV, as Sponsor Member, to \"at all times\" designate one of its three Sponsor Managers at Concentric's direction (initially Criteser) and remove and replace that Designated Manager at Concentric's direction; SBV did not contest that its plain language bars removing Criteser except at Concentric's direction.",
+          "Concentric never directed Criteser's removal; its June 16, 2026 letter said it had \"no present plans to do so\" and demanded that SBV withdraw its notice.",
+          "Brenneke delivered signed Side Letter execution pages for SBV and SBV Inv at closing, and counsel exchanged a closing binder with the fully executed Side Letter; Brenneke's later email called the Side Letter \"a contract between SBV, LLC, Concentric Equity Partners II, LP – Burgerville Series, and the Company.\"",
+          "LLC Agreement § 5.1(d) sets a three-year initial term for Sponsor Managers but gives the appointing Person \"the sole right to remove such Manager from the Board at any time with or without cause or reason.\"",
+          "The Consulting Services Agreement is between Burgerville and Ricci; Brenneke signed it as an \"Authorized Person\" for Burgerville USA LLC, not for SBV. It gives Ricci the \"Executive Chair\" title for a three-year term and permits termination only for uncured material breach or under a morals clause.",
+          "No party asserted that the Consulting Services Agreement limited SBV's right to remove Ricci until after SBV sued; the March 19 Board agenda and minutes cited the Side Letter as to Criteser but not the Consulting Services Agreement as to Ricci (fn. 115).",
+          "SBV's interrogatory responses attacked the Side Letter only on a \"predicate breach\" theory, which SBV later abandoned, and not for lack of assent (fn. 78).",
+          "Brenneke testified SBV sought the removals because it believed pushing to execute the business plan (the Sonic Locations) was in the Company's best interest, which the Company \"seemed\" to be abandoning."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Investors who negotiate a side letter controlling how a sponsor exercises its board-designation rights can enforce it directly in a § 18-110 action if the sponsor signed it; by contrast, a manager's seat is not protected by a company-level agreement the designating member did not sign, so any term protection must bind the designating member itself or be written into the LLC agreement's removal provision. Plaintiffs should not use § 18-110 to seek invalidation of board or committee actions beyond the appointment or removal itself.",
+        "standard_of_review": "Post-trial; SBV bore the burden of proving its § 18-110 claim by a preponderance of the evidence; Defendants bore the burden on their affirmative defenses."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405250"
     }
   ],
   "ny_date": "2026-12-18"

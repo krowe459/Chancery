@@ -2468,13 +2468,34 @@
       "name": "Investview, Inc. et al. v. UIU Holdings LLC et al.",
       "processed_at": "2026-12-18T16:08:37-05:00",
       "status": "ok"
+    },
+    "de-405230": {
+      "court": "superior",
+      "docket": "0512013537",
+      "name": "State v. Allison",
+      "processed_at": "2026-12-18T19:28:34-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405240": {
+      "court": "superior",
+      "docket": "N25C-12-250 CLS",
+      "name": "Dowey, et al. v. Meta Platforms, et al.",
+      "processed_at": "2026-12-18T19:28:34-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405250": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0779-BWD",
+      "name": "SBV, LLC v. Joth Ricci, Patrick Criteser, and Burgerville USA LLC",
+      "processed_at": "2026-12-18T19:28:34-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-18T16:08:37-05:00",
+  "last_checked_ny": "2026-12-18T19:28:34-05:00",
   "page_hashes": {
-    "chancery": "056958e5d3d340ab95b327177193da7cf021b11ee533b45782d7dc4de9ec5fa8",
-    "superior": "bb66a88028fde65681a0daddef786db970205be181f46069ae675c32fdd442f7",
+    "chancery": "893b8c8eee8fd69923d0f9b5e1051f0dfab1c5a033d03c98fc9e981f47843985",
+    "superior": "ba85f8c0f3fb5fac4e265b568011d3329bc321a6c3278038cc5e7d0b3a49cced",
     "supreme": "ae2769093317ab6765bcf85c05d3e2cb64c1de176ef992a1da8279a68c82e0d3"
   }
 }
