@@ -2552,12 +2552,19 @@
       "name": "Bitgo Holdings, Inc. v. Galaxy Digital Holdings, LP, et al.",
       "processed_at": "2026-12-21T21:40:29-05:00",
       "status": "ok"
+    },
+    "de-405350": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0502-CDW",
+      "name": "Christina M. Vettori, Personal Representative of the Estate of Linda M. Stevenson, v. William W. Stevenson, III.",
+      "processed_at": "2026-12-22T18:49:03-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-22T12:57:53-05:00",
+  "last_checked_ny": "2026-12-22T18:49:03-05:00",
   "page_hashes": {
-    "chancery": "f40bfd2eec46fbc8f8e8d3d2658db1f3f4a0151b1244418db357b228592d7fbb",
+    "chancery": "dac222de488f01c305ab03a59e4391c5110b28c18e05d02af573c0063074f746",
     "superior": "0dba83a4e7ab5619e4924ff68fc9207839612bdea558036276083fa03d8fdca6",
     "supreme": "da5a6c94befba636de67f5c8eb3b2c1bd453418e3f61b9e3a3764b0fb4afd2d8"
   }
