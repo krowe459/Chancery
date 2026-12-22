@@ -2489,13 +2489,62 @@
       "name": "SBV, LLC v. Joth Ricci, Patrick Criteser, and Burgerville USA LLC",
       "processed_at": "2026-12-18T19:28:34-05:00",
       "status": "ok"
+    },
+    "de-405260": {
+      "court": "superior",
+      "docket": "N25C-12-306 PAW CCLD",
+      "name": "Berkley Insurance Company v. Zagg, Inc.",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "ok"
+    },
+    "de-405270": {
+      "court": "supreme",
+      "docket": "212, 2026",
+      "name": "Albertsons Companies, Inc., et al. vs. Ace American Insurance Company, et al.",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405280": {
+      "court": "superior",
+      "docket": "N25C-12-669 PAW CCLD",
+      "name": "Climb Bio, Inc. v. Alumis, Inc., et al.",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "ok"
+    },
+    "de-405290": {
+      "court": "supreme",
+      "docket": "489, 2025",
+      "name": "Gerald Masarone V. Susan Welan",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405310": {
+      "court": "superior",
+      "docket": "N25C-01-343 PRW",
+      "name": "D.R. Horton, Inc. - New Jersey v. Bunting Macks LLC et al.",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405320": {
+      "court": "supreme",
+      "docket": "206, 2026",
+      "name": "Seva Holdings Inc. v. Octo Platform Equity Holdings, LLC",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "ok"
+    },
+    "de-405340": {
+      "court": "chancery",
+      "docket": "C.A. No. 2022-0808-KSJM",
+      "name": "Bitgo Holdings, Inc. v. Galaxy Digital Holdings, LP, et al.",
+      "processed_at": "2026-12-21T21:40:29-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-18T19:28:34-05:00",
+  "last_checked_ny": "2026-12-21T21:40:29-05:00",
   "page_hashes": {
-    "chancery": "893b8c8eee8fd69923d0f9b5e1051f0dfab1c5a033d03c98fc9e981f47843985",
-    "superior": "ba85f8c0f3fb5fac4e265b568011d3329bc321a6c3278038cc5e7d0b3a49cced",
-    "supreme": "ae2769093317ab6765bcf85c05d3e2cb64c1de176ef992a1da8279a68c82e0d3"
+    "chancery": "f40bfd2eec46fbc8f8e8d3d2658db1f3f4a0151b1244418db357b228592d7fbb",
+    "superior": "0dba83a4e7ab5619e4924ff68fc9207839612bdea558036276083fa03d8fdca6",
+    "supreme": "a17d953ad586cb42361491b25dde1d0212da4f8672bf8662848b9ad6d59b77af"
   }
 }
