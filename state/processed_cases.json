@@ -2566,13 +2566,27 @@
       "name": "Piper v. State",
       "processed_at": "2026-12-23T12:53:38-05:00",
       "status": "out_of_scope"
+    },
+    "de-405370": {
+      "court": "superior",
+      "docket": "N23C-11-139 MAA CCLD",
+      "name": "F1P Holdings, LLC v. SS Hibbicon, LLC, et al.",
+      "processed_at": "2026-12-23T18:43:20-05:00",
+      "status": "ok"
+    },
+    "de-405380": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0063-DG",
+      "name": "Richard D. Paisner v. NVIDIA Corporation",
+      "processed_at": "2026-12-23T18:43:20-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-23T12:53:38-05:00",
+  "last_checked_ny": "2026-12-23T18:43:20-05:00",
   "page_hashes": {
-    "chancery": "dac222de488f01c305ab03a59e4391c5110b28c18e05d02af573c0063074f746",
-    "superior": "0dba83a4e7ab5619e4924ff68fc9207839612bdea558036276083fa03d8fdca6",
+    "chancery": "e1d09b6c180236716c3ccced9d41873f282d878a14973e0f6cd74d50c738efcd",
+    "superior": "a46b65908e79c4be6a6e6c1eba2237c99cd39cfb526624d938660dc2985d8967",
     "supreme": "b2352493c7ee513f4a9e5a384f216bd336a057964ca691cfd9b31d9345b64137"
   }
 }
