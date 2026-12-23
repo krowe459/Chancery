@@ -1,0 +1,173 @@
+{
+  "entries": [
+    {
+      "case_id": "de-405350",
+      "court": "chancery",
+      "date": "2026-12-22",
+      "docket": "C.A. No. 2026-0502-CDW",
+      "judge": "Wright M.",
+      "name": "Christina M. Vettori, Personal Representative of the Estate of Linda M. Stevenson, v. William W. Stevenson, III.",
+      "ny_date": "2026-12-22",
+      "ny_processed_at": "2026-12-22T18:49:03-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Petitioner's argument that the partition claim survives because the Amended Petition identifies potential parties entitled to partition (Respondent, the Estate and the trust), describes the Property, and shows a reasonable set of circumstances under which she can prevail: rejected. Until Respondent is finally determined a slayer, he is the sole owner and neither the Estate nor the heirs have a partitionable interest.",
+          "Petitioner's argument that the claim to sell the Property to pay Estate debts survives because she complied with Court of Chancery Rule 182, identified the interested parties and listed creditors and debts: rejected. The Estate presently has no interest in the Property that can be sold, and a forced sale could improperly divest Respondent if he is not found a slayer.",
+          "Respondent's request that the Amended Petition be dismissed as premature: premise accepted but dismissal not granted. Dismissal could let Respondent act on his ownership in ways that would frustrate the slayer statute if he is later found guilty, which the Court called inequitable, so the Court reserved judgment and stayed the case instead."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "12 Del. C. § 2322(d)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "On a slayer determination, a tenancy by the entirety is converted into a tenancy in common as of the moment of the victim's death, with equal shares passing to the slayer and the victim's heirs other than the slayer.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Fischer v. Fischer, 864 A.2d 98 (Del. Ch. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Property conveyed to spouses without specifying the estate is presumed held by the entirety; on one spouse's death, full and sole ownership vests immediately in the survivor by operation of law.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Johnson v. Smith, 1994 WL 643131 (Del. Ch. Oct. 31, 1994)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Each entireties spouse owns the whole, with a right of survivorship.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Colton v. Wade, 80 A.2d 923 (Del. Ch. 1951)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Each spouse has an interest in all entireties property from creation; the survivor acquires no new interest on death; equity bars a person from profiting by his own wrong.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Cordray, 294 A.3d 99 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The slayer statute codifies the common-law precept against profiting from one's own wrong and \"elegantly\" resolves the inequity through a statutory fiction.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Gray v. Reynolds, 2026 WL 1822783 (Del. Ch. June 2, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A slayer statute prohibits a slayer from inheriting from the victim and does not affect the slayer's own interest in affected property.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Paolino v. Mace Sec. Int'l, Inc., 985 A.2d 392 (Del. Ch. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court has inherent power to manage its docket, including staying litigation on grounds of comity, efficiency or simple common sense.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "12 Del. C. § 2322(a)(3)b; 76 Del. Laws c. 254, § 1 (2008)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Since 2008, a person may be found a slayer without a conviction or a plea of guilty or nolo contendere (fn. 34).",
+            "role": "background"
+          },
+          {
+            "authority": "Henderson v. Chantry, 2002 WL 244692 (Del. Ch. Feb. 5, 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted through Fischer for the entireties presumption.",
+            "role": "background"
+          },
+          {
+            "authority": "Hurd v. Hughes, 109 A. 418 (Del. Ch. 1920)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Fischer and Colton for the survivor's continuing whole interest.",
+            "role": "background"
+          },
+          {
+            "authority": "Salzman v. Canaan Cap. P'rs, 1996 WL 422341 (Del. Ch. July 23, 1996); Phillips Petroleum Co. v. ARCO Alaska, Inc., 1983 WL 20283 (Del. Ch. Aug. 3, 1983)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited within Paolino for the inherent power to stay.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 182",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Petitioner relied on her compliance with it for the petition to sell real estate to pay estate debts.",
+            "role": "background"
+          },
+          {
+            "authority": "D.R.E. 201(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Judicial notice of the recorded 1998 deed.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(1), 144(c)(2)(A)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The decision is a Report; exceptions are stayed pending a Final Report.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Petitioner, Decedent's daughter and the personal representative of her Estate, sought partition, or alternatively sale to pay Estate debts, of a home Decedent had conveyed to herself and Respondent, her husband, who has been charged with her murder; Respondent moved to dismiss the claims as premature. The Magistrate in Chancery reasoned that under the tenancy by the entirety Respondent became sole owner at death, and the Estate would obtain an interest only if a slayer determination retroactively converted the tenancy under 12 Del. C. § 2322(d). Petitioner therefore presently lacks standing, but because dismissal risked frustrating the slayer statute, the Court reserved judgment and stayed the case pending the criminal proceedings.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 14
+        },
+        "core_legal_issue": "Whether a decedent's personal representative may partition, or sell to pay estate debts, real property held with the surviving spouse as tenants by the entirety, where the surviving spouse has been charged with the decedent's murder but has not yet been determined a \"slayer\" under 12 Del. C. § 2322; and, if not, whether dismissal or a stay is the proper course.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 12,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Because the 2001 Deed is presumptively an entireties conveyance",
+              "evidence": "The court considered an alternative approach of imposing a constructive trust on half of the Property ... But neither side has asked for this and Respondent disclaims any need for it.",
+              "field": "holding",
+              "index": null,
+              "opinion_says": "The opinion states the holdings, contingencies, constructive trust discussion, status report requirement, and Rule 144 report as summarized.",
+              "problem": "The opinion says the presumption of entireties applies to married couples acquiring property during marriage, but it never states the 2001 Deed itself is presumptively an entireties conveyance, nor that the couple was married at the time of the conveyance.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "A party worried that the survivor will deal with the property in the interim should expressly request interim relief such as a constructive trust over half the property; the Court considered that option but did not impose it because no one asked.",
+              "evidence": "But neither side has asked for this and Respondent disclaims any need for it. The court thus chooses the logistically simpler approach of staying this case",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court did not impose a constructive trust because neither side asked and Respondent disclaimed need, and also because it found a stay logistically simpler.",
+              "problem": "The Court said it chose the stay as logistically simpler and Respondent disclaimed need; it did not say a request would have led it to impose a constructive trust, and it noted the Respondent's disavowal would apply regardless of Petitioner's asking.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Court reserved judgment on Respondent's motion to dismiss and stayed the case pending Respondent's criminal case. Because the 2001 Deed is presumptively an entireties conveyance, full and sole ownership vested in Respondent on Decedent's death. The Estate's and heirs' interest is only contingent on a slayer determination under 12 Del. C. § 2322(d), so Petitioner presently lacks standing and the Amended Petition presently fails to state a claim. Dismissal would nonetheless be inequitable, because it could let Respondent use his ownership to frustrate the statute if he is later found guilty. If Respondent is convicted of, or enters a qualifying plea to, a qualifying offense, the Court can lift the stay and deny the motion. If Respondent is acquitted, it can lift the stay and grant the motion. If the criminal case ends without either result, the Court will consider what further proceedings are appropriate (fn. 34 notes the non-conviction slayer route under § 2322(a)(3)b). The Court considered imposing a constructive trust on half the Property but declined, because neither side asked for one and Respondent disclaims any need for it. The parties must file a joint status report within seven days of material developments in the criminal case. The decision is a Report under Rule 144(b)(1), and exceptions are stayed pending issuance of a Final Report.",
+        "key_facts_and_concessions": [
+          "In 2001 Decedent conveyed the Property to herself and Respondent, her husband; the 2001 Deed does not identify the kind of joint ownership.",
+          "Decedent died December 28, 2025; a grand jury has charged Respondent with her murder, and his trial is scheduled for May 2027.",
+          "The Amended Petition seeks, as its primary claim, partition and sale of the Property with 50% to the Estate and 50% to Respondent \"in constructive trust for the benefit of the Trust,\" and, in the alternative, sale to pay Estate debts; Petitioner says she has engaged in an arm's length transaction to sell the Property subject to court approval.",
+          "Respondent's counsel stated that Respondent \"is managing the mortgage through his power of attorney\" and is \"not interested in selling the property\"; Respondent disclaims any need for a constructive trust (fn. 35).",
+          "Unless the Property is sold, the Estate lacks sufficient assets to pay its debts, which include Petitioner's use of personal funds to pay Decedent's funeral costs.",
+          "The Will names Respondent as personal representative and Petitioner, Decedent's daughter and Respondent's stepdaughter, as successor; the Register of Wills appointed Petitioner. The Will devises the residue to Decedent's trust, but Petitioner did not file the trust agreement (fn. 5)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a surviving entireties spouse is accused but not yet determined a slayer, the estate cannot obtain partition or a sale to pay estate debts, and should expect at most a stay pending the criminal case. A party worried that the survivor will deal with the property in the interim should expressly request interim relief such as a constructive trust over half the property; the Court considered that option but did not impose it because no one asked.",
+        "standard_of_review": "Not stated. On Respondent's motion to dismiss, the Court found Petitioner \"does not presently have standing\" and that the Amended Petition \"presently fails to state a claim on which relief can be granted.\" It reserved judgment and stayed the case under its inherent authority to control its own docket."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405350"
+    }
+  ],
+  "ny_date": "2026-12-22"
+}
