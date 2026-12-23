@@ -2559,13 +2559,20 @@
       "name": "Christina M. Vettori, Personal Representative of the Estate of Linda M. Stevenson, v. William W. Stevenson, III.",
       "processed_at": "2026-12-22T18:49:03-05:00",
       "status": "ok"
+    },
+    "de-405360": {
+      "court": "supreme",
+      "docket": "68, 2026",
+      "name": "Piper v. State",
+      "processed_at": "2026-12-23T12:53:38-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-22T18:49:03-05:00",
+  "last_checked_ny": "2026-12-23T12:53:38-05:00",
   "page_hashes": {
     "chancery": "dac222de488f01c305ab03a59e4391c5110b28c18e05d02af573c0063074f746",
     "superior": "0dba83a4e7ab5619e4924ff68fc9207839612bdea558036276083fa03d8fdca6",
-    "supreme": "da5a6c94befba636de67f5c8eb3b2c1bd453418e3f61b9e3a3764b0fb4afd2d8"
+    "supreme": "b2352493c7ee513f4a9e5a384f216bd336a057964ca691cfd9b31d9345b64137"
   }
 }
