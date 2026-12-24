@@ -1,0 +1,604 @@
+{
+  "entries": [
+    {
+      "case_id": "de-405390",
+      "court": "chancery",
+      "date": "2026-12-23",
+      "docket": "C.A. No. 2023-0150-JTL",
+      "judge": "Laster V.C.",
+      "name": "Wagner v. BRP Group, Inc.",
+      "ny_date": "2026-12-23",
+      "ny_processed_at": "2026-12-23T21:32:41-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Company's argument that the control-based method is improper because using market capitalization as an input \"produces distorting incentives\" toward large-cap targets: rejected. Benefit scaling with company size is inherent in Sugarland's benefit-conferred approach (as with M&A settlement premia), so the objection is really a call to overrule Sugarland, Goodrich and Americas Mining, which the Company did not justify.",
+          "Company's argument (citing Anderson Clayton) that the benefit is too uncertain to support a percentage award and that the Court should start from counsel's time and effort and apply a premium or discount: rejected. Delaware falls back to quantum meruit only when there is no yardstick for a therapeutic benefit, and the lodestar method has well-known flaws. Here an estimate is possible, and uncertainty is handled by awarding a conservative percentage.",
+          "Company's argument that a $124.95 million benefit cannot be the \"modest benefit\" the Supreme Court described: rejected. \"Modest\" is relative, and the highest benefit implied by the $650,000 request is $6.5 million, or 0.18% of market capitalization.",
+          "Company's argument that only hours through May 8, 2023 (adoption of the Consent Agreement) should count: rejected. The Consent Agreement did not moot the claims, Wagner prevailed on the merits, and her suit failed only after Moelis changed the voidness test.",
+          "Company's argument that 1,042.60 hours was excessive compared with Moelis and Seavitt: rejected. Even with discounted hours, the requested award would reflect a reasonable hourly rate.",
+          "Company's argument on reargument in the Supreme Court that Wagner's challenge was not meritorious when filed because Moelis merely confirmed existing law: denied by the Supreme Court without opinion as \"without merit.\""
+        ],
+        "authorities_cited": [
+          {
+            "authority": "BRP Gp., Inc. v. Wagner, 364 A.3d 695 (Del. 2026) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The action was meritorious when filed, the Company's remedial measures responded to the complaint, and the remand directed a fee based on any modest benefit achieved.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dover Hist. Soc'y, Inc. v. City of Dover Planning Comm'n, 902 A.2d 1084 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of the common-benefit exception.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sugarland Indus., Inc. v. Thomas, 420 A.2d 142 (Del. 1980)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Factors for quantifying a fee award; rejection of the lodestar method.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ams. Mining Corp. v. Theriault, 51 A.3d 1213 (Del. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Summary of the Sugarland factors; percentage-of-benefit approach with 10–15% for early-stage results; selecting the percentage is discretionary.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dollens v. Goosehead Ins., Inc., 365 A.3d 352 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Collected studies valuing voting rights; precedent $950,000 award under the control-based approach.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Seavitt v. N-Able, Inc., C.A. No. 2023-0326 (Del. Ch. Dec. 2, 2024) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent control-based award; the parties' later settlement fee of 7.3% of the low-end benefit was used as a benchmark percentage.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Goodrich v. E.F. Hutton Gp., Inc., 681 A.2d 1039 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The common-benefit doctrine rests on preventing unjust enrichment of free riders; rejection of the lodestar method.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Activision Blizzard, Inc. S'holder Litig., 124 A.3d 1025 (Del. Ch. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contingency is the second most significant Sugarland factor; complex litigation supports a higher fee.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Olson v. EV3, Inc., 2011 WL 704409 (Del. Ch. Feb. 21, 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent awards may be considered; hours worked serve as a crosscheck against windfalls.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Sauer-Danfoss Inc. S'holders Litig., 65 A.3d 1116 (Del. Ch. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The lodestar method encourages duplicative work and inflated hours; hours serve as a crosscheck.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sciabacucchi v. Salzberg, 2019 WL 2913272 (Del. Ch. July 8, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A court falls back to the quantum meruit lodestar approach only if it lacks any yardstick to value a therapeutic benefit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ernst & Young report on S&P 500 business lifespan; Mark J. Roe, Delaware's Shrinking Half-Life, 62 Stan. L. Rev. 126 (2009)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "A 15-year average lifespan and a roughly ten-year Delaware corporate half-life support an approximately 80% discount for a three-year remedy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Anderson Clayton S'holders Litig., 1988 WL 97480 (Del. Ch. Sep. 19, 1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Company relied on it for the view that a percentage award is inappropriate when the benefit is unquantifiable; the Court found the benefit here could be estimated.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Moelis & Co. v. W. Palm Beach Firefighters' Pension Fund, 360 A.3d 215 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Hypothetical-legal-significance test making such provisions voidable and subject to laches, which led to Wagner's concession.",
+            "role": "background"
+          },
+          {
+            "authority": "Wagner v. BRP Gp., Inc., 316 A.3d 826 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Prior merits ruling that the Challenged Provisions were invalid when the suit was filed.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. §§ 141(a), 142, 242",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Statutory bases of the original challenge to the Pre-Approval Requirements.",
+            "role": "background"
+          },
+          {
+            "authority": "W. Palm Beach Firefighters' Pension Fund v. Moelis & Co., C.A. No. 2023-0309 (Del. Ch. July 18, 2024) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent $6 million control-based award, later vacated.",
+            "role": "background"
+          },
+          {
+            "authority": "In re The Mosaic Co. S'holder Litig., C.A. No. 6228 (Del. Ch. Sep. 15, 2011) (TRANSCRIPT); In re Expedia Gp. S'holders Litig. (Del. Ch. Jan. 19, 2022) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Voting restrictions valued at 3.5% of equity value; 1 to 5% of market capitalization as the ambient value of control.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Dell Techs. Inc. Class V S'holders Litig., 300 A.3d 679 (Del. Ch. 2023), aff'd, 326 A.3d 686 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Guideline ranges promote predictability; recovery as a percentage of equity value; rejection of the lodestar method.",
+            "role": "background"
+          },
+          {
+            "authority": "Avner Kalay, Oğuzhan Karakaş & Shagun Pant, The Market Value of Corporate Votes, 69 J. Fin. 1235 (2014)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Option-based method valuing votes at about 1.58% of equity value.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Compellent Tech., Inc. S'holder Litig., 2011 WL 6382523 (Del. Ch. Dec. 9, 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quantitative indications establish an order of magnitude rather than a precise result.",
+            "role": "background"
+          },
+          {
+            "authority": "Chen v. Howard-Anderson, 2017 WL 2842185 (Del. Ch. June 30, 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Underenforcement of corporate law at smaller companies.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "On remand from the Supreme Court, which reversed Vice Chancellor Laster's merits ruling as moot after Wagner conceded laches post-Moelis but held her claim meritorious when filed, Wagner sought $650,000 for the benefit created by the Company's Consent Agreement and Bylaw Amendment; the Company argued for at most $125,000. The Court valued the governance benefit with control-based proxies tied to market capitalization, discounted for the remedy's roughly three-year life, and found the request at the low end of the implied range. Applying the remaining Sugarland factors, the Court rejected the Company's attacks on market-cap scaling, its preference for the lodestar method, and its argument that the Supreme Court's word \"modest\" forbade the calculation.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 20
+        },
+        "core_legal_issue": "On remand from a Supreme Court reversal for mootness (after the plaintiff conceded that laches barred her claims following Moelis), how to size a common-benefit fee for the \"modest benefit achieved through the consent agreement and bylaw amendment.\" The specific questions were whether the Court could value that governance benefit using control-based proxies keyed to market capitalization, discounted for the remedy's three-year life, rather than starting from counsel's lodestar.",
+        "coverage_note": "Scanned PDF with no text layer: Claude transcribed the opinion from its page images before summarizing, so quotations and citations rest on that transcription.",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Defendants' more productive lever is duration: the Court cut the benefit by about 80% because the remedy was unwound after three years.",
+              "evidence": "\"A conservative estimate for the discount warranted for a three-year duration... around 80%\"; \"Normally, a court assumes that the benefit conferred will not be undone\"; the Company argued for at most $125,000.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court did apply an 80% discount for duration but still found the request reasonable and rejected the Company's arguments; the duration discount did not defeat the award, and it used control proxies rather than lodestar.",
+              "problem": "The Court's duration discount still left the range encompassing the $650,000 award and gave the Company no reduction in the fee, since the discounted indicative range supported the request, so calling duration the more productive lever is unsupported.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion granted; the Company must pay $650,000 in attorneys' fees and expenses within thirty days. The common-benefit elements were met: the Supreme Court held the action meritorious when filed; the Consent Agreement and Bylaw Amendment conferred a substantial benefit for over three years; and the suit was the sole cause. Applying control-based proxies (1%, 3.5% and 5% of the $3.57 billion market capitalization), the Court capped the percentage at 10% because the remedy came early. Because the Company unwound the measures after about three years, the Court discounted the benefit by roughly 80% against an assumed indefinite duration, yielding indicative awards of $540,000 to $2.5 million. The $650,000 request sat at the low end of that range. Full contingency supported a benefit-based award, the lodestar crosscheck showed a reasonable $616 effective hourly rate, and neither complexity nor counsel's standing warranted adjustment. The Court rejected the Company's objections to the market-cap-based method, its push for a lodestar-first approach, its reading of \"modest,\" and its proposed cutoff of hours at May 8, 2023.",
+        "key_facts_and_concessions": [
+          "The Supreme Court (Wagner Supreme) held that \"[a]t the time Wagner filed suit, she had a meritorious facial invalidity claim\" and that the Company responded by implementing the Consent Agreement and Bylaw Amendment \"intending to moot her claims.\" It remanded to \"determine a fee award based on any modest benefit achieved through the consent agreement and bylaw amendment,\" and later denied the Company's reargument motion as \"without merit.\"",
+          "After Moelis, Wagner conceded that laches barred her claims, which mooted the case. The Court notes the concession was correct for the Section 141(a) challenge, but \"[r]easonable minds could disagree\" whether it was correct for the Section 142 and 242 challenges.",
+          "The Consent Agreement and Bylaw Amendment remained in place for just over three years, giving the independent directors freedom to decide matters covered by all twelve Pre-Approval Requirements. Not until June 30, 2026, after the Supreme Court's decision, did the Company disclose that it terminated the Consent Agreement, eliminated the Bylaw Amendment and disbanded the Independent Committee (per its July 30, 2026 Form 10-Q).",
+          "The Company's market capitalization is $3.57 billion, implying benefits of $35.7 million (1%), $124.95 million (3.5%) and $178.5 million (5%). The Company implemented the remedial measures early in the case, so the award warrants at most 10% of the benefit.",
+          "Applying an 80% discount for the three-year duration (against a 15-year average business lifespan) reduced the low-end benefit to $7.4 million and the mid-point benefit to $24.99 million. That produced indicative awards of $540,000 to $740,000 (low end) and $1.8 million to $2.5 million (mid-point).",
+          "Wagner requested $650,000; the Company contended the award should be at most $125,000.",
+          "Wagner's counsel litigated on a fully contingent basis and recorded 1,042.60 hours through June 11, 2024 (lodestar of $644,030.50, excluding appeal time). After deducting $7,263.30 in expenses, the requested award implies an effective hourly rate of $616, which the Court found reasonable.",
+          "The Court's prior $2.4 million award was vacated when the Supreme Court reversed the merits decision, requiring a new award."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "In mootness-fee disputes over governance remedies that shift control, expect this Court to value the benefit with control-based market-cap proxies rather than start from lodestar. Defendants' more productive lever is duration: the Court cut the benefit by about 80% because the remedy was unwound after three years. Plaintiffs should keep requests at the low end of the proxy-implied range and document full contingency.",
+        "standard_of_review": "Common-benefit exception elements (meritorious when filed, substantial benefit to an ascertainable group, causation) under Dover Hist. Soc'y; amount set in the Court's equitable discretion under the Sugarland factors."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405390"
+    },
+    {
+      "case_id": "de-405380",
+      "court": "chancery",
+      "date": "2026-12-23",
+      "docket": "C.A. No. 2026-0063-DG",
+      "judge": "Gibbs M.",
+      "name": "Richard D. Paisner v. NVIDIA Corporation",
+      "ny_date": "2026-12-23",
+      "ny_processed_at": "2026-12-23T18:43:20-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that NVIDIA's disclosures and media reports establish a credible basis for wrongdoing by senior officers and/or the Board: rejected. Plaintiff mischaracterized both; the articles do not directly implicate NVIDIA, and the disclosures state facts.",
+          "Plaintiff's recasting of the 10-Q's \"expectation\" as an \"understanding\" and then the \"First Agreement,\" and his assertion of an undisclosed written agreement: rejected as a \"rhetorical device\" and speculation. The disclosure conveyed that no enforceable mandate existed and no money had been paid.",
+          "Plaintiff's argument that a December 2025 spokesperson statement was suspect for not denying an agreement or 25% payment: rejected. The Company had already rejected the October Demand, and the omission is not \"some evidence\" of wrongdoing. The \"manufacturing\" reference was likewise insufficient (fn. 105).",
+          "Plaintiff's reliance on the \"extortionate nature\" of government action, pressure or extortion: rejected. No facts support that the government pressured the Board or that the Board deferred to the government merely because of its power.",
+          "Plaintiff's argument that the charges are an unconstitutional tax: rejected as a basis for inspection. Any invalidity of the Import Tariff would be a violation by the government, not NVIDIA.",
+          "Plaintiff's assertion that it was \"widely reported\" that the Board \"entered into Agreements\" with the government: rejected as a litigation-driven mischaracterization of the reporting (fn. 159).",
+          "Plaintiff's reading of Pershing Square that no credible basis of unsuitability is needed when director suitability is not the primary purpose: rejected. Pershing Square did not tie the credible-basis requirement to primary purpose.",
+          "Plaintiff's deposition-stated purpose of assessing whether NVIDIA \"made a good business decision\": not a proper purpose, because disagreement with a board decision or curiosity does not suffice (fn. 86, 145).",
+          "Defendant's contention that the independence and fitness purposes are derivative of the wrongdoing purpose: not adopted. The Court assessed them independently because Plaintiff argued them that way (fn. 87).",
+          "Defendant's attempt to use JX113/JX114 (video and transcript of Plaintiff's counsel's impeachment panel remarks) to show political motivation: excluded on Plaintiff's motion. Defendant gave late notice contrary to PTO ¶ 44, and the evidence was unfairly prejudicial and needlessly cumulative under D.R.E. 403 (fn. 80)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 220(a)(2), (b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Stockholders have a qualified right to inspect for a proper purpose, defined as one reasonably related to the stockholder's interest as a stockholder; the demand must be in good faith and for a proper purpose.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "AmerisourceBergen Corp. v. Lebanon Cnty. Emps.' Ret. Fund, 243 A.3d 417 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A bare allegation of mismanagement does not suffice; plaintiff must show by a preponderance a credible basis to infer that wrongdoing may have occurred.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "La. Mun. Police Emps.' Ret. Sys. v. Lennar Corp., 2012 WL 4760881 (Del. Ch. Oct. 5, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "News reports support a credible basis only if they directly implicate the company in wrongdoing; reports describing regulators' actions, not company wrongdoing, are insufficient.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "R.I. Off. of Gen. Treasurer v. Paramount Glob., 331 A.3d 179 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Articles from reliable publications are generally reliable enough to consider, but the court must assess the evidence in each case; preponderance means more likely than not.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Okla. Firefighters Pension & Ret. Sys. v. Amazon.com, Inc., 2022 WL 1760618 (Del. Ch. June 1, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Credible basis is the lowest standard but requires some evidence of wrongdoing; a stockholder is not entitled to director-independence records simply because it asks.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Pershing Square, L.P. v. Ceridian Corp., 923 A.2d 810 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Director suitability is a proper purpose, but the stockholder must establish a credible basis to infer unsuitability, regardless of whether that is the primary purpose.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lebanon Cnty. Emps.' Ret. Fund v. AmerisourceBergen Corp., 2020 WL 132752 (Del. Ch. Jan. 13, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disagreement with a board decision, even one that turned out poorly, does not justify inspection; investigating director disinterest and independence is a proper purpose.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "City of Westland Police & Fire Ret. Sys. v. Axcelis Techs., Inc., 2009 WL 3086537 (Del. Ch. Sep. 28, 2009), aff'd, 1 A.3d 281 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A Section 220 demand based merely on curiosity is insufficient.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Robert Ann K.W. Wong Leung Revocable Tr. v. Amazon.com, Inc., 345 A.3d 965 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Credible basis for violation of positive law has been shown via multi-year government investigations, consent decrees or surviving lawsuits; Plaintiff cited no such evidence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re McDonald's Corp. S'holder Deriv. Litig., 291 A.3d 652 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Directors are presumed to have acted on an informed basis, in good faith and in the company's best interests; the only inference on this record was a presumptively valid Board decision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 141(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The board manages the corporation's business; balancing business risks of selling under the government's terms is a director function.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "D.R.E. 403",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "JX113/JX114 excluded as unfairly prejudicial and needlessly cumulative.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Joint Pre-Trial Stipulation and Order ¶ 44",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Requires reasonable advance notice of late additions to the joint exhibit list.",
+            "role": "background"
+          },
+          {
+            "authority": "City of Westland Police & Fire Ret. Sys. v. Axcelis Techs., Inc., 1 A.3d 281 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Investigating possible wrongdoing is a proper purpose.",
+            "role": "background"
+          },
+          {
+            "authority": "Thomas & Betts Corp. v. Leviton Mfg. Co., 681 A.2d 1026 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Credible basis standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Constr. Indus. Laborers Pension Fund v. Bingle, 2022 WL 4102492 (Del. Ch. Sep. 6, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Evaluation of business risk is the quintessential board function.",
+            "role": "background"
+          },
+          {
+            "authority": "Simeone v. Walt Disney Co., 302 A.3d 956 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited with curiosity and disagreement authorities.",
+            "role": "background"
+          },
+          {
+            "authority": "Paul v. China MediaExpress Hldgs., Inc., 2012 WL 28818 (Del. Ch. Jan. 5, 2012); La. Mun. Police Emps.' Ret. Sys. v. Hershey Co., 2013 WL 6120439 (Del. Ch. Nov. 8, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Inspection to investigate demand futility is proper only where a credible basis of wrongdoing is established.",
+            "role": "background"
+          },
+          {
+            "authority": "D.R.E. 201",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Court gave no consideration to news of Huang's November 2026 dismissal and reinstatement.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Exceptions to the Final Report.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "NVIDIA stockholder Richard Paisner sued under 8 Del. C. § 220 to inspect records about what he called \"Agreements\" to pay the federal government 15% of H20 and 25% of H200 China-sale revenues in exchange for export licenses; the case was tried on a paper record before a Magistrate in Chancery. The Final Report found that the media reports questioned the government's conduct rather than NVIDIA's, that the Company's disclosures were factual and mischaracterized by Plaintiff, and that NVIDIA's lobbying and Huang's request for a lower rate were legitimate dealings with a regulator. Plaintiff alleged nothing about 12 of 13 directors, so the independence and fitness purposes also lacked a credible basis. The report recommends judgment for NVIDIA.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 19
+        },
+        "core_legal_issue": "Whether a stockholder seeking NVIDIA's books and records about a purported \"First Agreement\" and \"Second Agreement\" to share H20/H200 China-sale revenues with the federal government for export licenses showed, by a preponderance of the evidence, a credible basis to infer (1) possible wrongdoing or mismanagement, (2) director interest or lack of independence, or (3) director unfitness. The record consisted of media reports focused on the government's conduct and the Company's factual SEC disclosures.",
+        "coverage_note": "",
+        "disposition": "recommended: denied",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate in Chancery recommended judgment for NVIDIA because Plaintiff failed to establish a proper purpose. The report states: \"This is a Final Report. Exceptions may be taken in accordance with Rule 144.\" On wrongdoing, the media reports did not directly implicate NVIDIA and focused on the government. The 10-Q and 10-K disclosures were factual, and Plaintiff's \"agreement\" characterizations were mischaracterizations or speculation. Huang's request that the President reduce a contemplated burden was legitimate engagement with a regulator holding superior bargaining power. There was no evidence that the Board failed to inform itself, seek advice or weigh its options free of extraneous influence, or that it received or succumbed to government threats. The Court assumed arguendo that the President's August 2025 mandate would have been invalidated, but found that this did not create a credible basis for wrongdoing by NVIDIA. Plaintiff's curiosity and disagreement with the decision to sell under the government's terms do not suffice. On the independence and fitness purposes, assessed together, Plaintiff offered no facts about the 12 outside directors. The Huang facts did not suffice in the context of this Board or show unfitness, and Pershing Square requires a credible basis of unsuitability regardless of primary purpose. The Court did not reach good faith or the other statutory elements. Plaintiff's motion to exclude JX113/JX114 was granted, and JX115/JX116 were treated as withdrawn.",
+        "key_facts_and_concessions": [
+          "The media reports Plaintiff relied on focused \"uniformly\" on the federal government and the wisdom and legality of its actions. None accused NVIDIA of wrongdoing, and none reported that NVIDIA was the target of a federal investigation or that the outlets were looking into the Company's actions.",
+          "NVIDIA's Q2 Form 10-Q disclosed the H20 Licenses and that government officials \"expressed an expectation\" of 15% of licensed H20 revenue, with no codifying regulation. By the May 2026 trial no regulation had issued and the Company had made no payments; NVIDIA denied any revenue-sharing agreement.",
+          "For the H200, the President's December 8 post said \"25% will be paid to the United States of America.\" The government implemented this as an inspection requirement and a 25% Import Tariff under a January 14, 2026 proclamation, and the February 2026 Form 10-K disclosed those facts.",
+          "Plaintiff pleaded no facts about 12 of NVIDIA's 13 directors, all outside directors. Plaintiff's brief stated only that he \"does not know if\" any director other than Huang has conflicts.",
+          "Plaintiff conceded at deposition that he is curious about what the directors considered and wants to know whether they \"made a good business decision.\" He also acknowledged he believes the wrongdoing was the government's request (fn. 144, 150).",
+          "Plaintiff conceded that his third and fourth purposes (litigation and reforms/stockholder proposal) are derivative of his wrongdoing purpose (fn. 85).",
+          "The Court found Plaintiff's facts about Huang (calls from the President, public praise, ballroom contribution) to be \"some evidence\" of a possible personal interest or lack of independence from the President. It held this insufficiently related to Plaintiff's demand-futility interest given this Board, and insufficient to show Huang is unfit (fn. 160, 167).",
+          "Media and record evidence showed NVIDIA had spent 2025 lobbying its regulator to ease export restrictions, a context the Court found Plaintiff failed to grapple with."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A Section 220 plaintiff relying on press coverage needs reporting that directly implicates the company itself; coverage questioning the legality of government action toward the company will not carry a credible basis, and recharacterizing factual disclosures as undisclosed \"agreements\" invites the Court's skepticism. Independence or fitness purposes require director-specific facts about the outside directors, not just the CEO, even when suitability is a secondary purpose.",
+        "standard_of_review": "Post-trial on a paper record under 8 Del. C. § 220. The plaintiff must show by a preponderance of the evidence a credible basis from which the Court can infer possible wrongdoing or mismanagement, or legitimate concerns about director disinterest, independence or suitability."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405380"
+    },
+    {
+      "case_id": "de-405370",
+      "court": "superior",
+      "date": "2026-12-23",
+      "docket": "N23C-11-139 MAA CCLD",
+      "judge": "Adams J.",
+      "name": "F1P Holdings, LLC v. SS Hibbicon, LLC, et al.",
+      "ny_date": "2026-12-23",
+      "ny_processed_at": "2026-12-23T18:43:20-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that the NOB/free trial restriction made § 4.10(a) \"materially false\": rejected. The Court found the overwhelming evidence (the post-closing investments, Payroc's testimony, the unchanged course of dealing, improved financials and the small number of trial merchants) showed no material change or adverse modification.",
+          "Plaintiff's reliance on expert Gallagher's transaction-level analysis (23%-72% of newly boarded merchants showing NOB patterns): rejected. The data's source was unexplained and apparently compiled for trial, transaction data did not exist at onboarding, the criteria appeared arbitrary and \"outcome-oriented,\" and Cowhey showed small tweaks swung the results.",
+          "Plaintiff's post-trial argument that Anselmo rolled over his equity in a dying company because he \"wanted to [be] the king\": rejected as unsupported by any evidence.",
+          "Plaintiff's argument that post-close growth reflected merchants \"in the pipeline\": rejected as not credible given the roughly 7.4-month merchant life span (fn. 94).",
+          "Plaintiff's contention that MCC 5968 covers only trial/NOB merchants: rejected; the evidence showed it also covers ss continuity and other recurring billing (fn. 32).",
+          "Plaintiff's damages theory and its argument that no intervening events explain the EBITDA collapse: rejected for failure to prove causation. Plaintiff's own failure to implement its plan, card-network scrutiny known pre-closing, Visa's rule change and other factors intervened, and the EBITDA-comparison method cannot isolate the harm from the alleged misrepresentation.",
+          "Plaintiff's argument that the § 8.1 time limit and cap do not apply in cases of Fraud: moot because Fraud was not proven. The indemnification claim is time-barred, and Plaintiff never argued otherwise (fn. 269).",
+          "Defendants' request to reconsider the summary judgment ruling that § 8.6 bars enforcing the contractual limitations period in the event of PSA-defined Fraud: rejected as \"confounding.\" The prior ruling already applied the PSA's Fraud definition and its rule of construction for \"herein\" (fn. 270).",
+          "Plaintiff's argument that the Court's prior denials of escrow release (the funds would be \"swallowed\" by damages) still bar release: rejected because those rulings rested on the then-pending Fraud claim.",
+          "Plaintiff waived any defense to release of the Chargeback and Indemnity Escrow Funds other than Fraud by not addressing the May 2021 Notice's deficiencies. Defendants waived any counterclaims not raised in post-trial briefing (fn. 300)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "PSA § 1.1 (definition of \"Fraud\")",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Fraud requires an actual and knowing misrepresentation of material facts in the PSA's representations, made with specific intent to deceive and induce.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "PSA § 4.10(a)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The representation that no Material Business Partner proposed material changes to, or adverse modification of, its relationship or course of dealing since the Lookback Date; held not proven false.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "PSA § 8.1(a)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "An unambiguous 18-month survival period bars non-Fraud indemnification claims asserted after May 17, 2022.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "PSA § 8.1(b)(vi) and § 1.1 definition of \"Bad Debt Losses\"",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Indemnity covers only losses relating to pre-closing transactions of merchants referred pre-closing; the May 2021 Notice did not show either.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "PSA § 8.5(c)-(d)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Tax Indemnity Escrow Funds are released automatically on the third anniversary of Closing absent Unresolved Claims, and claims against one escrow fund do not affect release of another.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Express Scripts, Inc. v. Bracket Hldgs. Corp., 248 A.3d 824 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware courts enforce contractual fraud definitions.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LCT Capital, LLC v. NGL Energy P'rs LP, 249 A.3d 77 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Defines benefit-of-the-bargain fraud damages and limits them to the direct and proximate result of the false representation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Vichi v. Koninklijke Philips Elecs., N.V., 85 A.3d 725 (Del. Ch. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Causation requires both factual and legal cause, including loss causation (materialization of the concealed risk); a damages figure tying a misrepresentation to the business's ultimate collapse is rejected.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Great Hill Equity P'rs IV, LP v. SIG Growth Equity Fund I, LLLP, 2020 WL 948513 (Del. Ch. Feb. 27, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Damages must isolate the harm caused by the specific fraud and exclude harm from risks known to the buyer; responsible estimates are permitted but not speculation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Fletcher v. Feutz, 246 A.3d 540 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rejecting expert testimony tainted by confirmation bias is proper.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "OptimisCorp v. Waite, 2015 WL 5147038 (Del. Ch. Aug. 26, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "When the evidence is in equipoise, the plaintiff has not carried its burden.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Maverick Therapeutics, Inc. v. Harpoon Therapeutics, Inc., 2021 WL 1592473 (Del. Ch. Apr. 23, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An expert is not required, but the plaintiff must prove a reasonable method of calculating damages.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Spencer v. Goodill, 2009 WL 4652960 (Del. Super. Dec. 4, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Proximate cause requires that the undisclosed risk actually occurred and caused harm.",
+            "role": "background"
+          },
+          {
+            "authority": "Murphy v. State, 632 A.2d 1150 (Del. 1993); Emerald P'rs v. Berlin, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Issues not briefed are waived.",
+            "role": "background"
+          },
+          {
+            "authority": "Interim Healthcare, Inc. v. Spherion Corp., 884 A.2d 513 (Del. Super. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Evenly balanced evidence fails the preponderance burden.",
+            "role": "background"
+          },
+          {
+            "authority": "Buck v. Viking Hldg. Mgmt. Co. LLC, 2024 WL 4352368 (Del. Super. Sept. 30, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "All elements of a claim, including damages, must be proven by a preponderance.",
+            "role": "background"
+          },
+          {
+            "authority": "Pardo v. State, 160 A.3d 1136 (Del. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fact-finder may accept or reject any sworn testimony.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "After a five-day bench trial in the CCLD, Adams, J. ruled against York affiliate F1P Holdings, LLC on its fraudulent inducement and indemnification claims against SS Hibbicon, LLC and founder Jerry Shane Hibbeler. F1P's claims arose from the undisclosed September 2020 \"Go Forward Conditions\" from Payroc/Fifth Third restricting new NOB/free trial merchants; the Court entered judgment for the sellers on their counterclaims for release of the escrowed purchase price. The Court found the § 4.10(a) no-material-change representation was not proven false, given Anselmo's and Payroc's post-closing investments, Payroc's testimony, strong post-closing results, and data showing NOB merchants were a small and dwindling share of the business. Independently, F1P's expert-less damages theory, which attributed the entire 2020-2022 EBITDA collapse to the restriction, failed for lack of causation. The non-Fraud indemnification claim was time-barred, and the May 2021 claim notice could not hold back either escrow fund.",
+        "citation_check": {
+          "not_checked": 5,
+          "not_found": 0,
+          "verified": 12
+        },
+        "core_legal_issue": "Whether sellers committed \"Fraud\" as defined in the PSA by representing in § 4.10(a) that no Material Business Partner had made or proposed material changes to, or adverse modifications of, its relationship or course of dealing with the Company, where Payroc's undisclosed September 25, 2020 \"Go Forward Conditions\" email barred new NOB/free trial merchants effective November 1, 2020. Related issues: whether the buyer proved fraud damages, whether its non-Fraud indemnification claim was time-barred, and whether the sellers are entitled to release of the escrowed purchase price.",
+        "coverage_note": "",
+        "disposition": "judgment for defendant",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Judgment for Defendants on all claims and counterclaims. (1) Plaintiff failed to prove that § 4.10(a) was false, so no PSA-defined Fraud occurred. The Court relied on Anselmo's equity rollover, Payroc's $5 million post-closing investment, Payroc's testimony that nothing material changed, the Payroc Agreement's built-in discretion to limit merchants, the strong post-closing results, and contemporaneous merchant-level data showing few trial merchants; it found Gallagher's analysis unreliable and outcome-driven. Having found no falsity, the Court did not reach Defendants' other Fraud arguments (fn. 182). (2) Alternatively, even had Fraud been proven, Plaintiff failed to prove damages. Its EBITDA-comparison method could not separate the effect of the NOB restriction from intervening causes, including York's own failure to implement its post-closing plan, card-network scrutiny known pre-closing, and Visa's VAMP rule change. (3) Because there was no Fraud, Count II indemnification is barred by the undisputed failure to claim within the § 8.1(a) 18-month period. The Court declined to revisit its summary judgment ruling that § 8.6 bars the time limit in cases of PSA-defined Fraud. (4) On Defendants' counterclaims, the Tax Indemnity Escrow Funds were due for automatic release on November 17, 2023, because the May 2021 Notice raised no tax claim. The Chargeback and Indemnity Escrow Funds must also be released because the Notice did not show qualifying \"Bad Debt Losses\" and Plaintiff waived every defense other than Fraud. The Court did not decide Defendants' hearsay objection to the Mastercard notices, which did not factor into the decision (fn. 98). It assumed the objected-to exhibits were admissible per the Special Magistrate's Recommendation and Report, noting that Plaintiff's claims fail even if it prevailed on every evidentiary issue (fn. 147). The parties must notify the Court by letter within five days of any open issues. Otherwise they are to brief attorneys' fees and interest, or, if no such issues exist, submit a final form of order and judgment.",
+        "key_facts_and_concessions": [
+          "On September 25, 2020, Payroc's Chief Risk Officer Johnson emailed Rainwater \"Go Forward Conditions\" from Fifth Third: no new NOB/Free Trial merchants effective 11/1/2020, declining new-deal submission levels, and chargeback-rate targets. Rainwater forwarded the email to Hibbeler and Anselmo. It is undisputed that York was never told the Company had agreed to the NOB restriction. Johnson had written that the email was \"intended to be the base line for a discussion, not a mandate.\"",
+          "The Company's pre-closing merchant-level data, provided to York in diligence, showed only 45-46 of over 2,000 merchants onboarded in 2020 were trial merchants. In July 2020 Johnson called new NOB merchants \"dwindling\" and a \"[s]acrificial lamb ... that happens to not be producing much wool these days.\"",
+          "Anselmo, who received the text and email, rolled over his entire equity at closing. Payroc, which sent the Go Forward Conditions, invested $5 million in the Company on January 15, 2021.",
+          "Payroc's CEO Oberman testified that \"nothing material\" changed in the relationship and that the September 2020 communications were in the \"ordinary course of business.\" The Payroc Agreement never obligated Payroc to accept any number of merchants, and Bernstein admitted Anselmo had disclosed pre-close that Payroc might limit boarding.",
+          "Post-closing performance was strong: January 2021 was the \"Highest monthly Processing ever,\" Q1 2021 revenue was 25.9% over budget, and revenue was $2 million over budget by August 2021. Plaintiff's counsel acknowledged that a merchant's average life was about seven and a half months.",
+          "York never implemented its own post-closing plan to add low-risk merchants and a new sponsor bank. Visa tightened its VAMP rules in April 2021. Fifth Third wound down and then terminated the Company's portfolio in 2022, citing BRAM/GRIP violations, VAMP fraud dollars and gadget/electronics chargebacks.",
+          "Plaintiff offered no damages expert. Its benefit-of-the-bargain theory applied the closing EBITDA multiple to year-end 2022 trailing EBITDA and sought $59,485,367.04. Plaintiff had already recovered $15 million on its R&W policy.",
+          "There is no dispute that Plaintiff made no indemnification demand within the 18-month survival period (by May 17, 2022). The May 2021 Notice did not mention pre-closing taxes and did not show when the fined transactions occurred or whether the merchants were onboarded before closing."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A buyer alleging fraud in a no-material-change representation must prove materiality with evidence that outweighs contemporaneous company data and the counterparty's own conduct and testimony. Its damages model must isolate the harm caused by the specific undisclosed fact from known risks and post-closing events, such as its own failure to execute the post-closing plan and later rule changes. A claim notice meant to hold back escrow should invoke the specific escrow fund and plead the elements of the indemnified loss, such as when the transactions occurred and whether the merchants were onboarded before closing; an untimely or non-specific notice will not hold any fund it fails to address.",
+        "standard_of_review": "Bench trial; the Court as fact-finder assessed credibility and weighed testimony. Each party bore the burden of proving its claims, including damages, by a preponderance of the evidence; evidence in equipoise fails that burden."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405370"
+    }
+  ],
+  "ny_date": "2026-12-23"
+}
