@@ -378,6 +378,226 @@
         "standard_of_review": "Bench trial; the Court as fact-finder assessed credibility and weighed testimony. Each party bore the burden of proving its claims, including damages, by a preponderance of the evidence; evidence in equipoise fails that burden."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405370"
+    },
+    {
+      "case_id": "de-405390",
+      "court": "chancery",
+      "date": "2026-12-23",
+      "docket": "C.A. No. 2023-0150-JTL",
+      "judge": "Laster V.C.",
+      "name": "Wagner v. BRP Group, Inc.",
+      "ny_date": "2026-12-23",
+      "ny_processed_at": "2026-12-23T21:32:41-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Company's argument that the control-based method is improper because using market capitalization as an input \"produces distorting incentives\" toward large-cap targets: rejected. Benefit scaling with company size is inherent in Sugarland's benefit-conferred approach (as with M&A settlement premia), so the objection is really a call to overrule Sugarland, Goodrich and Americas Mining, which the Company did not justify.",
+          "Company's argument (citing Anderson Clayton) that the benefit is too uncertain to support a percentage award and that the Court should start from counsel's time and effort and apply a premium or discount: rejected. Delaware falls back to quantum meruit only when there is no yardstick for a therapeutic benefit, and the lodestar method has well-known flaws. Here an estimate is possible, and uncertainty is handled by awarding a conservative percentage.",
+          "Company's argument that a $124.95 million benefit cannot be the \"modest benefit\" the Supreme Court described: rejected. \"Modest\" is relative, and the highest benefit implied by the $650,000 request is $6.5 million, or 0.18% of market capitalization.",
+          "Company's argument that only hours through May 8, 2023 (adoption of the Consent Agreement) should count: rejected. The Consent Agreement did not moot the claims, Wagner prevailed on the merits, and her suit failed only after Moelis changed the voidness test.",
+          "Company's argument that 1,042.60 hours was excessive compared with Moelis and Seavitt: rejected. Even with discounted hours, the requested award would reflect a reasonable hourly rate.",
+          "Company's argument on reargument in the Supreme Court that Wagner's challenge was not meritorious when filed because Moelis merely confirmed existing law: denied by the Supreme Court without opinion as \"without merit.\""
+        ],
+        "authorities_cited": [
+          {
+            "authority": "BRP Gp., Inc. v. Wagner, 364 A.3d 695 (Del. 2026) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The action was meritorious when filed, the Company's remedial measures responded to the complaint, and the remand directed a fee based on any modest benefit achieved.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dover Hist. Soc'y, Inc. v. City of Dover Planning Comm'n, 902 A.2d 1084 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of the common-benefit exception.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sugarland Indus., Inc. v. Thomas, 420 A.2d 142 (Del. 1980)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Factors for quantifying a fee award; rejection of the lodestar method.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ams. Mining Corp. v. Theriault, 51 A.3d 1213 (Del. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Summary of the Sugarland factors; percentage-of-benefit approach with 10–15% for early-stage results; selecting the percentage is discretionary.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dollens v. Goosehead Ins., Inc., 365 A.3d 352 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Collected studies valuing voting rights; precedent $950,000 award under the control-based approach.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Seavitt v. N-Able, Inc., C.A. No. 2023-0326 (Del. Ch. Dec. 2, 2024) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent control-based award; the parties' later settlement fee of 7.3% of the low-end benefit was used as a benchmark percentage.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Goodrich v. E.F. Hutton Gp., Inc., 681 A.2d 1039 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The common-benefit doctrine rests on preventing unjust enrichment of free riders; rejection of the lodestar method.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Activision Blizzard, Inc. S'holder Litig., 124 A.3d 1025 (Del. Ch. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contingency is the second most significant Sugarland factor; complex litigation supports a higher fee.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Olson v. EV3, Inc., 2011 WL 704409 (Del. Ch. Feb. 21, 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent awards may be considered; hours worked serve as a crosscheck against windfalls.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Sauer-Danfoss Inc. S'holders Litig., 65 A.3d 1116 (Del. Ch. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The lodestar method encourages duplicative work and inflated hours; hours serve as a crosscheck.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sciabacucchi v. Salzberg, 2019 WL 2913272 (Del. Ch. July 8, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A court falls back to the quantum meruit lodestar approach only if it lacks any yardstick to value a therapeutic benefit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ernst & Young report on S&P 500 business lifespan; Mark J. Roe, Delaware's Shrinking Half-Life, 62 Stan. L. Rev. 126 (2009)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "A 15-year average lifespan and a roughly ten-year Delaware corporate half-life support an approximately 80% discount for a three-year remedy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Anderson Clayton S'holders Litig., 1988 WL 97480 (Del. Ch. Sep. 19, 1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Company relied on it for the view that a percentage award is inappropriate when the benefit is unquantifiable; the Court found the benefit here could be estimated.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Moelis & Co. v. W. Palm Beach Firefighters' Pension Fund, 360 A.3d 215 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Hypothetical-legal-significance test making such provisions voidable and subject to laches, which led to Wagner's concession.",
+            "role": "background"
+          },
+          {
+            "authority": "Wagner v. BRP Gp., Inc., 316 A.3d 826 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Prior merits ruling that the Challenged Provisions were invalid when the suit was filed.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. §§ 141(a), 142, 242",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Statutory bases of the original challenge to the Pre-Approval Requirements.",
+            "role": "background"
+          },
+          {
+            "authority": "W. Palm Beach Firefighters' Pension Fund v. Moelis & Co., C.A. No. 2023-0309 (Del. Ch. July 18, 2024) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Precedent $6 million control-based award, later vacated.",
+            "role": "background"
+          },
+          {
+            "authority": "In re The Mosaic Co. S'holder Litig., C.A. No. 6228 (Del. Ch. Sep. 15, 2011) (TRANSCRIPT); In re Expedia Gp. S'holders Litig. (Del. Ch. Jan. 19, 2022) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Voting restrictions valued at 3.5% of equity value; 1 to 5% of market capitalization as the ambient value of control.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Dell Techs. Inc. Class V S'holders Litig., 300 A.3d 679 (Del. Ch. 2023), aff'd, 326 A.3d 686 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Guideline ranges promote predictability; recovery as a percentage of equity value; rejection of the lodestar method.",
+            "role": "background"
+          },
+          {
+            "authority": "Avner Kalay, Oğuzhan Karakaş & Shagun Pant, The Market Value of Corporate Votes, 69 J. Fin. 1235 (2014)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Option-based method valuing votes at about 1.58% of equity value.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Compellent Tech., Inc. S'holder Litig., 2011 WL 6382523 (Del. Ch. Dec. 9, 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quantitative indications establish an order of magnitude rather than a precise result.",
+            "role": "background"
+          },
+          {
+            "authority": "Chen v. Howard-Anderson, 2017 WL 2842185 (Del. Ch. June 30, 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Underenforcement of corporate law at smaller companies.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "On remand from the Supreme Court, which reversed Vice Chancellor Laster's merits ruling as moot after Wagner conceded laches post-Moelis but held her claim meritorious when filed, Wagner sought $650,000 for the benefit created by the Company's Consent Agreement and Bylaw Amendment; the Company argued for at most $125,000. The Court valued the governance benefit with control-based proxies tied to market capitalization, discounted for the remedy's roughly three-year life, and found the request at the low end of the implied range. Applying the remaining Sugarland factors, the Court rejected the Company's attacks on market-cap scaling, its preference for the lodestar method, and its argument that the Supreme Court's word \"modest\" forbade the calculation.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 20
+        },
+        "core_legal_issue": "On remand from a Supreme Court reversal for mootness (after the plaintiff conceded that laches barred her claims following Moelis), how to size a common-benefit fee for the \"modest benefit achieved through the consent agreement and bylaw amendment.\" The specific questions were whether the Court could value that governance benefit using control-based proxies keyed to market capitalization, discounted for the remedy's three-year life, rather than starting from counsel's lodestar.",
+        "coverage_note": "Scanned PDF with no text layer: Claude transcribed the opinion from its page images before summarizing, so quotations and citations rest on that transcription.",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Defendants' more productive lever is duration: the Court cut the benefit by about 80% because the remedy was unwound after three years.",
+              "evidence": "\"A conservative estimate for the discount warranted for a three-year duration... around 80%\"; \"Normally, a court assumes that the benefit conferred will not be undone\"; the Company argued for at most $125,000.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court did apply an 80% discount for duration but still found the request reasonable and rejected the Company's arguments; the duration discount did not defeat the award, and it used control proxies rather than lodestar.",
+              "problem": "The Court's duration discount still left the range encompassing the $650,000 award and gave the Company no reduction in the fee, since the discounted indicative range supported the request, so calling duration the more productive lever is unsupported.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion granted; the Company must pay $650,000 in attorneys' fees and expenses within thirty days. The common-benefit elements were met: the Supreme Court held the action meritorious when filed; the Consent Agreement and Bylaw Amendment conferred a substantial benefit for over three years; and the suit was the sole cause. Applying control-based proxies (1%, 3.5% and 5% of the $3.57 billion market capitalization), the Court capped the percentage at 10% because the remedy came early. Because the Company unwound the measures after about three years, the Court discounted the benefit by roughly 80% against an assumed indefinite duration, yielding indicative awards of $540,000 to $2.5 million. The $650,000 request sat at the low end of that range. Full contingency supported a benefit-based award, the lodestar crosscheck showed a reasonable $616 effective hourly rate, and neither complexity nor counsel's standing warranted adjustment. The Court rejected the Company's objections to the market-cap-based method, its push for a lodestar-first approach, its reading of \"modest,\" and its proposed cutoff of hours at May 8, 2023.",
+        "key_facts_and_concessions": [
+          "The Supreme Court (Wagner Supreme) held that \"[a]t the time Wagner filed suit, she had a meritorious facial invalidity claim\" and that the Company responded by implementing the Consent Agreement and Bylaw Amendment \"intending to moot her claims.\" It remanded to \"determine a fee award based on any modest benefit achieved through the consent agreement and bylaw amendment,\" and later denied the Company's reargument motion as \"without merit.\"",
+          "After Moelis, Wagner conceded that laches barred her claims, which mooted the case. The Court notes the concession was correct for the Section 141(a) challenge, but \"[r]easonable minds could disagree\" whether it was correct for the Section 142 and 242 challenges.",
+          "The Consent Agreement and Bylaw Amendment remained in place for just over three years, giving the independent directors freedom to decide matters covered by all twelve Pre-Approval Requirements. Not until June 30, 2026, after the Supreme Court's decision, did the Company disclose that it terminated the Consent Agreement, eliminated the Bylaw Amendment and disbanded the Independent Committee (per its July 30, 2026 Form 10-Q).",
+          "The Company's market capitalization is $3.57 billion, implying benefits of $35.7 million (1%), $124.95 million (3.5%) and $178.5 million (5%). The Company implemented the remedial measures early in the case, so the award warrants at most 10% of the benefit.",
+          "Applying an 80% discount for the three-year duration (against a 15-year average business lifespan) reduced the low-end benefit to $7.4 million and the mid-point benefit to $24.99 million. That produced indicative awards of $540,000 to $740,000 (low end) and $1.8 million to $2.5 million (mid-point).",
+          "Wagner requested $650,000; the Company contended the award should be at most $125,000.",
+          "Wagner's counsel litigated on a fully contingent basis and recorded 1,042.60 hours through June 11, 2024 (lodestar of $644,030.50, excluding appeal time). After deducting $7,263.30 in expenses, the requested award implies an effective hourly rate of $616, which the Court found reasonable.",
+          "The Court's prior $2.4 million award was vacated when the Supreme Court reversed the merits decision, requiring a new award."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "In mootness-fee disputes over governance remedies that shift control, expect this Court to value the benefit with control-based market-cap proxies rather than start from lodestar. Defendants' more productive lever is duration: the Court cut the benefit by about 80% because the remedy was unwound after three years. Plaintiffs should keep requests at the low end of the proxy-implied range and document full contingency.",
+        "standard_of_review": "Common-benefit exception elements (meritorious when filed, substantial benefit to an ascertainable group, causation) under Dover Hist. Soc'y; amount set in the Court's equitable discretion under the Sugarland factors."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405390"
     }
   ],
   "ny_date": "2026-12-23"
