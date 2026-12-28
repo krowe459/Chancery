@@ -2587,13 +2587,27 @@
       "name": "Wagner v. BRP Group, Inc.",
       "processed_at": "2026-12-23T21:32:41-05:00",
       "status": "ok"
+    },
+    "de-405410": {
+      "court": "chancery",
+      "docket": "2025-0314-KHL",
+      "name": "Robert Garfield v. William Wang, et al.",
+      "processed_at": "2026-12-28T16:29:12-05:00",
+      "status": "ok"
+    },
+    "de-405420": {
+      "court": "superior",
+      "docket": "K26C-08-004 RLG",
+      "name": "MacVeigh v. Christiana Care Health Services, Inc.",
+      "processed_at": "2026-12-28T16:29:12-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-23T21:32:41-05:00",
+  "last_checked_ny": "2026-12-28T16:29:12-05:00",
   "page_hashes": {
-    "chancery": "ffed741e536bc0a86092abab2477ba5857c468d7f84b520abf659da92583d083",
-    "superior": "a46b65908e79c4be6a6e6c1eba2237c99cd39cfb526624d938660dc2985d8967",
+    "chancery": "976f652ace0c8f7835d61c4213e4ef404014a0abeb1a203584cc501fda432a7f",
+    "superior": "7aaf9111c910c93873aa8ba2c6188e3c7ebb6610fe9932357adfebf6bdcbbbc5",
     "supreme": "b2352493c7ee513f4a9e5a384f216bd336a057964ca691cfd9b31d9345b64137"
   }
 }
