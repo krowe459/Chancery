@@ -415,6 +415,483 @@
         "standard_of_review": "Supr. Ct. R. 42(b). The order must decide \"a substantial issue of material importance that merits appellate review before a final judgment.\" If it does, the Court weighs the eight Rule 42(b)(iii)(A)-(H) factors to decide whether substantial benefits outweigh the costs of interlocutory review. Interlocutory appeals \"should be exceptional, not routine,\" and if the balance is uncertain the trial court should refuse certification."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405430"
+    },
+    {
+      "case_id": "de-405450",
+      "court": "chancery",
+      "date": "2026-12-28",
+      "docket": "2026-0327-LWW",
+      "judge": "Will V.C.",
+      "name": "Regulus Global LLC v. Joe Musselman, et al.",
+      "ny_date": "2026-12-29",
+      "ny_processed_at": "2026-12-29T13:49:40-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Regulus's argument that Hendrickson acted in bad faith by refusing to consider and disparaging its offer: rejected. The Complaint admits he voted to move forward with it, and the allegation that \"members of the Board\" disparaged the proposal is impermissible group pleading that never identifies Hendrickson or what he said.",
+          "Regulus's argument that the Board had no good-faith basis to resist its \"lifeline\" offer given Union's cash needs: rejected. Directors retain latitude over financing even in distress, and the offer was conditioned on ceding control.",
+          "Regulus's argument that Hendrickson's stated concern for BVVC's and Musselman's financial interests showed disloyalty: rejected. The proposal required BVVC's consent, which BVVC never gave, and would have affected Musselman's shares and indemnification rights. Concern about those interests, and pursuing alternative financing while consent was outstanding, does not support an inference that he advanced them at Union's expense.",
+          "Regulus's argument that Hendrickson's service as sole Special Committee member despite BVVC ties exposed him to liability: rejected. Conflicts are not a cause of action, and no harmful Special Committee action was identified. Regulus's criticism that the Committee failed to resolve conflicts (fn. 118) was unpleaded and not considered.",
+          "Regulus's argument that withholding planning and investor materials from Pompeo showed bad faith: rejected. The Court assumed Pompeo was entitled to the materials, but found no particularized facts about BVVC's directive or the circumstances of the refusal, and no explanation of harm to Union rather than to Pompeo personally.",
+          "Regulus's reliance on Paron Capital Management v. Crombie for loyalty liability for failing to correct known misstatements: distinguished. Paron involved a fiduciary's own false statements to beneficiaries who relied on them. Here BVVC and Musselman prepared the deck, it was aimed at prospective noteholders to whom Hendrickson owed no duties, and no facts showed his role in preparing or disseminating it.",
+          "Regulus's argument at oral argument that it need not establish damages at the pleading stage: rejected. Even accepting that premise, the Complaint identifies no investor complaint, regulatory inquiry or loss to Union, and its allegation of exposure \"on a rolling basis\" is conclusory.",
+          "Regulus's argument that Hendrickson's post-appointment conduct (resisting the proposal, voicing concern for BVVC's and Musselman's interests, withholding information) showed lack of independence: rejected as circular. Conduct can illuminate an existing relationship but cannot supply the conflict itself.",
+          "Regulus's emphasis that Hendrickson's BVVC ties were not disclosed to Union's investors: rejected. Concealment may suggest materiality to investors but says little about materiality to Hendrickson.",
+          "Regulus's answering-brief argument that Hendrickson's Navy \"government salary\" made BVVC compensation more valuable to him: rejected as unpleaded and conclusory, absent facts on his income or assets."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "United Food & Com. Workers Union v. Zuckerberg, 262 A.3d 1034 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Three-part, director-by-director demand futility test; exculpated care claims do not neutralize director discretion; independence challenges must satisfy a materiality standard.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 23.1",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "A derivative plaintiff must state with particularity its efforts to obtain board action or its reasons for not making them.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(7)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Union's charter exculpation limited the relevant threat of liability to non-exculpated loyalty claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Cornerstone Therapeutics Inc. S'holder Litig., 115 A.3d 1173 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Against exculpated directors, plaintiff must plead a loyalty breach: self-interest, acting to advance an interested party from whom the director lacks independence, or bad faith.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "McElrath v. Kalanick, 224 A.3d 982 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Pleading bad faith in the demand futility context is a \"high hurdle.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Equity-Linked Invs., L.P. v. Adams, 705 A.2d 1040 (Del. Ch. 1997)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Even near insolvency, directors may choose among financing alternatives and weigh the identity and incentives of a prospective controller.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re ProAssurance Corp. S'holder Deriv. Litig., 2023 WL 6426294 (Del. Ch. Oct. 2, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Generalized group-conduct allegations are insufficient under Rule 23.1.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Hennessy Cap. Acq. Corp. IV S'holder Litig., 318 A.3d 306 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "\"Conflicts are not a cause of action.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Beam v. Stewart, 845 A.2d 1040 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A director lacks independence only if so beholden to an interested party that the director's discretion is sterilized; conduct on that party's behalf does not alone establish this.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Tyson Foods, Inc. Consol. S'holder Litig., 919 A.2d 563 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Inferring lack of independence from approval of the challenged conduct is circular.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Khanna v. McMinn, 2006 WL 1388744 (Del. Ch. May 9, 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Advisory board service does not impugn independence absent particularized allegations of responsibilities, compensation or materiality.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Zimmerman ex rel. Priceline.com, Inc. v. Braddock, 2002 WL 31926608 (Del. Ch. Dec. 20, 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Passive investment in an entity controlled by the interested party does not, without more, defeat independence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Paron Cap. Mgmt., LLC v. Crombie, 2012 WL 2045857 (Del. Ch. May 22, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Liability for a fiduciary's knowing failure to correct the fiduciary's own false statements to relying beneficiaries; the Court also found instructive Paron's denial of unripe damages for potential investor claims.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Leo Invs. H.K. Ltd. v. Tomales Bay Cap. Anduril III, L.P., 365 A.3d 274 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Supreme Court distinguished Paron as involving misrepresentations that served the defendant's own interests.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Walt Disney Co. Deriv. Litig., 906 A.2d 27 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Categories of bad faith, including conscious disregard of a known duty.",
+            "role": "background"
+          },
+          {
+            "authority": "Stone v. Ritter, 911 A.2d 362 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Conscious disregard of a known duty to act can constitute bad faith.",
+            "role": "background"
+          },
+          {
+            "authority": "Simons v. Cogan, 549 A.2d 300 (Del. 1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Convertible debt holders are creditors protected by contract until conversion.",
+            "role": "background"
+          },
+          {
+            "authority": "Wis. Laborers' Pension Fund v. Joshi, 2026 WL 2740151 (Del. Ch. Sept. 16, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A \"Senior Advisor\" role is not material absent allegations of compensation in context.",
+            "role": "background"
+          },
+          {
+            "authority": "Friedman v. Dolan, 2015 WL 4040806 (Del. Ch. June 30, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dependence cannot be inferred from retirement or non-profit employment alone.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Walt Disney Co. Deriv. Litig., 731 A.2d 342 (Del. Ch. 1998)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rejected inferring lack of independence from compensation that dwarfs an outside salary.",
+            "role": "background"
+          },
+          {
+            "authority": "In re MFW S'holders Litig., 67 A.3d 496 (Del. Ch. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Materiality is inherently comparative.",
+            "role": "background"
+          },
+          {
+            "authority": "Orman v. Cullman, 794 A.2d 5 (Del. Ch. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "New facts in briefs are not considered on a motion to dismiss.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Xura, Inc. S'holder Litig., 2019 WL 3063599 (Del. Ch. July 12, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Information-and-belief allegations are no substitute for well-pled facts.",
+            "role": "background"
+          },
+          {
+            "authority": "Ellis v. Gonzalez, 2018 WL 3360816 (Del. Ch. July 10, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Mere committee membership does not support an inference of disloyalty.",
+            "role": "background"
+          },
+          {
+            "authority": "Rales v. Blasband, 634 A.2d 927 (Del. 1993)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Directors are presumed independent; plaintiff must show its claims have some merit.",
+            "role": "background"
+          },
+          {
+            "authority": "Brehm v. Eisner, 746 A.2d 244 (Del. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 23.1 requires stringent factual particularity.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. §§ 141(a), 142(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Board management authority includes litigation decisions and officer selection (Somerindyke removal, fn. 102).",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 220(d)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Directors' broad rights to corporate information.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Regulus Global LLC, a roughly 38% investor in Union Technologies, sued Union's current and former directors and officers and BVVC (the venture fund led by Union co-founder Musselman) derivatively for breach of fiduciary duty, without making demand on Union's three-member Board. Vice Chancellor Will granted defendants' Rule 23.1 motions because futility turned only on Independent Director Hendrickson, against whom Regulus pleaded no particularized non-exculpated bad-faith claim, whether over the financing proposal, governance matters or the misleading investor deck. Regulus also failed to plead that Hendrickson's former BVVC advisory role and LP interests were material to him. Count III, a direct fraud claim, was not challenged and remains pending.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 28
+        },
+        "core_legal_issue": "Whether demand was excused under Zuckerberg for Regulus Global LLC's derivative fiduciary duty claims (Counts I and II), where futility on Union's three-member Board turned solely on Independent Director Brian Hendrickson, and Regulus contended that he faced a substantial likelihood of non-exculpated (bad-faith) liability and lacked independence from Musselman and BVVC.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Defendants' motions to dismiss Counts I and II under Rule 23.1 granted; the Court did not reach the Rule 12(b)(6) arguments, and Count III remains pending. On substantial likelihood of liability, Regulus alleged no adverse self-interest and failed to plead lack of independence, leaving only bad faith, which it did not plead with particularity. (1) On the financing proposal, the Complaint admits Hendrickson voted to move forward with it. Disparagement allegations were group pleading. Directors may weigh the cost of ceding control even in distress. Concern for BVVC's and Musselman's interests made sense given the conceded need for BVVC's consent. (2) Special Committee service alone creates no liability. On withholding information from Pompeo, the Court assumed Pompeo's entitlement but found no particularized facts of bad faith or harm to Union. (3) On the slide deck, the Court called the allegations \"troubling\" and accepted that Hendrickson knew of the falsity, but found no particularized facts of conscious disregard of a known duty. The Complaint did not describe his role in preparing or disseminating the deck, and alleged only unasserted, conclusory future exposure rather than harm to Union. On independence, the Court assumed Musselman and BVVC were interested. It held that Hendrickson's recent advisory role, carried interest pleaded on information and belief, and retained LP interests were not shown to be material to him, because nothing was pleaded about amounts or his finances. His post-appointment conduct could not supply the conflict. Because Hendrickson and Merendino formed a disinterested, independent majority, demand was not excused and Regulus lacks derivative standing.",
+        "key_facts_and_concessions": [
+          "At filing, the Board was Hangebrauck, Hendrickson and Merendino. Defendants did not contest that Hangebrauck could not impartially consider a demand, and Regulus did not question Merendino's ability to do so, so futility turned on Hendrickson.",
+          "Regulus did not contend that Hendrickson received a material personal benefit. Union's charter exculpates directors to the fullest extent permitted by 8 Del. C. § 102(b)(7), so only a non-exculpated loyalty claim could count.",
+          "The Complaint acknowledges that the Board, including Hendrickson, voted unanimously on January 13, 2026 to move forward with Regulus's $30 million proposal. Counsel exchanged draft transaction documents, and Regulus withdrew the offer on January 22.",
+          "Regulus conceded that its proposal required BVVC's approval, which BVVC never gave. The proposal sought majority voting control and step-in rights under the Carrollton Facility lease, and would have required Musselman to surrender preferred shares carrying special voting rights.",
+          "Hendrickson joined the Board on December 15, 2025, less than three months before the Complaint was filed and after most of the challenged events.",
+          "The investor slide deck was prepared by BVVC and Musselman. When Merendino confronted Hendrickson in February 2026 (the Court read the Complaint's \"2025\" as 2026, fn. 67), Hendrickson allegedly acknowledged the misstatements were false but refused to correct them because \"he did not think investors believed them.\" The only harm alleged to Union was potential future shareholder claims and regulatory action.",
+          "Hendrickson was a \"Senior Advisor\" on BVVC's advisory board until days before his appointment. He forfeited his interest in BVVC Fund I VP, LLC to Musselman but retained LP interests in BVVC Fund I and BVVC SPV I. The carried-interest allegation was made only on information and belief, with no facts on amounts or on his finances.",
+          "Defendants did not seek dismissal of Count III, the direct fraudulent inducement claim against Musselman and SPV IX."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where futility turns on a single swing director with prior ties to an interested party, plead with particularity the size of that director's compensation and investments relative to the director's personal finances, and that director's specific conduct, rather than group allegations or inferences from the challenged acts. A theory based on a director's failure to correct misstatements needs facts on that director's role in preparing or disseminating them and concrete harm to the corporation, not speculative future claims.",
+        "standard_of_review": "Ct. Ch. R. 23.1 demand futility under the three-part, director-by-director and claim-by-claim United Food & Commercial Workers Union v. Zuckerberg test. Plaintiff must plead particularized facts. The Court draws reasonable inferences from those facts in plaintiff's favor but does not credit conclusory allegations."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405450"
+    },
+    {
+      "case_id": "de-405470",
+      "court": "superior",
+      "date": "2026-12-28",
+      "docket": "N26C-02-610 KMM CCLD",
+      "judge": "Miller J.",
+      "name": "Cordance Operations, LLC v. Neatoscan, Inc., et al.",
+      "ny_date": "2026-12-29",
+      "ny_processed_at": "2026-12-29T13:49:40-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Wagner's and Gutzke's group-pleading argument (fraud must be pleaded defendant by defendant): rejected; group pleading is disfavored but permitted where defendants have notice, and each Shareholder made the APA representations jointly and severally (ITW Global and SwervePay distinguished).",
+          "Heitke's argument that no facts support his knowledge and that allegations about him concern post-Closing conduct: rejected; the alleged defects were built into the Platform pre-Closing, making it reasonably conceivable that those who wrote and maintained the code were in a position to know.",
+          "Seller's argument that, absent pleaded scienter of any agent, the claim against the company fails: rejected; Heitke's pleaded position to know is imputed to Seller and, by contract, to all Seller Parties.",
+          "Defendants' anti-bootstrapping argument (fraud repackages contract claim and seeks identical damages): rejected; Cordance pleaded knowingly false contractual representations and seeks rescissory damages.",
+          "Cordance's argument that conspiracy scienter is not subject to heightened pleading and was adequately alleged: rejected; allegations that defendants \"worked together\" and \"understood and agreed\" are conclusory, and every alleged conspirator is directly liable.",
+          "Claimants' prevention-doctrine argument that Cordance's post-Closing conduct excused nonoccurrence of the Earnout Thresholds: rejected; the preventing conduct must itself breach an express or implied term, and none was pleaded.",
+          "Claimants' argument that the APA's silence on post-Closing management is a gap the implied covenant fills to bar arbitrary or bad-faith control: rejected; the merger, lead generation and Grundeman issues were discussed but left out of the APA, and bad faith was pleaded only in conclusory terms.",
+          "Claimants' reliance on Jiggy Puzzles: rejected; that ruling rested on record evidence of intent to evade an earnout, which Claimants did not plead.",
+          "Claimants' argument that the § 2.6.8 reporting failures support nominal damages and a declaration of breach: rejected; nominal damages do not excuse pleading a harm arising from the breach.",
+          "Claimants' argument that § 8.2 is a mere integration clause and § 3.25 \"does not mention reliance at all\": rejected; read together they are a clear anti-reliance provision, and no negative phrasing or magic words are required."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "APA § 3",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Seller Parties jointly and severally made the representations, putting each Shareholder on notice and supporting contractual imputation of knowledge.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "APA §§ 3.25 and 8.2",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "No Seller Party received representations from Buyer other than those in the APA; the APA is the entire agreement and supersedes prior understandings. Read together, a clear anti-reliance provision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Prairie Cap. III, L.P. v. Double E Hldg. Corp., 132 A.3d 35 (Del. Ch. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An exclusive-representations clause plus an integration clause can add up to a clear anti-reliance clause; no magic words are needed; pleading fraud on contractual representations is relatively easy.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "ChyronHego Corp. v. Wight, 2018 WL 3642132 (Del. Ch. July 31, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A no-other-representations provision read with an integration clause is a clear statement that no extra-contractual representations were relied upon.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lineup Sys. Corp. v. Lee Enters. Inc., 2026 WL 882749 (Del. Super. Mar. 31, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraud pleading requires facts showing the matter was knowable and the defendant was in a position to know it; justifiable reliance can be contractually barred.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Diem-II, LLC v. Maisonette Inc., 2026 WL 922982 (Del. Ch. Apr. 6, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The position-to-know test describes allegations making knowledge reasonably conceivable; insiders' knowledge is imputed to the company.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "River Valley Ingredients, LLC v. Am. Proteins, Inc., 2021 WL 598539 (Del. Super. Feb. 4, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Group pleading is permissible so long as individual defendants are on notice of the claims.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Levy Fam. Invs., LLC v. Oars + Alps LLC, 2022 WL 245543 (Del. Ch. Jan. 27, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A well-pleaded knowingly false contractual representation made to induce reliance avoids the anti-bootstrapping rule.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Parfi Holding AB v. Mirror Image Internet, Inc., 794 A.2d 1211 (Del. Ch. 2001)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Civil conspiracy imputes liability to non-parties to the tort; there is no imputational net to cast over those already directly liable.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Facilities Hldgs., LLC v. ASM Global Parent, LLC, 364 A.3d 254 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The prevention doctrine excuses a condition only where the preventing conduct is itself a breach of an express or court-supplied term.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant is a limited, cautious gap-filler reaching discretionary authority or unanticipatable developments; hindsight cannot correct oversight.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Feeney Brothers Excavation Trust v. Artera Servs. Holdco, LLC, 2026 WL 2211388 (Del. Ch. Aug. 7, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Parties who wanted protection against discussed risks should have bargained for it; conclusory bad-faith allegations, implying a buyer undermined its own business, are rejected.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "ITW Global Invs. Inc. v. Am. Indus. Partners Cap. Fund IV, L.P., 2015 WL 3970908 (Del. Super. Jan. 24, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraud claims against non-signatory managers were dismissed for lack of knowledge allegations; here, each individual made the representations jointly and severally.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "In re SwervePay Acquisition, LLC, 2022 WL 3701723 (Del. Ch. Aug. 26, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An email statement could not be imputed to buyers who did not send it; here, the representations are contractual and joint and several.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Jiggy Puzzles, LLC v. Steelhead Acquisition EE, Inc., 2026 WL 465112 (Del. Super. Feb. 18, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant claim survived on record evidence of a plan to evade an earnout; operational decisions alone that diminish profits are not a breach.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Monica v. Delta Data Software, Inc., 2026 WL 370756 (Del. Super. Feb. 10, 2026); Am. Cap. Acquisition P'rs, LLC v. LPL Hldgs., Inc., 2014 WL 354496 (Del. Ch. Feb. 3, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited \"cf.\" as cases pleading deliberate action to avoid or minimize earnout payments.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Gerber v. Enter. Prods. Holdings, LLC, 67 A.3d 400 (Del. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The implied covenant does not require loyalty to the counterparty.",
+            "role": "background"
+          },
+          {
+            "authority": "Anschutz Corp. v. Brown Robin Cap., LLC, 2020 WL 3096744 (Del. Ch. June 11, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Contractual promises sound in contract, but knowingly false representations may support fraud.",
+            "role": "background"
+          },
+          {
+            "authority": "WIA Hldgs. LLC v. Scottish Am. Cap. LLC, 2026 WL 147457 (Del. Ch. Jan. 20, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contemporaneous fraud claim must seek qualitatively different damages.",
+            "role": "background"
+          },
+          {
+            "authority": "Perfect Game Inc. v. Rise 2 Greatness Found., 2025 WL 1555003 (Del. Super. June 2, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A breach of contract claim must include a factual basis for damages.",
+            "role": "background"
+          },
+          {
+            "authority": "Super. Ct. Civ. R. 9(b) and 12(b)(6); Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Holdings LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Pleading standards for dismissal and for fraud.",
+            "role": "background"
+          },
+          {
+            "authority": "Great Hill Equity P'ners IV, LP v. SIG Growth Equity Fund I, LLLP, 2014 WL 6703980 (Del. Ch. Nov. 26, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of civil conspiracy; a confederation may be pleaded by inference.",
+            "role": "background"
+          },
+          {
+            "authority": "Abry Partners V, L.P. v. F & W Acquisition LLC, 891 A.2d 1032 (Del. Ch. 2006); Kronenberg v. Katz, 872 A.2d 568 (Del. Ch. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Only clear anti-reliance clauses bar fraud claims based on extra-contractual statements.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Cordance Operations, LLC, which bought Neatoscan's assets under an APA with an up-to-$10.5 million earnout, sued Seller and its four Shareholders for fraudulent inducement, breach of contract and civil conspiracy, and Shareholders Wagner and Gutzke counterclaimed for breach of contract, breach of the implied covenant and fraudulent inducement. On cross-motions to dismiss, the Superior Court (CCLD) sustained the fraud claim because the Shareholders made the representations jointly and severally, pre-Closing knowledge was reasonably conceivable and imputed, and rescissory damages distinguished it from the contract claim. It dismissed the conspiracy claim because all alleged conspirators were directly liable and the allegations were conclusory. It dismissed all counterclaims for want of a breached express or implied term or pleaded harm, and because the APA's no-other-representations and integration clauses together barred reliance on extra-contractual statements.",
+        "citation_check": {
+          "not_checked": 2,
+          "not_found": 0,
+          "verified": 21
+        },
+        "core_legal_issue": "Whether (i) a buyer's fraudulent-inducement claim based on APA representations made \"jointly and severally\" by Seller and its Shareholders was pleaded with Rule 9(b) particularity against each Seller Party and escapes the anti-bootstrapping rule; (ii) a civil conspiracy claim lies against defendants who would be directly liable for the underlying fraud; and (iii) earnout counterclaims stated breach of contract, implied covenant or fraud claims where the APA contains no post-Closing operating covenant and pairs a \"no representations received\" clause (§ 3.25) with an integration clause (§ 8.2).",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Defendants' motions to dismiss Count I (fraudulent inducement) denied: the APA representations were made jointly and severally, so each Seller Party had notice. The alleged pre-Closing defects in source code, backup and recovery, and licensing make it reasonably conceivable that those who wrote and maintained the code knew the representations were false, and at least Heitke's pleaded position to know is imputed to Seller and, by contract, all Seller Parties. The anti-bootstrapping rule does not apply because knowingly false representations are pleaded and rescissory damages are sought. Motions as to Count III (civil conspiracy) granted: every alleged conspirator would be directly liable, and the confederation allegations are conclusory; the Court did not reach Defendants' remaining conspiracy arguments, including the intra-corporate doctrine (fn. 112). Cordance's motions to dismiss the Counterclaims granted and the Counterclaims dismissed. No express term was breached apart from § 2.6.8 reporting. The implied covenant cannot supply terms on issues discussed but omitted, and bad faith was pleaded only conclusorily, so the prevention doctrine cannot apply. The reporting claim fails for lack of pleaded harm, nominal damages notwithstanding. The fraud counterclaim is barred because §§ 3.25 and 8.2 together constitute a clear anti-reliance provision.",
+        "key_facts_and_concessions": [
+          "APA § 3: the Seller Parties (Seller and the Shareholders) \"jointly and severally represent and warrant\" to Cordance, and the Shareholders joined the APA \"[a]s a material inducement\" to Cordance.",
+          "Almost immediately after Closing the Platform froze or crashed on nearly every update; the source code was \"impenetrable to anyone except the people who wrote the code,\" and its annotations \"cheekily apologized to future developers.\"",
+          "Cordance had to hire a former Neatoscan support manager familiar with \"Defendant Heitke's programming code\" to reconstruct documentation from memory; Heitke allegedly used exclusive knowledge to make temporary fixes post-Closing.",
+          "When ransomware struck in October 2024, primary and backup servers were linked in the same server room and there were no recovery plans or adequate backup; software and server licenses were \"long expired or had never been secured.\"",
+          "Cordance seeks rescissory damages on its fraud claim, which the Court found unavailable on breach of contract.",
+          "Wagner repeatedly raised concerns during negotiations about merging Upright Labs with Neatoscan, and Schwimer discussed the merger, lead generation and Grundeman's retention on \"numerous calls,\" yet none was addressed in the APA; Cordance announced the merger the day after Closing.",
+          "Claimants acknowledged Cordance was not obligated, contractually or through the implied covenant, to manage the assets to maximize the Earnout Payment (fn. 144); they received $1.9 million of a possible $10.5 million.",
+          "Claimants did not allege a breach of § 2.6.9, any failure to produce annual reports, any miscalculation of an Earnout Payment, or that metrics were met but payment withheld."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Earnout sellers who raise concerns in negotiations about post-closing integration, staffing or sales investment should secure express covenants or representations in the agreement, because the implied covenant will not supply protection for issues discussed but omitted, and absent pleaded facts of intent to evade the earnout, operational complaints will not survive. A clause stating a party \"has [not] received\" extra-contractual representations, paired with an integration clause, can bar fraud claims even without the word \"reliance.\"",
+        "standard_of_review": "Super. Ct. Civ. R. 12(b)(6) reasonable conceivability (accept well-pleaded facts, draw reasonable inferences, reject conclusory allegations); Super. Ct. Civ. R. 9(b) particularity for fraud, with knowledge and state of mind averable generally."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405470"
     }
   ],
   "ny_date": "2026-12-28"

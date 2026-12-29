@@ -2588,6 +2588,13 @@
       "processed_at": "2026-12-23T21:32:41-05:00",
       "status": "ok"
     },
+    "de-405400": {
+      "court": "supreme",
+      "docket": "493, 2026",
+      "name": "Riley Brooks v. Benjamin Brooks",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "out_of_scope"
+    },
     "de-405410": {
       "court": "chancery",
       "docket": "2025-0314-KHL",
@@ -2615,13 +2622,48 @@
       "name": "Eric Sanchez v. Quickserve AI, Inc.",
       "processed_at": "2026-12-28T23:38:51-05:00",
       "status": "ok"
+    },
+    "de-405450": {
+      "court": "chancery",
+      "docket": "2026-0327-LWW",
+      "name": "Regulus Global LLC v. Joe Musselman, et al.",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "ok"
+    },
+    "de-405460": {
+      "date": "2026-12-17",
+      "docket": "C.A. No. 2026-1188-TJF",
+      "name": "Andrew Warner v. Mobileum, Inc.",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "skipped_old"
+    },
+    "de-405470": {
+      "court": "superior",
+      "docket": "N26C-02-610 KMM CCLD",
+      "name": "Cordance Operations, LLC v. Neatoscan, Inc., et al.",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "ok"
+    },
+    "de-405480": {
+      "court": "superior",
+      "docket": "K26C-01-003 NEP",
+      "name": "Marquisa Edmond v. Bayhealth Medical Center INC. d/b/a Bayhealth Hospital et al.",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405490": {
+      "court": "superior",
+      "docket": "N25C-07-113 MAH",
+      "name": "TI Independence v. East Side Maintenance Corp.",
+      "processed_at": "2026-12-29T13:49:40-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-28T23:38:51-05:00",
+  "last_checked_ny": "2026-12-29T13:49:40-05:00",
   "page_hashes": {
-    "chancery": "5c42dab200399f9f9d002e9a894302d66fd2617f71d101cb709f4cd715581ff8",
-    "superior": "7aaf9111c910c93873aa8ba2c6188e3c7ebb6610fe9932357adfebf6bdcbbbc5",
-    "supreme": "b2352493c7ee513f4a9e5a384f216bd336a057964ca691cfd9b31d9345b64137"
+    "chancery": "43437c4f3edd512feef41742301caca99a624c1ed15f3d03776eadfd4051ef22",
+    "superior": "c50e5a82961bb76d5306528aec9e98bb16cea17807c1ecffad6c2b4032b0f84a",
+    "supreme": "8205e207e04ee92b056bd137f238b53b1525999ba2a78140d2a9ee2571aad2fc"
   }
 }
