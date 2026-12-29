@@ -1,4 +1,421 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-405440",
+      "court": "chancery",
+      "date": "2026-12-28",
+      "docket": "C.A. No. 2026-0799-LM",
+      "judge": "Mitchell M.",
+      "name": "Eric Sanchez v. Quickserve AI, Inc.",
+      "ny_date": "2026-12-28",
+      "ny_processed_at": "2026-12-28T23:38:51-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Mr. Sanchez's purposes of investigating fiduciary breach and mismanagement: rejected. His pay-reduction, termination and investor-pressure concerns arise principally from his former employment and his status as a contracting party to the March Purchase Agreement, not his status as a stockholder.",
+          "Mr. Sanchez's reliance on the increase in authorized shares, the alleged undocumented equity transactions, and the funding and repurchase communications: rejected. These bear a closer relationship to stockholder status, but on this record they lack a sufficient evidentiary basis to infer possible wrongdoing.",
+          "Quickserve's challenge to Mr. Sanchez's purposes, as applied to valuation: rejected. Valuation of the shares he presently holds of record is a proper purpose and does not require deciding the validity of the Repurchase.",
+          "Quickserve's request for an attorneys' eyes only restriction: rejected. It would bar a self-represented litigant from reviewing the records ordered for his valuation purpose and is not warranted on this record.",
+          "Mr. Sanchez's request for current and prior bylaws and incorporated documents (Category 3): denied. He tied them only to authorization and governance, not valuation, and prior versions fall outside § 220(a)(1).",
+          "Mr. Sanchez's request for all written communications to stockholders (Category 8): denied as not specifically related to valuation. He identified no communication containing material valuation information unavailable in the other records ordered.",
+          "Mr. Sanchez's request for 'all materials' given to the Board in connection with 'any action' (Category 5): denied as overbroad beyond capitalization-related materials. Fairness opinions and third-party valuations, though potentially helpful, are not essential given the other records ordered.",
+          "Mr. Sanchez's open-ended request for 'all financial records' (Category 6): denied as insufficiently particular and beyond what valuation requires.",
+          "Mr. Sanchez's request for stockholder agreements other than § 122(18) agreements in effect on July 21, 2026 that affect share rights (Category 9): denied because he made no § 220(g) showing.",
+          "Mr. Sanchez's requests for all Board and committee minutes from incorporation (Category 4) and all stockholder minutes and consents from incorporation (Category 7): narrowed. Category 4 was limited to capitalization actions; Category 7 was limited to share-related actions and, under § 220(a)(1)(c), to the three years before the demand."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 220(b)(5), (c)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A demand must be made under oath, and form-and-manner requirements are strictly enforced; the unsworn Original Demand was invalid.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Floreani v. FloSports, Inc., 2024 WL 4637689 (Del. Ch. Oct. 31, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware courts strictly enforce Section 220's form-and-manner requirements.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220(b)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Beyond § 220(b)(1) records, the stockholder must show a good faith proper purpose, describe the records with reasonable particularity, and show the records are specifically related to the purpose.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Moran v. Unation, Inc., 2025 WL 3706330 (Del. Ch. Dec. 22, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The 'specifically related' language did not displace the necessary-and-essential limitation. Under § 220(g), the records must be pivotal to the purpose and their information unobtainable from § 220(a)(1) records or another source.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220(a)(1)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Defines the statutory books and records. Annual financial statements are included; § 220(a)(1)(c) limits stockholder minutes and consents to three years before the demand; prior bylaws fall outside the definition.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220(g)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Records outside § 220(a)(1), such as interim financial statements and other stockholder agreements, require a heavier showing. Met for 2026 interim statements; not met for other stockholder agreements.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lebanon Cnty. Employees' Ret. Fund v. AmerisourceBergen Corp., 2020 WL 132752 (Del. Ch. Jan. 13, 2020), aff'd, 243 A.3d 417 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Investigating wrongdoing requires a credible basis from which the Court may infer possible wrongdoing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Georgia Notes 18, LLC v. Net Element, Inc., 2021 WL 5368651 (Del. Ch. Nov. 18, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 220 may not be used to advance interests unrelated to stockholder status.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bosse v. WorldWexDeb Corp., 2009 WL 2425718 (Del. Ch. July 30, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Valuation of presently owned shares is a recognized proper purpose at the core of Section 220.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Pershing Square, L.P. v. Ceridian Corp., 923 A.2d 810 (Del. Ch. 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "For the stock ledger and stockholder list, the corporation bears the burden of proving an improper purpose.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220(b)(3)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Reasonable restrictions on the confidentiality, use and distribution of produced records may be imposed.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Tiger v. Boast Apparel, Inc., 214 A.3d 933 (Del. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Confidentiality is not presumed but may be required for nonpublic information without a showing of specific harm; the Court weighs benefits and harms.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 220(c)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Authorizes suit after refusal or no response within five business days; the Court used its discretion under it to permit redaction of stockholder addresses.",
+            "role": "background"
+          },
+          {
+            "authority": "Simeone v. Walt Disney Co., 302 A.3d 956 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Propriety of purpose is paramount; a proper purpose is one reasonably related to the stockholder's interest.",
+            "role": "background"
+          },
+          {
+            "authority": "Wal-Mart Stores, Inc. v. Ind. Elec. Workers Pension Tr. Fund IBEW, 95 A.3d 1264 (Del. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A credible basis may be shown through documents, testimony, logic, circumstantial evidence or reliable hearsay.",
+            "role": "background"
+          },
+          {
+            "authority": "8 Del. C. § 122(18)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Defines the stockholder agreements requested in Category 9.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 3(a), 7(a)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The petition is treated in substance as a complaint.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Governs the deadline for exceptions to the Final Report.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Pro se co-founder Eric Sanchez sought Section 220 inspection of Quickserve AI, Inc.'s books and records after his termination and the Company's $112.60 repurchase of his unvested shares; a Magistrate in Chancery issued this Final Report after a half-day paper-record trial. The Court held that the unsworn Original Demand failed form-and-manner requirements but the sworn Renewed Demand was operative. Valuation of Mr. Sanchez's current shares was a proper purpose, but his fiduciary-breach and mismanagement purposes either lacked a stockholder nexus (as employment and contract grievances) or lacked a credible basis. Inspection was therefore tailored category by category to capitalization and financial records necessary and essential to valuation, under a confidentiality order without an attorneys' eyes only restriction.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 18
+        },
+        "core_legal_issue": "Whether a co-founder stockholder, whose unvested shares Quickserve AI, Inc. repurchased after his termination, was entitled under 8 Del. C. § 220 to inspect nine categories of books and records to value his equity and to investigate possible fiduciary breaches and mismanagement. This turned on whether his demands met form-and-manner requirements, whether his investigative purposes had a stockholder nexus and a credible basis, and whether each category was particularly described and specifically related to the one purpose the Court accepted (valuation).",
+        "coverage_note": "",
+        "disposition": "recommended: granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "His pay-reduction, termination and investor-pressure concerns arise principally from his former employment and his status as a contracting party to the March Purchase Agreement",
+              "evidence": "the compensation and termination concerns arise principally from Petitioner’s former employment... these allegations also relate to his interest as an employee of Quickserve and as a contractual party to the March Purchase Agreement",
+              "field": "arguments_rejected_or_waived",
+              "index": 0,
+              "opinion_says": "The compensation and termination concerns arise principally from his employment; the capitalization/Repurchase allegations also relate to employee and contractual status, and lack a credible basis.",
+              "problem": "The opinion attributes the pay and termination concerns principally to employment; the contract-party status is tied to the capitalization/Repurchase allegations, not these concerns.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Final Report; the inspection request is granted in part and denied in part. The Original Demand was invalid because it was unsworn. The sworn Renewed Demand is operative. Valuation of the 'Current Shares' (shares Mr. Sanchez held of record as of July 21, 2026) is a proper purpose. The investigative purposes fail: the employment-related grievances lack a stockholder nexus, and the capitalization and Repurchase allegations lack a credible evidentiary basis on this record. Quickserve must produce:\n- Category 1: its stock ledger (issuances and transfers since incorporation) and stockholder list as of July 21, 2026, with stockholder addresses redactable; Quickserve did not prove an improper purpose.\n- Category 2: its certificate of incorporation and each amendment or restatement effective on or before July 21, 2026.\n- Category 4: Board and committee minutes and written consents concerning issuances, conversions, cancellations, repurchases, recapitalizations or changes to outstanding share classes.\n- Category 5: Board or committee materials establishing the number, class, price or valuation of outstanding securities that contain material valuation information unavailable elsewhere.\n- Category 6: existing annual financial statements for 2024 and 2025, plus existing 2026 interim statements through July 21, 2026, granted under § 220(g) on compelling need and clear and convincing evidence; no new statements need be created.\n- Category 7: stockholder minutes and signed consents dated on or after July 21, 2023 concerning shares, class rights, conversion rights or other value terms.\n- Category 9: § 122(18) agreements effective July 21, 2026 that affect economic, voting, conversion or transfer rights, with operative amendments, joinders and schedules (the order refers to 'Section 112(18) agreement').\nCategories 3 and 8, and the remainder of the other categories, are denied. Where no responsive records exist for a granted category, Quickserve must confirm so in writing. Reasonable confidentiality applies, but no attorneys' eyes only restriction. Quickserve may make visibly marked redactions of information not bearing on valuation and need not produce records sought solely for improper purposes. The parties must confer and submit a proposed confidentiality order. Quickserve must produce electronically, in a reasonably usable form, within 21 days after that order is entered. The Report does not adjudicate the validity of the Repurchase, the merits of any contract or fiduciary claim, or whether any claim is direct or derivative. Exceptions are due within three days under Rule 144; if none are filed, the parties must submit a stipulated implementing order within one week.",
+        "key_facts_and_concessions": [
+          "The Original Demand (March 22, 2026) was not made under oath, and the Renewed Demand itself acknowledged the Original Demand was deficient because it was not notarized.",
+          "The Renewed Demand (July 21, 2026) was executed under oath and delivered through Quickserve's CEO, registered agent and Delaware counsel. Mr. Sanchez supplemented the petition on it by an unopposed Motion for Leave, and Quickserve did not respond to it within five business days.",
+          "At trial, Mr. Sanchez withdrew investigation of possible fraud or securities violations, leaving valuation, fiduciary breach and mismanagement as his purposes.",
+          "Quickserve repurchased Mr. Sanchez's unvested shares for $112.60 under the Repurchase Option. He disputes the Repurchase's validity and points to a $5,000,000 post-money valuation cap in a May 2024 SAFE.",
+          "Quickserve's stock ledger identifies Mr. Sanchez as holder of record of at least 2,163,419 shares after the Repurchase.",
+          "Mr. Sanchez has received no document stating Quickserve's total issued and outstanding stock, or the shares in his name, since September 9, 2025 (fn. 80).",
+          "On November 17, 2025, after Mr. Sanchez's termination, Quickserve filed a certificate amendment authorizing at least 52,800,000 shares.",
+          "The parties agree the inspection should be subject to confidentiality. Quickserve sought an attorneys' eyes only restriction, in part with a view to future derivative litigation requiring counsel."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Before serving a Section 220 demand, confirm it is made under oath, and tie each requested category expressly to the stated purpose with date and subject limits. Here the Court treated grievances arising from employment or a stock purchase agreement as outside the stockholder interest, and confined a valuation purpose to records needed to value currently held shares. Companies facing a self-represented stockholder should not expect an attorneys' eyes only restriction where it would prevent the stockholder from reviewing the records ordered for the accepted purpose.",
+        "standard_of_review": "Post-trial determination on a paper record under 8 Del. C. § 220. Investigative purposes require a credible basis from which possible wrongdoing may be inferred. For the stock ledger and stockholder list, the corporation bears the burden of proving an improper purpose once stockholder status and form-and-manner compliance are shown. Records outside § 220(a)(1) require a § 220(g) showing of compelling need and clear and convincing evidence that they are necessary and essential."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405440"
+    },
+    {
+      "case_id": "de-405430",
+      "court": "chancery",
+      "date": "2026-12-28",
+      "docket": "C.A. No. 2023-0521-KSJM",
+      "judge": "McCormick, C.",
+      "name": "In re Zoox, Inc. Stockholder Litigation",
+      "ny_date": "2026-12-28",
+      "ny_processed_at": "2026-12-28T23:38:51-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' argument that there is no substantial issue because the Ruling can be amended before judgment, leaving the status of release signatories open: rejected. The Ruling advances the litigation to the trial stage and requires Defendants to fully litigate the merits.",
+          "Defendants' Factor (B) argument that the Ruling conflicts with Jhaveri v. K1 Investment Management LLC: rejected. Jhaveri was not a class action, and its sole plaintiff was president and director and negotiated the merger before signing; Defendants advanced no factual argument that any class member was similarly situated.",
+          "Defendants' Factor (C) argument that forcing them to defend released claims without discovery into voluntariness implicates 10 Del. C. § 361: rejected as a poor fit. It was not raised in opposing class certification. Its only cited authority, Tyson Foods, was unexplained, and Defendants did not say why they are precluded from third-party discovery. The Court nonetheless found the underlying sequencing point (losing the benefit of the bargained-for release by litigating the merits first) compelling.",
+          "Plaintiffs' Factor (G) argument that a ruling for Defendants would not terminate the litigation: accepted as a legal matter, since individual claims would survive. The Court still weighed the factor for certification because two minority holders' individual claims are unlikely to support contingent-fee entire-fairness litigation, and the realistic outcome would be a prompt settlement.",
+          "Defendants' market-practice argument (that the Ruling imperils conditioning private-company mergers on supermajority releases), first raised in the Application: not treated as waived. Plaintiffs suffered little prejudice because the argument does not feature prominently in the multi-factor analysis. The Court noted it was a surprise given Defendants' earlier \"outlier\" framing and would better have been raised in the class certification opposition (fn. 23).",
+          "Defendants' reliance, in opposing certification, on Dubroff v. Wren Holdings and federal cases such as Melong: distinguished because those releases were signed in court-supervised or comparable processes, not as a requirement of the challenged transaction by fiduciaries accused of breaching their duties."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Supr. Ct. R. 42(b)(i)-(iii)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Interlocutory certification requires a substantial issue of material importance and a weighing of eight factors; appeals should be exceptional, and an uncertain balance requires refusal.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Riskin v. Burns, 2021 WL 303999 (Del. Ch. Jan. 29, 2021) (quoting Sprint Nextel Corp. v. iPCS, Inc., 2008 WL 2861717 (Del. Ch. July 22, 2008))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The substantial-issue requirement is met when an interlocutory order decides a main question of law relating to the merits.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Daskin v. Knowles, 193 A.3d 717 (Del. 2018); Sanders v. Sanders, 570 A.2d 1189 (Del. 1990); Am. Appliance, Inc. v. State ex rel. Brady, 712 A.2d 1001 (Del. 1998); Loc. Union 199 v. Plant, 297 A.2d 37 (Del. 1972)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Supreme Court has accepted interlocutory appeals of non-merits issues such as subject matter jurisdiction, so \"substantial\" issues extend beyond merits issues.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Good Tech. Corp. S'holder Litig., 2017 WL 2081333 (Del. Ch. May 12, 2017) (quoting O'Malley v. Boris, 2001 WL 50204 (Del. Ch. Jan. 11, 2001))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A unique defense does not defeat typicality if the overriding question common to the class is logically prior to it.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "N.J. Carpenters Pension Fund v. infoGROUP, Inc., 2013 WL 610143 (Del. Ch. Feb. 13, 2013); In re JCC Hldg. Co., Inc. S'holders Litig., 843 A.2d 713 (Del. Ch. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "When class members face different defenses such as acquiescence, the practice is to create subclasses rather than refuse certification.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Turner v. Bernstein, 768 A.2d 24 (Del. Ch. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Though factually distinguishable, it expresses skepticism of releases or affidavits secured by self-interested fiduciaries through unsupervised, potentially one-sided presentations before court-approved notice; the Ruling took this to heart.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Chertok v. Onsolve, LLC, 2026 WL 986602 (Del. Ch. Apr. 13, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A post-trial breach-of-charter holding on conditioning merger consideration on a release; distinguishable, but reflects a failed effort to defeat claims based on a release.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Jhaveri v. K1 Inv. Mgmt. LLC, 2025 WL 1779507 (Del. Ch. June 27, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Clear and unambiguous general releases are enforced; no conflict with the Ruling because it was not a class action and involved a director who negotiated and signed the release.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Dubroff v. Wren Holdings, LLC, 2010 WL 3294219 (Del. Ch. Aug. 20, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Release signatories were excluded from the class, but those releases came from an intensely negotiated, judicially overseen out-of-state settlement with counsel and substantial consideration.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Melong v. Micronesian Claims Comm'n, 643 F.2d 10 (D.C. Cir. 1980)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Class members who executed releases cannot be represented by non-signers; distinguished because the release there was statutorily required to receive a claims-commission award.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Rawat v. Navistar Int'l Corp., 2011 WL 222131 (N.D. Ill. Jan. 20, 2011), and the other federal cases Defendants cited (fn. 52)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "These involved post-settlement releases, adhesion-contract arbitration or waiver clauses, or severance releases, not releases required by the challenged transaction.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "10 Del. C. § 361",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Rules Enabling Statute invoked by Defendants under Factor (C); the Court found the argument a poor fit and not raised earlier.",
+            "role": "background"
+          },
+          {
+            "authority": "Tyson Foods, Inc. v. Bouaphakeo, 577 U.S. 442 (2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Concerns representative evidence of class-wide liability; Defendants did not explain its relevance to § 361.",
+            "role": "background"
+          },
+          {
+            "authority": "Erickson v. Centennial Beauregard Cellular LLC, 2003 WL 23190390 (Del. Ch. Dec. 31, 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Class certification is traditionally a procedural, not substantive, determination.",
+            "role": "background"
+          },
+          {
+            "authority": "Kenville v. N. Star Sponsor LLC, 2025 WL 3461598 (Del. Ch. Dec. 1, 2025) (quoting Chaplake Hldgs., Ltd. v. Chrysler Corp., 766 A.2d 1 (Del. 2001))",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Procedural rulings relate to the merits only if inseparably interwoven with substantive rights; Kenville found no substantial issue in a class certification decision.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Celera Corp. S'holder Litig., 2012 WL 1020471 (Del. Ch. Mar. 23, 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An acquiescence defense against a proposed representative was not logically prior to liability.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Rural Metro Corp. S'holders Litig., C.A. No. 6350-VCL (Del. Ch. Mar. 19, 2013) (ORDER); In re PNB Hldg. Co. S'holders Litig., 2006 WL 2403999 (Del. Ch. Aug. 18, 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Disclosure sufficiency is logically prior to acquiescence defenses.",
+            "role": "background"
+          },
+          {
+            "authority": "Cigna Health & Life Ins. Co. v. Audax Health Sols., Inc., 107 A.3d 1082 (Del. Ch. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A merger-agreement release unsupported by consideration is unenforceable.",
+            "role": "background"
+          },
+          {
+            "authority": "Deuley v. DynCorp Int'l, Inc., 8 A.3d 1156 (Del. 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted through Jhaveri for the enforceability standard for general releases.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Cornerstone Therapeutics Inc., S'holder Litig., 115 A.3d 1173 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Basis of Defendants' earlier motion to dismiss.",
+            "role": "background"
+          },
+          {
+            "authority": "Wei v. Levinson, 2025 WL 1565356 (Del. Ch. June 3, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Prior motion-to-dismiss decision in this case; source of defined terms.",
+            "role": "background"
+          },
+          {
+            "authority": "Wolfe & Pittenger, Corporate and Commercial Practice in the Delaware Court of Chancery § 18.04[c] (2d ed. 2024)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Rule 42's exceptional-not-routine language is an interpretive principle.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "In a class action by former Zoox common stockholders challenging Amazon's 2020 acquisition on entire-fairness and disclosure theories, Defendants sought Rule 42 certification of the Chancellor's November 25, 2026 bench ruling certifying the class despite releases signed by most class members but not by the named plaintiffs. The Ruling had held that fairness and disclosure questions were logically prior to the releases' validity, had noted that subclasses were available, and had raised concerns about gamesmanship and fiduciary-procured releases. The Court held that the ruling decided a substantial issue of material importance, because substantial issues extend beyond merits issues and clarity would help litigants and transaction planners. It found that Factors (A) and (G), plus Defendants' sequencing concern, tipped a close balance toward certification.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 21
+        },
+        "core_legal_issue": "Whether to certify under Supreme Court Rule 42 an interlocutory appeal of a bench ruling certifying a class over Defendants' objection that the representative plaintiffs failed to execute general releases that most class members signed as a condition to the Merger, where the releases were obtained during a process allegedly tainted by fiduciary misconduct.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "Defendants who invoke merger-condition releases against absent class members should build a factual record that signatories are situated like the director-negotiator in Jhaveri",
+              "evidence": "Defendants advance no factual argument that any of the class members, much less all, were similarly situated. The Ruling left open the possibility that if facts like those at issue in Jhaveri emerge...",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court noted Defendants offered no factual argument on similarity to Jhaveri and that the Ruling left the door open; it also noted market-practice argument should have been raised earlier.",
+              "problem": "The Court's reasoning shows such a record would not have changed the Rule 42 result, as Jhaveri was a Factor (B) point only and the Court still certified on other grounds, with the record to be developed in discovery.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Application granted; the interlocutory appeal of the class certification Ruling is certified. Substantial issue: although the Court of Chancery has traditionally treated class certification as procedural and unsuitable for interlocutory appeal, the Supreme Court has accepted non-merits issues such as subject matter jurisdiction. A substantial issue therefore need not be a merits issue. The Ruling forces Defendants to litigate the merits before they can assert the release, and clarity would aid both the litigants and, to the extent such releases are common in private-company mergers, transaction planners. Factors: (A) favors certification, because no Delaware court has addressed a non-releasing representative's adequacy in a stockholder merger challenge. (B) does not, because the Ruling does not conflict with Jhaveri. (C) is a poor fit, but Defendants' sequencing concern, that they will lose the benefit of the bargained-for release if forced to litigate the merits first, is compelling. (G) favors certification though not dispositive, because a defense win would realistically prompt settlement. The other four factors were conceded. The Court called it \"a close call on which reasonable minds can differ\" and left it to the Supreme Court to decide whether to accept the appeal.",
+        "key_facts_and_concessions": [
+          "The November 25, 2026 bench ruling (the \"Ruling\") certified the class. It held that the Merger's fairness and the sufficiency of the disclosures were questions common to the class and \"logically prior\" to the validity of the release against absent class members.",
+          "As a condition to Amazon's 2020 acquisition, Zoox had to deliver joinder agreements, equity consents and transaction bonus letters containing general releases. According to Defendants, a vast majority of the proposed class signed at least one of them; Plaintiff Zhang signed none, and Plaintiff Wei executed and then withdrew a joinder agreement.",
+          "In this action, Defendants assert the release as an affirmative defense against the class members only and not against Wei; defense counsel argued the \"and/or\" language does not assert it against Wei. In a parallel appraisal proceeding, Zoox had raised the joinder release as an affirmative defense against Wei (fn. 8).",
+          "Because the Ruling rejected Defendants' legal arguments, the Court did not resolve the factual disputes raised by Defendants' appendix or permit Plaintiffs discovery into Defendants' representations. There was no factual development into whether other class members are similarly situated to Wei (fn. 3).",
+          "The Ruling expressly did not hold that the releases have no effect as to the stockholders who signed them, and noted discovery may warrant another review (fn. 64).",
+          "Defendants relied only on Rule 42 Factors (A), (B), (C) and (G); by advancing no arguments under the other four, they conceded those factors do not favor certification.",
+          "The June 3, 2025 motion-to-dismiss decision found it reasonably conceivable that entire fairness applies because at least half the Board was conflicted, dismissed the claim against Amazon, and invited supplemental disclosure briefing. The parties turned to class certification instead.",
+          "Zoox had 291 common stockholders; most of the merger consideration went to noteholders and preferred stockholders, and the common stockholders received very little."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Defendants who invoke merger-condition releases against absent class members should build a factual record that signatories are situated like the director-negotiator in Jhaveri, since the Ruling left that door open and the Court faulted Defendants for offering no such facts. Applicants under Rule 42 should present market-impact and statutory arguments in the underlying briefing rather than first in the application.",
+        "standard_of_review": "Supr. Ct. R. 42(b). The order must decide \"a substantial issue of material importance that merits appellate review before a final judgment.\" If it does, the Court weighs the eight Rule 42(b)(iii)(A)-(H) factors to decide whether substantial benefits outweigh the costs of interlocutory review. Interlocutory appeals \"should be exceptional, not routine,\" and if the balance is uncertain the trial court should refuse certification."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405430"
+    }
+  ],
+  "ny_date": "2026-12-28"
 }

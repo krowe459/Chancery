@@ -2601,12 +2601,26 @@
       "name": "MacVeigh v. Christiana Care Health Services, Inc.",
       "processed_at": "2026-12-28T16:29:12-05:00",
       "status": "out_of_scope"
+    },
+    "de-405430": {
+      "court": "chancery",
+      "docket": "C.A. No. 2023-0521-KSJM",
+      "name": "In re Zoox, Inc. Stockholder Litigation",
+      "processed_at": "2026-12-28T23:38:51-05:00",
+      "status": "ok"
+    },
+    "de-405440": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0799-LM",
+      "name": "Eric Sanchez v. Quickserve AI, Inc.",
+      "processed_at": "2026-12-28T23:38:51-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-28T16:29:12-05:00",
+  "last_checked_ny": "2026-12-28T23:38:51-05:00",
   "page_hashes": {
-    "chancery": "976f652ace0c8f7835d61c4213e4ef404014a0abeb1a203584cc501fda432a7f",
+    "chancery": "5c42dab200399f9f9d002e9a894302d66fd2617f71d101cb709f4cd715581ff8",
     "superior": "7aaf9111c910c93873aa8ba2c6188e3c7ebb6610fe9932357adfebf6bdcbbbc5",
     "supreme": "b2352493c7ee513f4a9e5a384f216bd336a057964ca691cfd9b31d9345b64137"
   }
