@@ -1,0 +1,233 @@
+{
+  "entries": [
+    {
+      "case_id": "de-405410",
+      "court": "chancery",
+      "date": "2026-12-28",
+      "docket": "2025-0314-KHL",
+      "judge": "Lachmund V.C.",
+      "name": "Robert Garfield v. William Wang, et al.",
+      "ny_date": "2026-12-28",
+      "ny_processed_at": "2026-12-28T16:29:12-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiff's argument that Wang's Walmart equity gave him different and greater consideration, by analogy to controller-rollover cases: rejected. The employment payments compensated continued employment, not his shares; he got the same per-share price; and acquiring an interest in the buyer does not automatically trigger entire fairness.",
+          "Plaintiff's argument that the record does not confirm the Walmart RSUs equaled the cancelled VIZIO awards: rejected. The Information Statement was incorporated by reference, and despite a pre-suit investigation and Section 220 demand Plaintiff pled no facts showing materially greater value.",
+          "Plaintiff's argument that the RSUs let Wang share in post-Merger synergies: rejected. Walmart's roughly $472 billion market capitalization (more than 200x the deal value, judicially noticed) made any synergy-sharing immaterial.",
+          "Plaintiff's alternative argument that Revlon enhanced scrutiny applies: rejected. Even assuming Revlon reaches a damages claim against a controller, enhanced scrutiny is not used to determine liability, and § 144(d)(5) requires a non-exculpated claim regardless of the standard of review.",
+          "Bad faith by Wang as controller: waived because not argued in the answering brief, and Plaintiff likewise did not argue intentional misconduct or knowing violation of law (fn. 101). For completeness, the Court rejected Plaintiff's \"two-month head start,\" Company A \"catch up\" and price-\"tip\" criticisms on the pleaded facts.",
+          "Plaintiff's § 144(a)(1) argument that the board was not timely told of Wang's and Wong's summer 2023 meetings with Walmart: rejected. No substantive employment discussions were alleged (though fn. 122 assumes preliminary ones), and Walmart's first proposal disclosed its retention priority. Fn. 124 held immaterial Wang's supposed consideration of buying the audio division.",
+          "Plaintiff's argument that the board did not know the value of Wang's RSUs: rejected. No greater value was pled, and the board was briefed on the offer-letter terms and twice assessed Wang's interests.",
+          "Plaintiff's argument that the board in bad faith let conflicted Wang and Wong run negotiations unchecked: rejected. Wang was not conflicted, delegation to a conflicted CEO is not inherently wrong, and the Transactions Committee met at least eleven times, held the line on price and had a member attend holdback meetings.",
+          "Plaintiff's argument that the directors consciously failed to manage JP Morgan's conflicts: rejected. Nothing was alleged showing JP Morgan favored management, and the disclosed $39-50 million in prior Walmart fees is not a disabling conflict standing alone.",
+          "Plaintiff's argument that the board impeded topping bids: rejected. Company A had a fair chance to bid before exclusivity, no pre-signing solicitation is required, and the post-signing superior-proposal window provided a market check. Fn. 139 adds that preliminary valuations modestly above the deal price do not suggest bad faith."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 144(d)(5)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A controlling stockholder is exculpated from monetary damages except for breach of the duty of loyalty, acts not in good faith or involving intentional misconduct or knowing violation of law, or an improper personal benefit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 144(a)(1)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Remedial immunity for transactions involving officers or directors where material facts are disclosed or known to the board and a disinterested majority authorizes the transaction in good faith and without gross negligence.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 144(e)(3)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A \"controlling stockholder transaction\" is one in which the controller receives a benefit not shared with stockholders generally. The definition tracks the transactions subject to entire fairness because of a conflicted controller.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Cornerstone Therapeutics Inc., S'holder Litig., 115 A.3d 1173 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A plaintiff seeking only damages must plead non-exculpated claims regardless of the standard of review. The Court extended this rule to controllers exculpated under § 144(d)(5) and applied it to the outside directors.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Martha Stewart Living Omnimedia, Inc. S'holder Litig., 2017 WL 3568089 (Del. Ch. Aug. 18, 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Side deals with an acquirer that track a controller's pre-merger arrangements do not show a diversion of merger consideration, and paying for the controller's continued commitment is proper.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Viacom Inc. S'holders Litig., 2020 WL 7711128 (Del. Ch. Dec. 29, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sets out three scenarios in which a controller competes with the minority for consideration in a third-party sale: greater consideration, a different form of consideration, or a unique benefit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dodiya v. Franklin, 2026 WL 2517931 (Del. Ch. Aug. 26, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The plaintiff bears the pleading burden on § 144 requirements. Good faith under § 144(a)(1) extends beyond the vote to the board's process. A financial advisor's prior dealings with a counterparty are not alone a disabling conflict.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Firefighters' Pension Sys. of City of Kansas City, Missouri Tr. v. Presidio, Inc., 251 A.3d 212 (Del. Ch. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Enhanced scrutiny is not applied in determining fiduciary liability; a damages plaintiff must plead a breach of loyalty (including good faith) or care.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "C & J Energy Servs., Inc. v. City of Miami Gen. Empls.', 107 A.3d 1049 (Del. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "No pre-signing active solicitation is required; a post-signing market check that gives bidders a fair opportunity and the board flexibility to take a better deal suffices.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Teamsters Loc. 237 Additional Sec. Benefit Fund v. Caruso, 2021 WL 3883932 (Del. Ch. Aug. 31, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A CEO's opinion of the price at which the board might engage, promptly disclosed to the board, is not an improper tip, and delegating negotiations to a conflicted CEO is not inherently wrong.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(b)(7)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "VIZIO's charter exculpated directors from duty-of-care breaches, defeating Count II absent pleaded disloyalty or bad faith.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Emerald P'rs v. Berlin, 726 A.2d 1215 (Del. 1999)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Issues not briefed are deemed waived; applied to Plaintiff's controller bad-faith theory.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 144(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Controller safe harbors (disinterested committee or majority-of-the-minority vote) were undisputedly not used, so they offered no path to dismissal.",
+            "role": "background"
+          },
+          {
+            "authority": "City of Fort Myers Gen. Empls.' Pension Fund v. Haley, 235 A.3d 702 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Common-law definition of a material fact, incorporated into § 144(a)(1).",
+            "role": "background"
+          },
+          {
+            "authority": "Meteora Cap., LLC v. Tzuo, 2026 WL 3749832 (Del. Ch. Dec. 4, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Continued employment without improved terms maintains the status quo and creates no conflict.",
+            "role": "background"
+          },
+          {
+            "authority": "Firefighters' Pension Sys. of City of Kansas City v. Found. Bldg. Mat'ls, Inc., 318 A.3d 1105 (Del. Ch. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Replacing old agreements with substantively identical ones does not trigger entire fairness, and a unique detriment cuts against a non-ratable benefit.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Synthes, Inc. S'holder Litig., 50 A.3d 1022 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A fiduciary-stockholder receiving the same consideration as other stockholders has interests aligned with theirs.",
+            "role": "background"
+          },
+          {
+            "authority": "Lyondell Chem. Co. v. Ryan, 970 A.2d 235 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Pleading bad faith by disinterested directors requires extreme facts.",
+            "role": "background"
+          },
+          {
+            "authority": "Orman v. Cullman, 794 A.2d 5 (Del. Ch. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A disclosure document the plaintiff relies on for merger facts is incorporated by reference.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Hansen Med., Inc. S'holders Litig., 2018 WL 3025525 (Del. Ch. June 18, 2018)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Controller-rollover cases applying entire fairness are inapt where the controller took the same per-share consideration and separate employment pay.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "In re Mindbody, Inc., 2020 WL 5870084 (Del. Ch. Oct. 2, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Officer loyalty claims based on post-merger employment were sustained where the plaintiffs alleged additional facts; the Court did not need to decide Wong's conflict.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Corwin v. KKR Fin. Hldgs. LLC, 125 A.3d 304 (Del. 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Revlon is primarily a pre-closing injunctive tool, not designed for post-closing damages claims.",
+            "role": "background"
+          },
+          {
+            "authority": "Rutledge v. Clearway Energy Group LLC, 360 A.3d 1271 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The case was stayed pending this decision on Section 144's constitutionality; cited for controllers' duty of loyalty.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 12(b)(6)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Motion to dismiss standard.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "A former VIZIO stockholder sued founder-controller William Wang, President/COO Ben Wong, and VIZIO's outside directors over Walmart's $2.3 billion all-cash acquisition, and Defendants moved to dismiss under Rule 12(b)(6). The case had been stayed pending Rutledge and was reassigned after Justice Zurn's elevation. Vice Chancellor Lachmund held that because Wang took the same $11.50 per share and his Walmart employment terms merely preserved his pre-Merger compensation, the Merger was not a conflicted controller transaction, and § 144(d)(5) exculpated him absent a pleaded loyalty breach, bad faith or improper benefit, which no Revlon theory could supply. The officer claims were barred by the § 144(a)(1) safe harbor given the informed approval of a disinterested board majority, and the director claims failed under § 102(b)(7) and Cornerstone.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 24
+        },
+        "core_legal_issue": "Whether a former VIZIO stockholder stated non-exculpated, non-safe-harbored fiduciary claims arising from Walmart's all-cash acquisition of VIZIO, in which founder-controller Wang took the same $11.50 per share as everyone else but also signed a Walmart employment agreement and holdback agreement. The Court applied amended 8 Del. C. § 144 to each count: § 144(e)(3) and (d)(5) to Wang as controller, § 144(a)(1) to Wang and Wong as officers, and § 102(b)(7) exculpation to the outside directors.",
+        "coverage_note": "",
+        "disposition": "granted",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion to dismiss granted; all three counts dismissed. Count I (Wang as controller): the Court treated pre-amendment case law as informing whether the Merger was a § 144(e)(3) \"controlling stockholder transaction.\" It held it was not reasonably conceivable that Wang received a non-ratable benefit, because his consideration was identical, his Walmart compensation tracked the pre-Merger status quo, his incentive to raise the price dwarfed his RSU value, and he bore a holdback detriment. Entire fairness therefore does not apply. The Court further held, by extending Cornerstone, that § 144(d)(5) requires a damages plaintiff to plead a non-exculpated claim against a controller regardless of the standard of review. Plaintiff pled no loyalty breach or improper personal benefit, and waived bad faith. The Court assumed arguendo that Revlon could apply to a controller damages claim but held enhanced scrutiny is not a liability standard. Count III (Wang and Wong as officers): the Merger \"involved\" VIZIO and Wang and Wong under § 144(a). The § 144(a)(1) safe harbor applies because the board knew all material facts about their Walmart employment prospects and a conceded disinterested majority authorized the Merger, without alleged gross negligence and with no pleaded bad faith. The Court expressly did not decide whether Wong was conflicted, whether a claim would survive enhanced scrutiny, or whether the officers breached the duty of care. Count II (directors): the § 102(b)(7) charter provision exculpates the outside directors, Plaintiff pled no disloyalty or bad faith, and Wang is protected by § 144(a).",
+        "key_facts_and_concessions": [
+          "Wang received $11.50 per share, the same as all stockholders (about $890 million including deferred consideration). Through 100% of the Class B shares he held 86.3% of the voting power and owned more than 77 million shares.",
+          "Per the complaint, Wang's Walmart salary and bonus mirrored his pre-Merger VIZIO pay. The complaint pleads that his one-time Walmart RSUs were \"designed to make up for\" cancelled in-the-money unvested VIZIO awards (worth about $21.8 million), and the Information Statement says the grant-date fair value equals the value of the cancelled award.",
+          "Wang's holdback agreement deferred $100 million over three years, conditioned on continued Walmart employment. The Court estimated it cost him at least $7.5 million in present value, a unique detriment.",
+          "Plaintiff did not dispute that a majority of disinterested directors approved the Merger, did not argue gross negligence, and did not allege that any outside director lacked independence from Wang.",
+          "Walmart's August 15, 2023 proposal told VIZIO it was \"highly important\" that Wang and Wong remain post-closing. On February 14, 2024, five days before the board approved the Merger, counsel briefed the board on the offer-letter terms, and the board twice determined that Wang's interests did not diverge from other stockholders'.",
+          "It was undisputed that § 144(b)'s cleansing devices were not used: the Transactions Committee could not reject a Walmart deal, and the Merger was not conditioned on a majority-of-the-minority vote.",
+          "The parties agreed the Merger falls within § 144(a)'s scope and disputed only the safe-harbor conditions (fn. 112). Defendants did not invoke § 144(a)'s other-entity category, so the Court did not analyze it (fn. 110).",
+          "Company A had two months of diligence and indicated a double-digit price \"would likely not be acceptable\" before exclusivity was granted. The merger agreement gave VIZIO a 45-day post-signing window and a termination right to accept a superior proposal."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a controller takes the same per-share price in a third-party sale, plaintiffs must plead specific facts, drawn from Section 220 materials rather than speculation, showing that post-closing employment or equity improves on the pre-merger status quo. Under § 144(d)(5) a Revlon theory alone will not support damages against an exculpated controller. Defendants should document the board's informed review of executives' acquirer employment terms and disinterested-majority approval, which here satisfied § 144(a)(1) without the Court reaching the officers' conflicts.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability, with well-pleaded facts accepted and reasonable inferences drawn for the plaintiff. Under § 144(a), the plaintiff bears the pleading-stage burden to show that one or more statutory requirements was not met (citing Dodiya)."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405410"
+    }
+  ],
+  "ny_date": "2026-12-28"
+}
