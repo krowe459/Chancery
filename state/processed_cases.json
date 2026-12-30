@@ -2671,13 +2671,41 @@
       "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
       "processed_at": "2026-12-29T19:36:48-05:00",
       "status": "ok"
+    },
+    "de-405530": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0205-DH",
+      "name": "Better Puerto Rico, LLC v. PCI Delaware LLC",
+      "processed_at": "2026-12-30T13:26:21-05:00",
+      "status": "ok"
+    },
+    "de-405540": {
+      "court": "superior",
+      "docket": "N24C-09-247 MAH",
+      "name": "Limestone Partners v. Jessica Apel Petrovich, et al.",
+      "processed_at": "2026-12-30T13:26:21-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405550": {
+      "court": "superior",
+      "docket": "N25C-12-128 KMM CCLD",
+      "name": "YuppTV, Inc., et al. v. Lyca Media Ltd.",
+      "processed_at": "2026-12-30T13:26:21-05:00",
+      "status": "ok"
+    },
+    "de-405560": {
+      "court": "superior",
+      "docket": "N26A-06-004 CLS",
+      "name": "Marysia Staton & Jason Patterson v. New Castle County Board of Adjustment",
+      "processed_at": "2026-12-30T13:26:21-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-29T19:36:48-05:00",
+  "last_checked_ny": "2026-12-30T13:26:21-05:00",
   "page_hashes": {
-    "chancery": "05077db5a5076c35c83ded06fcdc42dcd726d94a06f716a09c6e61433654a704",
-    "superior": "c50e5a82961bb76d5306528aec9e98bb16cea17807c1ecffad6c2b4032b0f84a",
+    "chancery": "d0a05b1834395d01861d0cbdee55313edecaaac25f2256de8f48723601ac7b62",
+    "superior": "a3315e7a4dfc180e2022f1cf3f6345193054ab93f8693d9498f676b4830c88f3",
     "supreme": "8205e207e04ee92b056bd137f238b53b1525999ba2a78140d2a9ee2571aad2fc"
   }
 }

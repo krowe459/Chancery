@@ -1,4 +1,418 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-405530",
+      "court": "chancery",
+      "date": "2026-12-30",
+      "docket": "C.A. No. 2026-0205-DH",
+      "judge": "Hume, IV M.",
+      "name": "Better Puerto Rico, LLC v. PCI Delaware LLC",
+      "ny_date": "2026-12-30",
+      "ny_processed_at": "2026-12-30T13:26:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' argument that Puerto Rico's restrictive doctrine for compromises (former P.R. Laws Ann. tit. 31, § 4826; Citibank N.A. v. Dependable) sharply limits the release: rejected. The release is specific, cabined to four defined categories, and \"strikingly similar\" to the release enforced in Dependable.",
+          "Plaintiffs' argument that the release relies on \"generalized waiver language to automatically extinguish distinct or unrelated claims\": rejected. The parties' intent was unambiguous, specific and limited to a defined universe of claims, as MUPA-R § 2 confirms.",
+          "Plaintiffs' argument that tax reporting, withholding, remittance and distribution claims fall outside the release's four corners: rejected. At their core both counts allege Operating Agreement violations arising from the members' business relationship, and recasting them as standalone tax issues does not change their character.",
+          "Plaintiffs' argument that enforcing the release would let private parties contract around Puerto Rico's statutory tax-enforcement regime: rejected. The MUPA-R does not affect the Puerto Rico government's enforcement of its tax laws; Plaintiffs released only Defendants' tax-related obligations to Plaintiffs under the Operating Agreement.",
+          "Plaintiffs' reliance on In re Empresas Inabon and Blas v. Hospital Guadalupe: rejected. Read in context, both apply general contract principles, including literal application of clear terms; Blas is distinguished because there the settlement was with one co-debtor, whereas here both parties signed and negotiated the MUPA-R.",
+          "Plaintiffs' argument, first made at oral argument, that the Court must consider extrinsic evidence of intent: held waived because not briefed (Klauder). Alternatively rejected because the terms are unambiguous and must be applied literally.",
+          "Plaintiffs' argument that Ghaffar has standing as BPR's \"ultimate beneficial owner\" or as an indirect beneficiary: rejected; Ghaffar was not a member and Plaintiffs cited no authority.",
+          "Plaintiffs' argument that § 14.13 preserves BPR's rights because BPR was \"terminated\" from the Agreement: rejected. \"Termination\" means ending the Agreement, which Plaintiffs concede did not happen; the clause does not address withdrawal, and in any event it does not reach Count I's § 5.1 claim.",
+          "Plaintiffs' argument, first raised in the answering brief, that § 6.7's survival sentence preserves their claims: rejected. No violation of § 6.7 was pleaded (it is mentioned only in Compl. ¶ 77), and on its terms it preserves the transferring member's own § 6.7 obligations, not those of PCI Delaware, whose interest remains intact."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "MUPA-R §§ 2, 6(a), 14(b)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Release of claims connected with the parties' relationship as members of the Automobile Companies, confirmed by § 2's avoidance-of-doubt clause; Puerto Rico choice of law.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Citibank N.A. v. Dependable Ins. Co., 21 P.R. Offic. Trans. 496 (1988)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Compromises are construed restrictively, but a release drawn in clear and precise terms covering a defined set of claims is valid and ends litigation.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "P.R. Laws Ann. tit. 31, § 4826 (1930) (repealed 2020)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A compromise covers only objects specifically determined or necessarily inferred from its words; a general renunciation covers only rights relating to the question compromised.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Citibank Glob. Mkts., Inc. v. Rodríguez Santana, 573 F.3d 17 (1st Cir. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Puerto Rico's restrictive compromise rules do not displace general contract construction; a release's most natural reading controls.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Empresas Inabon, Inc., 358 B.R. 487 (Bankr. D.P.R. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Settlement agreements are read restrictively but under general contract rules; clear terms are applied literally, and consensual agreements made with professional advice are binding.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Klauder v. Echo/RT Holdings, LLC, 2016 WL 7189917 (Del. Dec. 12, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A short reference to an issue at oral argument after briefing does not fairly present it; the extrinsic-evidence argument is waived.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Operating Agreement § 14.13",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Only §§ 6.5 and 14 survive, and only upon termination of the Agreement, not upon a member's withdrawal.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Operating Agreement § 6.7",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The survival sentence preserves a transferring member's own § 6.7 obligations.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Sterling Prop. Hldgs., Inc. v. New Castle County, 2013 WL 1821594 (Del. Ch. Apr. 30, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware's objective theory of contracts; clear language is given its ordinary meaning.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Termination, Black's Law Dictionary (12th ed. 2024)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "\"Termination\" means \"the act of ending something,\" here the end of the Operating Agreement.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Vanderbilt Income & Growth Assoc., L.L.C. v. Arvida/JMB Managers, Inc., 691 A.2d 609 (Del. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Documents integral to and incorporated in the complaint may be considered on a motion to dismiss; applied to the MUPA-R.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Blas v. Hospital Guadalupe, 167 P.R. Dec. 439 (2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A waiver follows the nature of the transaction; there, settling with one co-debtor did not waive collection from the other judgment debtors.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Savor, Inc. v. FMR Corp., 812 A.2d 894 (Del. 2002)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) reasonable conceivability standard.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Gen. Motors (Hughes) S'holder Litig., 897 A.2d 162 (Del. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court need not accept strained interpretations of allegations.",
+            "role": "background"
+          },
+          {
+            "authority": "Ramunno v. Cawley, 705 A.2d 1029 (Del. 1998)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Conclusory allegations are ignored.",
+            "role": "background"
+          },
+          {
+            "authority": "P.R. Laws Ann. tit. 31, §§ 10643, 10644 (2020)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Under the 2020 Civil Code settlements are interpreted strictly and have res judicata effect; no case law construing them was identified (fn. 79).",
+            "role": "background"
+          },
+          {
+            "authority": "Sucn. Román v. Shelga Corp., 11 P.R. Offic. Trans. 988 (1981)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Quoted in Dependable for the rationale of restrictive interpretation of compromises.",
+            "role": "background"
+          },
+          {
+            "authority": "Operating Agreement §§ 5.1(b), 6.5(b)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Pleaded bases for Count I (mandatory tax distributions) and Count II (indemnification).",
+            "role": "background"
+          },
+          {
+            "authority": "6 Del. C. § 18-108",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Invoked by Plaintiffs in the Demand and Count II as an indemnification basis; not analyzed.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The report is a final report under this rule.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Better Puerto Rico, LLC and its principal Fahad Ghaffar sued PCI Delaware, LLC and PCI DE LLC for unpaid tax distributions and tax-related indemnification under the PCI Passthrough Operating Agreement, after BPR had sold its 50% interest under a MUPA conditioned on a mutual release (MUPA-R). On Defendants' Rule 12(b)(6) motion, the Magistrate in Chancery held that the Puerto Rico-law release, which covers claims connected with the parties' \"relationship as members,\" bars both counts even under Puerto Rico's restrictive approach to compromises, because the release is clear, specific and confined to defined categories. Alternatively, Plaintiffs lack standing: BPR withdrew and Ghaffar was never a member, and the survival clause applies only on termination of the Agreement, which remains in effect, and does not cover § 5.1 claims at all.",
+        "citation_check": {
+          "not_checked": 5,
+          "not_found": 0,
+          "verified": 15
+        },
+        "core_legal_issue": "Whether a former 50% member (BPR) and its principal (Ghaffar) may sue PCI Delaware and PCI Passthrough under Operating Agreement § 5.1(b) (mandatory tax distributions) and § 6.5(b) (indemnification), where (i) BPR's exit agreements include a Puerto Rico-law release (MUPA-R § 6(a)) of claims connected with the parties' \"relationship as members\" of the Automobile Companies, and (ii) BPR sold its units and Ghaffar was never a member, so standing depends on a survival clause (§ 14.13) keyed to \"termination of this Agreement.\"",
+        "coverage_note": "",
+        "disposition": "recommended: granted",
+        "fact_check": {
+          "checked": 20,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate in Chancery recommended dismissal of both counts (Count I, breach of § 5.1(b), and Count II, failure to indemnify) in what the report calls \"a final report pursuant to Court of Chancery Rule 144.\" Applying Puerto Rico law to the MUPA-R, as Plaintiffs urged and Defendants did not dispute, the Court held the release valid and controlling. Its terms are unambiguous and cabined to four defined categories, which § 2 reinforces, so it satisfies even Dependable's restrictive approach. Both counts at their core allege Operating Agreement breaches arising from the parties' relationship as members, which falls within the first released category. Those tax issues were known to Plaintiffs before they signed, and they sought no carve-out. The extrinsic-evidence argument was waived because first raised at oral argument, and would fail anyway because the terms are unambiguous. In the alternative, even if the release were not valid, Plaintiffs lack standing: BPR is no longer a member, and Ghaffar never was. Applying Delaware law, § 14.13's survival clause applies only upon termination of the Agreement, which Plaintiffs concede remains in effect, and it covers only §§ 6.5 and 14, not Count I's § 5.1 claim. Section 6.7 was not pleaded as a basis for either claim and preserves only the transferring member's own obligations.",
+        "key_facts_and_concessions": [
+          "MUPA-R § 6(a), governed by Puerto Rico law, releases the Paulson Releasees from filed claims and from affirmative claims the Ghaffar Releasors \"have ever had, or but for this Agreement, would or could have\" in connection with four categories, the first being \"their relationship as members, economic interest holders and/or managers of any of the Automobile Companies.\" It excludes only \"rights or obligations arising under this Agreement\"; § 2 confirms the releases bar new claims relating to \"investment in or the conduct of business for the Automobile Companies.\"",
+          "The Complaint alleges that Plaintiffs saw tax-administration irregularities \"almost immediately\" after PCI Delaware became Partnership Representative in April 2022, continuing into late 2023. The Court found these issues were known when the MUPA and MUPA-R were executed, yet Plaintiffs sought no carve-out for tax matters.",
+          "Defendants did not dispute the MUPA-R's Puerto Rico choice of law; they argued the result is the same under Puerto Rico or Delaware law (DRB p. 7).",
+          "Under the MUPA (Aug. 21, 2024, amended Oct. 2, 2024), BPR sold all its PCI Passthrough units to Nova Vita Investments, LLC Series A for $28 million; execution of the MUPA-R was a condition of the MUPA. Plaintiffs do not dispute that BPR is no longer a member.",
+          "At oral argument Plaintiffs conceded Ghaffar was never a member of PCI Passthrough; their argument was that Ghaffar is BPR's \"ultimate beneficial owner\" and an indirect beneficiary.",
+          "Plaintiffs' counsel conceded at oral argument that the Operating Agreement \"survives today,\" arguing only that BPR had been \"terminated\" from it (fn. 115); PCI Delaware retained its interest.",
+          "Section 14.13 provides that \"Sections 6.5 and 14\" survive \"termination of this Agreement\"; Count I rests on § 5.1(b).",
+          "Plaintiffs referenced MUPA-R § 6 in the Complaint without attaching it; the Court held the MUPA-R integral to and incorporated in the Complaint (fn. 72)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A member exiting an LLC under a release of claims tied to its \"relationship as members\" must expressly carve out known claims, such as accrued tax-distribution and indemnification rights, and should negotiate survival language triggered by withdrawal or transfer rather than \"termination of this Agreement.\" Arguments that the Court must consider extrinsic evidence must be made in the briefs, not first at oral argument.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability (Savor, Inc. v. FMR Corp.): well-pleaded facts accepted as true and reasonable inferences drawn for plaintiff, but strained interpretations and conclusory allegations disregarded."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405530"
+    },
+    {
+      "case_id": "de-405550",
+      "court": "superior",
+      "date": "2026-12-30",
+      "docket": "N25C-12-128 KMM CCLD",
+      "judge": "Miller J.",
+      "name": "YuppTV, Inc., et al. v. Lyca Media Ltd.",
+      "ny_date": "2026-12-30",
+      "ny_processed_at": "2026-12-30T13:26:21-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "YuppTV's continuing breach argument (the claim did not accrue until 2025, timeliness is a fact question, and all failures were \"inexorably intertwined\" in one migration purpose): rejected. Assuming arguendo that the APA's general purpose was migration and retention, YuppTV could have pled a prima facie breach by the Transfer Date. The breaches were repetitive, not continuing, and no factual issue precluded resolution.",
+          "Lyca's argument that Kilcullen requires a contract to expressly reference the statutory period to extend it: rejected. Kilcullen merely described a provision that by its terms tolled only the period that \"would otherwise terminate pursuant to this Section 7.1\"; Delaware law requires no magic words.",
+          "Lyca's oral-argument attempt to distinguish Aircraft Services because that provision referred to \"litigation\": rejected as \"a distinction without a difference\" that would read \"finally resolved and any obligations thereto are fully satisfied\" out of § 11.8. The Court noted that Lyca did not address Aircraft Services in its reply brief.",
+          "Lyca's argument that § 11.8 governs only indemnification, not breach of contract: rejected. Read with § 11.2 (indemnification for breach of any representation or warranty) and § 11.9 (indemnification as the sole post-Closing remedy), § 11.8 contemplates breach of contract.",
+          "Lyca's argument that indefinite tolling for Fundamental Representations violates public policy and \"should be ignored\": rejected. The § 8106(c) synopsis expressly contemplates an indefinite period, subject to the 20-year ceiling.",
+          "Lyca's argument that YuppTV's notice allegations were conclusory and failed to show content or delivery in compliance with the APA: rejected at the pleading stage. Timely notice was adequately pled under notice pleading, compliance is a factual dispute, and § 11.3 prejudice is a fact question.",
+          "Lyca's reliance on Hydrogen Master and Chertok: distinguished (fn. 121). Neither agreement provided for survival of a claim for a specified period, so neither fell within § 8106(c).",
+          "YuppTV's fraudulent concealment tolling argument (Lyca's cure efforts put it \"off the trail of inquiry\"): rejected. YuppTV's own notice allegations show knowledge of the same technical failures, no concealment is alleged after June 2021, and YuppTV was on inquiry notice by mid-2021.",
+          "YuppTV's argument that the fraud claim is not bootstrapped because it pled distinct damages and pled fraud in the alternative: rejected. The claim relies on the same facts and post-closing failures and seeks the same damages, and allowing alternative pleading to save it would eviscerate the rule.",
+          "YuppTV's request for leave to amend under Rule 15, and its argument that Rule 143 does not prohibit further amendment: rejected. Rule 15 does not apply in the CCLD, and YuppTV made no attempt to show good cause under Rule 143(a)(5)."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "10 Del. C. § 8106(c)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "An action on a written contract involving at least $100,000 may be brought within a period the contract specifies, if brought within 20 years of accrual.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "H.B. 363, 147th Gen. Assemb., Synopsis (Del. 2014)",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "A § 8106(c) \"period\" may be a specific period, one defined by reference to some other event, or an indefinite period.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Aircraft Serv. Int'l, Inc. v. TBI Overseas Hldgs. Inc., 2014 WL 4101660 (Del. Super. Aug. 5, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Survival language keeping noticed claims alive until resolved by settlement, litigation or otherwise tolled the statutory period until the claim was resolved.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bear Stearns Mortg. Funding Trust 2006-SL1 v. EMC Mortg. LLC, 2015 WL 139731 (Del. Ch. Jan. 12, 2015)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A period defined by reference to other events satisfies § 8106(c); absent a specified outside date, the 20-year limit applies. Also cited for the pre-2014 rule that extensions were void.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kilcullen v. Spectro Sci., Inc., 2019 WL 3074569 (Del. Ch. July 15, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "That agreement tolled only the period that would otherwise terminate under its § 7.1, so it did not toll the statutory period.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Hydrogen Master Rights, Ltd. v. Weston, 228 F. Supp. 3d 320 (D. Del. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The agreement there provided no survival of claims for a specified period and so fell outside § 8106(c).",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Chertok v. Zillow, Inc., 2021 WL 4851816 (Del. Ch. Oct. 18, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The agreement there provided no survival of claims for a specified period and so fell outside § 8106(c).",
+            "role": "distinguished"
+          },
+          {
+            "authority": "AM Gen. Hldgs. LLC v. The Renco Grp., Inc., 2016 WL 4440476 (Del. Ch. Aug. 22, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The continuing breach exception is narrow and turns on whether a prima facie case could be pled after a single incident; characterizing obligations as serving a \"general purpose\" does not unlock it, and repetitive breaches are not continuing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "AssuredPartners of Virginia, LLC v. Sheehan, 2020 WL 2789706 (Del. Super. May 29, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sets out the three-step accrual, tolling and inquiry-notice analysis; whether an agreement adopts tolling turns on the language chosen, with no particular words required.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Eni Hldgs., LLC v. KBR Gp. Hldgs., LLC, 2013 WL 6183626 (Del. Ch. Nov. 27, 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Parties may contractually modify limitations periods without \"particularly clear and explicit language\"; the party asserting tolling bears the pleading burden.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "LGM Hldgs., LLC v. Schurder, 340 A.3d 1134 (Del. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fraudulent concealment requires an affirmative act of actual artifice and does not toll the limitations period beyond inquiry notice.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Cornice Ventures I LLC v. Silberstein, 2026 WL 2982019 (Del. Oct. 5, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Dismissal at the pleading stage is appropriate where well-pleaded allegations show inquiry notice on a given date.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "WIA Hldgs. LLC v. Scottish Am. Cap. LLC, 2026 WL 1204494 (Del. Ch. Jan. 20, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A viable fraud claim requires qualitatively different damages, such as rescission or rescissory damages; otherwise it impermissibly bootstraps the contract claim.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Jiggy Puzzles, LLC v. Steelhead Acquisition EE, Inc., 2026 WL 465112 (Del. Super. Feb. 18, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts require more than post-closing non-performance to infer wrongful intent for fraud; separate wrongful conduct or distinct damages are needed to avoid bootstrapping.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Super. Ct. Civ. R. 143(a)(5)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "In the CCLD, absent amendment or a request for leave before the response to a 12(b)(6) motion is due, dismissal is with prejudice unless good cause is shown.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Super. Ct. Civ. R. 15",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Does not apply to actions assigned to the CCLD.",
+            "role": "background"
+          },
+          {
+            "authority": "Lehman Brothers Hldgs., Inc. v. Kee, 268 A.3d 178 (Del. 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A contract claim accrues when the contract is broken, not when damage is ascertained.",
+            "role": "background"
+          },
+          {
+            "authority": "Lebanon Cnty. Employees' Ret. Fund v. Collis, 287 A.3d 1160 (Del. Ch. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A continuing wrong requires acts so inexorably intertwined that there is but one wrong.",
+            "role": "background"
+          },
+          {
+            "authority": "Guerrieri v. Cajun Cove Condo. Council, 2007 WL 1520039 (Del. Super. Apr. 25, 2007)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Continuity of a contract may be a fact question but need not be.",
+            "role": "background"
+          },
+          {
+            "authority": "ISN Software Corp. v. Richards, Layton & Finger, P.A., 226 A.3d 727 (Del. 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware follows the occurrence rule for accrual.",
+            "role": "background"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sets the reasonable conceivability pleading standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Levy Family Investors, LLC v. Oars + Alps LLC, 2022 WL 245543 (Del. Ch. Jan. 27, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Adding \"fraudulently induced\" to a contract claim does not convert it into fraud.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "YuppTV, Inc. and YuppTV USA, Inc. sued Lyca Media Ltd. in the CCLD for breach of a January 2020 Subscriber Migration and Asset Purchase Agreement and for fraud, and Lyca moved to dismiss under Rule 12(b)(6) on limitations and anti-bootstrapping grounds. The Court held that the contract claim accrued in 2020 and the continuing breach doctrine does not apply, but that §§ 11.8 and 13.14, by keeping noticed claims alive until \"finally resolved,\" extended the statutory period under 10 Del. C. § 8106(c) without express reference to the statute, subject to a 20-year cap for the indefinitely surviving Fundamental Representations. The fraud claim was dismissed as time-barred, because YuppTV was on inquiry notice by mid-2021, and as impermissible bootstrapping. Leave to amend was denied under Rule 143(a)(5) for want of good cause.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 21
+        },
+        "core_legal_issue": "Whether APA survival and indemnification provisions (§§ 11.8 and 13.14), which keep claims noticed within the survival period alive \"until finally resolved,\" extended the three-year statutory limitations period under 10 Del. C. § 8106(c) for a breach of contract claim filed nearly six years after accrual, even though they do not expressly reference the statute; and whether a parallel fraud claim survived limitations (fraudulent concealment and inquiry notice) and the anti-bootstrapping rule.",
+        "coverage_note": "",
+        "disposition": "granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Motion denied as to Count I (breach of contract) and granted as to Count II (fraud), with prejudice; leave to amend denied. On Count I, the claim accrued when Lyca first allegedly breached in 2020 (January 2020 per the conclusion). The continuing breach doctrine does not apply because YuppTV could have pled a prima facie breach by the Transfer Date, and persistent failures or hope of a cure do not make a breach continuing. Timely notice was adequately pled under notice pleading. YuppTV did not plead that the notices complied with the APA, but whether Lyca was prejudiced under § 11.3 is a fact question. Construing §§ 11.8 and 13.14 together with §§ 11.2 and 11.9, the Court held that once notice is given within the survival period the claim survives until \"finally resolved,\" which extends the statutory period under § 8106(c) without any express reference to the statute. The Court read Kilcullen as turning on its own limiting language. For the Fundamental Representations, which survive indefinitely with no outside date, the 20-year statutory limit applies, as in Bear Stearns. On Count II, the fraud claim accrued when the representations were made. Fraudulent concealment tolling fails because YuppTV's own notice allegations show knowledge of the same technical failures, no concealment is alleged after June 2021, and by mid-2021 YuppTV knew the shortfall was uncured, putting it on inquiry notice. The three-year period therefore expired no later than mid-2024. Independently, the fraud claim impermissibly bootstraps the contract claim: it rests on the same representations, relies on post-closing failures to infer falsity, pleads no independent duty, and seeks no distinct damages. Because YuppTV neither amended before its answering brief nor showed good cause under Rule 143(a)(5), the dismissal is with prejudice.",
+        "key_facts_and_concessions": [
+          "YuppTV and Lyca executed the APA on January 24, 2020. When the Migration Period closed on the January 31, 2020 Transfer Date, only 28,783 of the 51,300 subscribers Lyca represented in § 8.9 had migrated.",
+          "Under § 13.14, non-Fundamental Representations survive 15 months and Fundamental Representations (including §§ 8.7 and 8.9) \"survive indefinitely\"; claims asserted by notice before the survival period expires \"shall survive until finally resolved.\"",
+          "Under § 11.8, once notice of a claim is given, \"the right to indemnification with respect thereto shall survive the applicable survival period until such claim is finally resolved and any obligations thereto are fully satisfied.\" Section 11.9 makes indemnification the exclusive remedy, with fraud exempted.",
+          "Section 11.3 required notice within 90 days with reasonable detail, but provides that failure to notify does not relieve the indemnitor of liability to the extent it is not prejudiced. The amended complaint does not allege that the notices were sent in compliance with the APA (including § 13.5's address requirements).",
+          "YuppTV alleges notice on January 9, 2020 (calling Lyca's failures \"a material breach of the APA\"), on October 28, 2020, and in continuing correspondence through June 2021. The Court found those same allegations contradicted its fraudulent concealment theory.",
+          "On June 8, 2021, Huawei told YuppTV that server capacity could not be expanded to deliver the upgrade to the remaining subscribers. No act of concealment after June 2021 is alleged beyond conclusory assertions.",
+          "The complaint was filed December 11, 2025, and the amended complaint on April 23, 2026. YuppTV did not amend or seek leave before its response to the motion was due and made no good-cause showing.",
+          "The fraud claim rests on the same representations (§§ 4.2, 8.7, 8.9, 1.13) and seeks the same damages as the contract claim; YuppTV pled it in the alternative."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Under this decision, survival language keeping noticed claims alive \"until finally resolved\" can extend the statutory limitations period under § 8106(c) without mentioning the statute; a seller wanting only contractual tolling should confine tolling to the contractual survival period, as in the Kilcullen agreement. In the CCLD, plaintiffs should amend or seek leave before the answering brief is due (or make a real good-cause showing under Rule 143(a)(5)), and should recognize that detailed early breach-notice allegations can establish inquiry notice that defeats fraudulent concealment tolling of a parallel fraud claim.",
+        "standard_of_review": "Super. Ct. Civ. R. 12(b)(6) reasonable conceivability. The party asserting tolling bears the burden of pleading its basis with specificity, and fraudulent concealment must be pled with the particularity required for fraud. Absent ambiguity, contract interpretation is a question of law, and the movant's reading must be the only reasonable construction."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405550"
+    }
+  ],
+  "ny_date": "2026-12-30"
 }
