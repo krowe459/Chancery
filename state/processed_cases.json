@@ -2657,12 +2657,26 @@
       "name": "TI Independence v. East Side Maintenance Corp.",
       "processed_at": "2026-12-29T13:49:40-05:00",
       "status": "out_of_scope"
+    },
+    "de-405500": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-1162-TJF",
+      "name": "In Re: Egg Superco, Inc., Assignor, To: Essendant (ABC), LLC, Assignee,",
+      "processed_at": "2026-12-29T19:36:48-05:00",
+      "status": "ok"
+    },
+    "de-405520": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-1122-LM",
+      "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
+      "processed_at": "2026-12-29T19:36:48-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-29T13:49:40-05:00",
+  "last_checked_ny": "2026-12-29T19:36:48-05:00",
   "page_hashes": {
-    "chancery": "43437c4f3edd512feef41742301caca99a624c1ed15f3d03776eadfd4051ef22",
+    "chancery": "05077db5a5076c35c83ded06fcdc42dcd726d94a06f716a09c6e61433654a704",
     "superior": "c50e5a82961bb76d5306528aec9e98bb16cea17807c1ecffad6c2b4032b0f84a",
     "supreme": "8205e207e04ee92b056bd137f238b53b1525999ba2a78140d2a9ee2571aad2fc"
   }

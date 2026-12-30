@@ -892,6 +892,405 @@
         "standard_of_review": "Super. Ct. Civ. R. 12(b)(6) reasonable conceivability (accept well-pleaded facts, draw reasonable inferences, reject conclusory allegations); Super. Ct. Civ. R. 9(b) particularity for fraud, with knowledge and state of mind averable generally."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405470"
+    },
+    {
+      "case_id": "de-405500",
+      "court": "chancery",
+      "date": "2026-12-29",
+      "docket": "C.A. No. 2026-1162-TJF",
+      "judge": "Fox M.",
+      "name": "In Re: Egg Superco, Inc., Assignor, To: Essendant (ABC), LLC, Assignee,",
+      "ny_date": "2026-12-29",
+      "ny_processed_at": "2026-12-29T19:36:48-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Assignee's argument that §§ 7309A and 7310A, coupled with the Court's § 7321A authority, require only jurisdiction over the property and not in personam jurisdiction over the Customers: rejected. Those provisions contemplate that an assignee may have to sue to recover assets, and § 7310A(b)(9) limits recovery to the manner and effect available to the assignor, which ordinarily would have had to sue.",
+          "Assignee's argument that § 7321A(a)(2) and (b) confer broad authority to enter the requested order: rejected. Neither provision prescribes a summary mechanism for compelling payment from a debtor, and the Court's authority over an assignee's powers does not alter how those powers may be exercised.",
+          "Assignee's position that Customers that received notice and failed to object may be bound: rejected. The § 7321A(e) rebuttable presumption of receipt of notice is distinct from consent to jurisdiction and from service of process, and failure to respond does not, without more, waive personal jurisdiction.",
+          "Assignee's reliance on Wolf Investments Fund, LLC v. Capital Source 2000, Inc.: misplaced. That case involved named defendants in an existing action who had moved to dismiss, with independent bases for jurisdiction.",
+          "Assignee's reliance on Price v. Horrigan Contracting Co. for summary recovery of receivership assets: distinguished, because all parties there had a presence in Delaware.",
+          "Assignee's reliance on United States v. Arizona Fuels Corp.: unpersuasive. The Motion did not address 28 U.S.C. § 754's district-filing requirements for receivers or Fed. R. Civ. P. 66.",
+          "Assignee's alternative request for relief against Customers formed under Delaware law (fn. 59): rejected. Summary relief is inappropriate absent additional due process compelling those Customers to act or face a default."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "10 Del. C. § 7310A(b)(9)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "An assignee may recover an asset only in the manner and with the same effect as the assignor could have done absent the assignment, so the assignment does not enlarge collection rights.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 7321A(a)(2), (b), (c), (e)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Grants broad authority over administration of an assignment and the assignee's powers, but no summary payment mechanism; acceptance of the assignment is the assignee's consent to jurisdiction; the presumption of receipt of notice is distinct from consent and service.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 7313A(c)(1)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A creditor's proof of claim constitutes consent to Chancery jurisdiction; the Customers are debtors of the Assignors and were not shown to have filed one.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 7309A(b)(2)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Imposes the assignee's duty to collect or dispose of assets unless abandonment is more economically efficient, which cannot ratchet up the assignee's rights beyond the assignor's.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re Denby-Peterson, 941 F.3d 115 (3d Cir. 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bankruptcy Code § 542(a) turnover is not self-executing and requires an adversary proceeding in which the court determines whether turnover requirements are met.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Matter of Rehab. of Nat'l Heritage Life Ins. Co., 656 A.2d 252 (Del. Ch. 1994)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A successor such as the Insurance Commissioner takes only the rights the insurer had; the possession statute is not self-executing or extraterritorial and requires demand or litigation where the holder is subject to suit.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "11 U.S.C. § 542(a)-(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Even the Bankruptcy Code's express turnover and debt-payment provisions require compliance with substantive and procedural requirements; the ABC Act has no comparable general turnover provision.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Citizens Bank of Md. v. Strumpf, 516 U.S. 16 (1995)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 542(b) is not self-executing, because reading it that way would eviscerate its exceptions to the duty to pay (cited via Denby-Peterson).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Fed. R. Bankr. P. 7001",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Compelling turnover in bankruptcy requires an adversary proceeding, which affords due process absent from the Motion.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Price v. Horrigan Contracting Co., 95 A. 345 (Del. Ch. 1915)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Summary receivership relief involved parties who all had a Delaware presence.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "United States v. Arizona Fuels Corp., 739 F.2d 455 (9th Cir. 1984)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Federal receivers must comply with 28 U.S.C. § 754 filing requirements to obtain jurisdiction over property in other districts; Fed. R. Civ. P. 66 governs administration of estates by receivers.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Wolf Invs. Fund, LLC v. Capital Source 2000, Inc., 2025 WL 429900 (Del. Super. Ct. Feb. 3, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Addressed personal jurisdiction over named defendants in an existing action, with independent jurisdictional bases.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "28 U.S.C. § 754",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A receiver's failure to file in each district where property is located divests it of jurisdiction over that property.",
+            "role": "background"
+          },
+          {
+            "authority": "In re Asousa P'ship, 264 B.R. 376 (Bankr. E.D. Pa. 2001)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Section 542 turnover cannot be used to recover unliquidated or disputed debts or to resolve legitimate contract disputes (fn. 47).",
+            "role": "background"
+          },
+          {
+            "authority": "Matter of NDEP Corp., 193 B.R. 710 (Bankr. D. Del. 1995)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A bankruptcy estate includes the debtor's property wherever located and by whomever held.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(1)-(2)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The decision is a Report under Rule 144(b)(1), not a Final Report under Rule 144(b)(2).",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "In a consolidated Delaware ABC Act proceeding, the Assignee, Essendant (ABC), LLC, moved on notice for an order compelling former customers of the Assignors to pay roughly $19.5 million in accounts receivable, later narrowing the request to non-responding Customers and, alternatively, Delaware-formed Customers. Magistrate Fox denied the Motion in a Letter Report. Drawing on Denby-Peterson's holding that § 542 turnover is not self-executing and on National Heritage's holding that a successor takes no greater rights than its predecessor, the Court read the ABC Act to permit recovery only as the Assignors could have recovered. It also found no personal jurisdiction over Customers that were not parties, were not served with a summons and filed no proofs of claim.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 16
+        },
+        "core_legal_issue": "Whether, in a consolidated Delaware ABC Act proceeding, the Court of Chancery may summarily order former customers of the Assignors (account debtors who have not appeared, been named as parties, served with a summons or filed proofs of claim) to pay outstanding accounts receivable to the Assignee on an omnibus motion, relying on 10 Del. C. §§ 7309A, 7310A and 7321A and on notice of the motion alone.",
+        "coverage_note": "",
+        "disposition": "recommended: denied",
+        "fact_check": {
+          "checked": 17,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "It also found no personal jurisdiction over Customers that were not parties, were not served with a summons and filed no proofs of claim.",
+              "evidence": "Fundamentally ... there does not appear to be sufficient statutory authorization to summarily determine the rights of parties that have not appeared",
+              "field": "brief_summary",
+              "index": null,
+              "opinion_says": "The Court denied the Motion, drawing on Denby-Peterson and National Heritage, and noted Customers were not parties, not served with a summons; it did not make a formal 'finding' of no personal jurisdiction nor rely on National Heritage as a 'successor takes no greater rights' holding in those terms.",
+              "problem": "The Court did not find a lack of personal jurisdiction; it held it could not on this record compel payment, said the Assignee had not established jurisdiction, and left later relief for another day.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "Summary relief may be pursued only against debtors that have actually submitted to Chancery jurisdiction, such as by filing a proof of claim.",
+              "evidence": "The Assignee may institute litigation in a court with the requisite jurisdiction to properly collect.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court said the Assignee may sue in a court with jurisdiction, and that it could not on this record compel payment; it left open later relief, including via proof of claim.",
+              "problem": "The Court did not hold that summary relief is available even against debtors who filed proofs of claim; it left that question for another day and only noted the ABC Act contemplates a proof of claim before additional relief could be granted.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate denied the Assignee's Omnibus Motion to Compel Turnover of Assets. The Court treated the requested relief as most analogous to Bankruptcy Code § 542 turnover, which is not self-executing and requires an adversary proceeding, and noted that the Delaware ABC Act lacks any comparable general turnover provision. Following National Heritage, the Court held that the assignment transferred the Assignors' interests in the receivables without enlarging them or subjecting the Customers to the Court's jurisdiction. Sections 7309A and 7310A contemplate that the Assignee may have to sue, and § 7310A(b)(9) limits it to the Assignors' manner of recovery. Section 7321A gives no summary payment mechanism. The Customers are debtors, not shown to be claimants who consented to jurisdiction under § 7313A(c)(1), and their failure to respond to notice is not consent or a waiver of personal jurisdiction. The Court stated that the Assignee's authority to collect is not in question and that it may institute litigation in a court with the requisite jurisdiction; whether such relief can be granted later in this case is \"a question for another day.\" The report states it is a Report under Rule 144(b)(1), not a Final Report under Rule 144(b)(2); exceptions are stayed, and the Assignee may move to lift the stay of exceptions, which will be addressed promptly.",
+        "key_facts_and_concessions": [
+          "As of November 4, 2026, 110 Customers with receivable balances over $25,000 had refused to pay approximately $19,544,408, despite informal requests and demand letters warning of possible Chancery action.",
+          "The revised proposed order sought relief only against Customers that did not respond or object to the Motion, formally or informally, or request an extension, and asked for entry \"without further notice or hearing.\"",
+          "Verita, the Assignee's claims and noticing agent, served the Motion on the listed Customers on November 6, 2026; the Customers were not made parties or served with a summons.",
+          "The Assignee did not establish that the targeted Customers had filed proofs of claim or otherwise submitted to the Court's jurisdiction; most had neither appeared nor responded.",
+          "On December 2, 2026 the Court requested evidence of personal jurisdiction over the Customers; the Assignee's December 15 response relied on in rem jurisdiction over the property and, alternatively, sought relief only against Delaware-formed Customers (fn. 59).",
+          "The Assignee averred the balances were accurate, undisputed, net of eligible rebates and offsets, and matured, with the Assignors' performance complete.",
+          "An unsigned, undated letter docketed November 25, 2026, from a party that received notice of the Motion, disputed rebate payments and asserted the Assignors owed that party money."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Assignees under the Delaware ABC Act seeking to collect receivables from non-appearing account debtors should bring plenary collection actions, with summons and service, in a forum with personal jurisdiction over each debtor, rather than seek omnibus turnover orders on notice. The Court treated failure to object to notice as neither consent nor waiver. Summary relief may be pursued only against debtors that have actually submitted to Chancery jurisdiction, such as by filing a proof of claim.",
+        "standard_of_review": "Not stated. The Court construed the Delaware ABC Act (10 Del. C. §§ 7301A et seq.), guided by analogous bankruptcy turnover and insurance liquidation principles, and required a basis for personal jurisdiction over the Customers."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405500"
+    },
+    {
+      "case_id": "de-405520",
+      "court": "chancery",
+      "date": "2026-12-29",
+      "docket": "C.A. No. 2025-1122-LM",
+      "judge": "Mitchell M.",
+      "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
+      "ny_date": "2026-12-29",
+      "ny_processed_at": "2026-12-29T19:36:48-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Plaintiffs' argument that they prevailed because the chief issue was their entitlement to additional records and the Court ordered production: rejected. The outcome was mixed, and obtaining additional records did not make Plaintiffs predominate.",
+          "Plaintiffs' reliance on Malkani v. Cunningham: found not instructive. The Malkani fee provision conditioned fees on successfully enforcing rights under the agreement, while § 12.12 does not make successful enforcement of contractual rights a condition of fee shifting.",
+          "HIR's argument that the chief issue was access to confidential information and that HIR won it, citing its sustained Exceptions and Plaintiffs' receipt of only part of the requested relief: rejected. HIR's success in obtaining confidentiality restrictions did not establish that it predominated.",
+          "HIR's reliance on Garner v. Authenticity.ai Invs., LLC, for the proposition that a defendant prevails when only a \"small subset of documents\" is compelled: distinguished. Garner compelled production on two of thirty requests, many unrelated to specific transactions; here several categories tied to most of thirteen transaction-focused requests were ordered.",
+          "Plaintiffs' bad-faith argument (furnishing an organizational chart instead of records, inadequate communication, refusing production, asserting improper defenses, and unnecessarily prolonging the litigation): rejected. There was no clear evidence of bad faith because HIR communicated with Plaintiffs' advisors and provided some responsive information while withholding material it regarded as confidential or sensitive.",
+          "Disputes over the amount and reasonableness of fees, pre-suit and fees-on-fees work, the sufficiency of the Rule 88 submissions, and Plaintiffs' request for leave to seek supplemental enforcement fees: not reached, because neither side established entitlement."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "LPA § 12.12",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "The prevailing party in any legal proceeding regarding the LPA recovers reasonable fees and costs; the term \"prevailing party\" is undefined and contains no claim-by-claim qualifier.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Curry v. Digitz Sols., Inc., C.A. No. 2022-0205-JTL (Del. Ch. Nov. 2, 2022) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The prevailing party is the one that predominates in the litigation, and it need not prevail on every issue.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Bako Pathology LP v. Bakotic, 288 A.3d 252 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "To achieve predominance, a litigant should prevail on the case's \"chief issue.\"",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Autumn Entertainment, Inc. v. Pavr, LLC, 2019 WL 6878577 (Del. Ch. Dec. 13, 2019)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Courts honor the language of prevailing-party provisions, and absent qualifying language such provisions apply all-or-nothing.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Malkani v. Cunningham, 2024 WL 807401 (Del. Ch. Feb. 27, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Its fee provision tied fees to enforcing rights under the agreement, which § 12.12 does not.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Garner v. Authenticity.ai Invs., LLC, 334 A.3d 1108 (Del. Ch. 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A defendant prevailed where production was compelled on only two of thirty requests; not comparable to this mixed result.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Pettry v. Gilead Scis., Inc., 2020 WL 6870461 (Del. Ch. Nov. 24, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Under the American Rule each side pays its own fees, subject to an exception for overly aggressive tactics in resisting a books and records demand.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Seidman v. Blue Foundry Bancorp, 2023 WL 4503948 (Del. Ch. July 7, 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The bad-faith exception is reserved for \"glaringly egregious\" conduct.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Dearing v. Mixmax, Inc., 2023 WL 2632476 (Del. Ch. Mar. 23, 2023) (ORDER)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The fee movant bears the stringent burden of producing clear evidence of bad faith.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Pettry v. Gilead Scis., Inc., 2021 WL 3087027 (Del. Ch. July 22, 2021)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bad faith may be shown by withholding books and records to which the stockholder has a clearly defined and established right.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Avaya, Inc. v. Charter Commc'ns Hldg. Co., LLC, 2016 WL 381261 (Del. Ch. Jan. 29, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Autumn Entertainment for enforcing prevailing-party provisions.",
+            "role": "background"
+          },
+          {
+            "authority": "Jones v. FON Holdings, LLC, 2024 WL 3508528 (Del. Ch. July 23, 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Predominance test for prevailing party.",
+            "role": "background"
+          },
+          {
+            "authority": "W. Willow-Bay Ct., LLC v. Robino-Bay Ct. Plaza, LLC, 2009 WL 458779 (Del. Ch. Feb. 23, 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Predominance test for prevailing party.",
+            "role": "background"
+          },
+          {
+            "authority": "Aveta, Inc. v. Bengoa, 2010 WL 3221823 (Del. Ch. Aug. 13, 2010)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Cited through Autumn Entertainment for all-or-nothing application.",
+            "role": "background"
+          },
+          {
+            "authority": "Shawe v. Elting, 157 A.3d 142 (Del. 2017)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "American Rule.",
+            "role": "background"
+          },
+          {
+            "authority": "Beck v. Atl. Coast PLC, 868 A.2d 840 (Del. Ch. 2005)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Clear-evidence burden for bad faith.",
+            "role": "background"
+          },
+          {
+            "authority": "Bay Cap. Fin., LLC v. Barnes & Noble Educ., Inc., 2020 WL 1527784 (Del. Ch. Mar. 30, 2020)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bad-faith fee-shifting burden.",
+            "role": "background"
+          },
+          {
+            "authority": "McGowan v. Empress Ent., Inc., 791 A.2d 1 (Del. Ch. 2000)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A clearly defined and established right to records.",
+            "role": "background"
+          },
+          {
+            "authority": "6 Del. C. § 17-305",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Statutory basis for the limited partners' inspection demand.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 88",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Vehicle for Plaintiffs' fee motion; the sufficiency of the submissions was not reached.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Exceptions to the final report may be filed within three business days.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "After a paper record trial in limited partners Neil Luthra and Vann Avedisian's books and records action against HIR Holdings LP, both sides moved for fees under the LPA's prevailing-party clause, and Plaintiffs also sought fees under the bad-faith exception. In a final report, the Magistrate in Chancery applied the predominance test to the undefined term \"prevailing party.\" The report concluded that neither side predominated, because Plaintiffs won inspection of several record categories while HIR won confidentiality limits, including through its sustained Exceptions to the Implementing Order. The record also lacked clear evidence of bad faith, so both motions should be denied.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 20
+        },
+        "core_legal_issue": "Whether either side in a limited partnership books and records action was the \"prevailing party\" entitled to fees under LPA § 12.12 (which leaves \"prevailing party\" undefined), where Plaintiffs obtained inspection of several categories of records but HIR obtained confidentiality limitations. A second issue was whether HIR's pre-suit and litigation conduct met the bad-faith exception to the American Rule.",
+        "coverage_note": "",
+        "disposition": "recommended: denied",
+        "fact_check": {
+          "checked": 16,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "several categories tied to most of thirteen transaction-focused requests were ordered",
+              "evidence": "in Garner, the defendant was ordered to produce documents responsive to two out of thirty requests, many of which sought documents and communications unrelated to specific transactions.",
+              "field": "arguments_rejected_or_waived",
+              "index": 3,
+              "opinion_says": "Garner involved two of thirty requests; here the Demand had thirteen requests, most transaction-directed, and several categories of records were ordered.",
+              "problem": "The opinion does not say the ordered categories were tied to most of the thirteen requests; it says most requests were transaction-directed and several categories related to Plaintiffs' interests were ordered.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate in Chancery recommends denying both fee motions. Under LPA § 12.12, \"prevailing party\" is undefined, so the Court applied the predominance test. It found the outcome mixed: Plaintiffs obtained inspection of certain requested records, while HIR obtained limitations protecting confidential or sensitive information under the LPA. Neither side predominated, and under the all-or-nothing provision each bears its own fees. Malkani and Garner were each distinguished. On the American Rule, Plaintiffs offered no clear evidence of bad faith: HIR communicated with Plaintiffs' advisors and produced some responsive information while withholding material it regarded as confidential. The Court did not reach fee amount or reasonableness, pre-suit or fees-on-fees recoverability, the sufficiency of the Rule 88 submissions, or Plaintiffs' request for leave to seek supplemental enforcement fees. The report states: \"This is my final report.\" Exceptions may be filed within three business days under Rule 144.",
+        "key_facts_and_concessions": [
+          "The parties agree that LPA § 12.12 governs fee shifting. It entitles \"[t]he prevailing party in any legal proceeding regarding [the LPA]\" to recover reasonable fees and costs, and it does not define \"prevailing party.\"",
+          "After a January 7, 2026 paper record trial, the Final Report let each Plaintiff inspect balance sheets, income statements and tax returns for their investments, plus non-confidential or sanitized information. It also recognized that the LPA \"permits reasonable limitations on the disclosure of sensitive information beyond core financial reporting and investment-related records.\"",
+          "On September 14, 2026, the Court sustained HIR's Exceptions to the July 8, 2026 Implementing Order. HIR had argued that the order's treatment of confidential internal communications and its definition of \"confidential\" went beyond the confidentiality limits in the Final Report.",
+          "The Demand contained thirteen requests, most directed to transactions affecting Plaintiffs' interests, and the Court ordered production of several categories of records related to those interests, \"subject principally to confidential materials.\"",
+          "Before suit, HIR declined to produce the requested categories based on its confidentiality position and maintained that Plaintiffs were not entitled to more than the reports already provided.",
+          "HIR held a call with Mr. Luthra's advisor and provided an organizational chart. According to HIR, it was willing to provide equivalent information in place of confidential records.",
+          "The Demand was served under 6 Del. C. § 17-305 and LPA §§ 7.3 and 7.4, and, as to Mr. Luthra, Separation Agreement §§ 3(e) and 4(b)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Under an undefined, all-or-nothing prevailing-party clause, a books and records action that ends in a split between production and confidentiality limits may leave both sides bearing their own fees. Parties who want fee recovery in mixed-outcome inspection disputes should draft a definition of \"prevailing party\" or claim-by-claim or partial fee-shifting language. Litigants should not expect the bad-faith exception to apply where the company engaged with the requester and produced some information while withholding material it regarded as confidential.",
+        "standard_of_review": "Contractual fee shifting: the undefined term \"prevailing party\" means the party that \"predominates in the litigation\" by prevailing on the case's chief issue, without needing to win every issue; absent qualifying language, the provision applies all-or-nothing. Bad-faith exception: reserved for \"glaringly egregious\" conduct, and the movant bears the stringent burden of producing \"clear evidence\" of bad faith."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405520"
     }
   ],
   "ny_date": "2026-12-28"
