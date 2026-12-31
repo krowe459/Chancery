@@ -2699,12 +2699,26 @@
       "name": "Marysia Staton & Jason Patterson v. New Castle County Board of Adjustment",
       "processed_at": "2026-12-30T13:26:21-05:00",
       "status": "out_of_scope"
+    },
+    "de-405570": {
+      "court": "chancery",
+      "docket": "C.A. No. 2021-0383-CDW",
+      "name": "Archkey Intermediate Holdings, INC., v. Vincent P. Mona,",
+      "processed_at": "2026-12-30T19:27:40-05:00",
+      "status": "ok"
+    },
+    "de-405580": {
+      "court": "chancery",
+      "docket": "C.A. No. 2026-0395-KSJM",
+      "name": "UFUND LC Mezz Debt LLC v. Lake Castleton Investors, LLC",
+      "processed_at": "2026-12-30T19:27:40-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-30T13:26:21-05:00",
+  "last_checked_ny": "2026-12-30T19:27:40-05:00",
   "page_hashes": {
-    "chancery": "d0a05b1834395d01861d0cbdee55313edecaaac25f2256de8f48723601ac7b62",
+    "chancery": "ae4c09c37cb1035a13ef95725781278ff47f763cd296222a00d4ac9637cca47e",
     "superior": "a3315e7a4dfc180e2022f1cf3f6345193054ab93f8693d9498f676b4830c88f3",
     "supreme": "8205e207e04ee92b056bd137f238b53b1525999ba2a78140d2a9ee2571aad2fc"
   }
