@@ -1,4 +1,233 @@
 {
-  "entries": [],
-  "ny_date": null
+  "entries": [
+    {
+      "case_id": "de-405590",
+      "court": "chancery",
+      "date": "2026-12-31",
+      "docket": "C.A. No. 2025-1479-LM",
+      "judge": "Mitchell M.",
+      "name": "Apoorva Lakshman v. BTL Foundation for International Services, et al.",
+      "ny_date": "2026-12-31",
+      "ny_processed_at": "2026-12-31T13:43:03-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Petitioner's corporate-governance standing theory (biological daughter, co-executor, beneficiary): rejected. Section 225 is open only to members, directors or officers. She is none of these, and membership in a nonstock corporation does not pass by inheritance unless the charter or bylaws so provide. Her own allegation that her membership requests were ignored confirms she is not a member.",
+          "Petitioner's argument that Mr. Venkatesh's removal from his Will and trust roles invalidates his Vice-Chairman appointment: rejected. Those instruments determined who would administer the estate and trust, not who serves on BTLF's Board.",
+          "Petitioner's contention that BTLF \"operates in substance as a charitable trust\" so that trust principles govern: rejected. Under Oberly and Wier, corporate law governs a charitable corporation, and the corporation's special duty to its charitable goals does not enlarge the class of persons who may sue.",
+          "Petitioner's trust-based standing theory: rejected even treating BTLF as a charitable trust. Enforcement lies with the Attorney General, and 12 Del. C. § 3303(b) reaches only a settlor or the settlor's designee, not heirs or personal representatives. She identified no individual \"special interest.\"",
+          "Petitioner's oral-argument contention that, as co-trustee and beneficiary of the Irrevocable Trust, she must ensure assets passing to BTLF are used as her father intended: rejected. The trust agreement distributes the balance outright \"free from trust\" and imposes no such duty; trustees uncertain about an undistributed asset may petition for instructions.",
+          "Petitioner's \"structured fiduciary nexus\" theory combining her roles: rejected. Several positions that each confer no right in BTLF's governance do not create one in combination.",
+          "Petitioner's claim that Respondents owed her individual fiduciary duties (including under Restatement (Third) of Trusts §§ 76-78): rejected. Any duties concerning BTLF's governance and assets run to BTLF or its charitable beneficiaries.",
+          "Respondents' laches defense as to the property-use claim: rejected at the pleading stage. The alleged ongoing occupancy pleads a continuing wrong, so the claim is timely.",
+          "Petitioner's characterization of the 2016 appointments as void ab initio for quorum and notice defects: not decided. Fn. 127 states that, given the lack of standing, the Court does not decide whether the defects would make the appointments void or voidable, or what effect that would have on laches.",
+          "Petitioner's requests for records, discovery, a forensic auditor, eviction, restitution and injunctive relief: deferred to the extent they concern the property-use claim and otherwise denied. Any independent books-and-records claim was dismissed without prejudice for failure to identify its legal basis, prerequisites or proper plaintiff."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 225(a)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Only a stockholder (member), director or officer whose title is contested may challenge board composition.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 114",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "\"Stockholder\" means \"member\" for nonstock corporations (§ 114(a)(1)); a charitable nonstock corporation is a § 501(c)(3)-exempt nonstock corporation governed by the DGCL (§ 114(d)(1), (d)(4)).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 102(a)(4)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Membership is set by the certificate and bylaws; absent designation, members are those entitled to vote for the governing body.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wier v. Howard Hughes Med. Inst., 407 A.2d 1051 (Del. Ch. 1979)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A founder's membership and powers do not pass to the estate. Trust-based standing rules do not apply to a charitable corporation, heirs have no common-law oversight right, and a donor who has parted with all interest lacks standing to control the fund.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Gassis v. Corkery, 2014 WL 2200319 (Del. Ch. May 28, 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "There is no § 225 standing for a non-director, non-officer, non-member, and charitable corporation fiduciaries owe duties to its beneficiaries.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Oberly v. Kirby, 592 A.2d 445 (Del. 1991)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Corporate rather than trust principles govern a charitable corporation, and the Attorney General represents its beneficiaries.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "12 Del. C. § 3303(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A settlor or the settlor's designee may sue to enforce a charitable trust; the statute does not mention heirs or personal representatives.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Pollock v. Peterson, 271 A.2d 45 (Del. Ch. 1970)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Attorney General enforces charitable trusts, but identifiable beneficiaries may have standing without the Attorney General.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Ct. Ch. R. 17(a)(2)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "No dismissal for want of the real party in interest until it has had a reasonable opportunity to ratify, join or be substituted.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Lebanon Cnty. Employees' Retirement Fund v. Collis, 287 A.3d 1160 (Del. Ch. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Under the continuing wrong doctrine, a claim is timely if the last act falls within the limitations period.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "10 Del. C. § 8106",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The analogous limitations period for breach of fiduciary duty is three years.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Olga J. Nowak Irrevocable Trust v. Voya Financial, Inc., 2022 WL 2359628 (Del. Ch. June 30, 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Filing after the analogous period is presumptively unreasonable delay, and prejudice is presumed.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Matter of Stephen A. Marks Found., Inc., 2026 WL 1031096 (Del. Ch. Apr. 16, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Applied Wier: a deceased founder's membership did not pass to his estate.",
+            "role": "background"
+          },
+          {
+            "authority": "Hockessin Cmty. Center, Inc. v. Swift, 59 A.3d 437 (Del. Ch. 2012)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Definitions of nonstock and charitable nonstock corporations; default rule for identifying members.",
+            "role": "background"
+          },
+          {
+            "authority": "Restatement (Second) of Trusts § 391 & cmt. c",
+            "check": "not_checked",
+            "kind": "other",
+            "proposition": "Excludes a settlor's heirs, personal representatives and next of kin from \"special interest\" standing.",
+            "role": "background"
+          },
+          {
+            "authority": "Transpolymer Indus., Inc. v. Chapel Main Corp., 1990 WL 168276 (Del. 1990) (TABLE)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "An entity such as a trust must appear through an attorney.",
+            "role": "background"
+          },
+          {
+            "authority": "Ontario Provincial Council of Carpenters' Pension Tr. Fund v. Walton, 294 A.3d 65 (Del. Ch. 2023)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Inquiry notice arises from facts that would lead a reasonable person to investigate.",
+            "role": "background"
+          },
+          {
+            "authority": "Turner v. Lam Rsch. Corp., 2026 WL 3084398 (Del. Ch. Oct. 15, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A claim accrues at the wrongful act; tolling lasts only until actual or inquiry notice.",
+            "role": "background"
+          },
+          {
+            "authority": "Reid v. Spazio, 970 A.2d 176 (Del. 2009)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Elements of laches.",
+            "role": "background"
+          },
+          {
+            "authority": "12 Del. C. § 3324",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "A trustee's authority extends to the trust she administers.",
+            "role": "background"
+          },
+          {
+            "authority": "Estate of Barotz v. Wilm. Savings Fund Society, FSB (Del. Ch. June 29, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Standing requires injury to a legally protected interest within the zone of interests; timeliness may be decided on a 12(b)(6) motion only from the face of the complaint.",
+            "role": "background"
+          },
+          {
+            "authority": "Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531 (Del. 2011)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rule 12(b)(6) reasonable conceivability standard.",
+            "role": "background"
+          },
+          {
+            "authority": "Hall v. Coupe, 2016 WL 3094406 (Del. Ch. May 25, 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Pro se pleadings are read with forgiving eyes but must still plead sufficient facts.",
+            "role": "background"
+          },
+          {
+            "authority": "Ct. Ch. R. 144(b)(1), (c)(2)(A)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The report issues under Rule 144(b)(1), is not a Final Report, and exceptions are stayed until the Final Report.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Pro se Petitioner Apoorva Lakshman, the founder's daughter, sued BTLF and its board members to void the December 2016 appointments of Suvarna Lakshman as Chairperson and Punith Venkatesh as Vice-Chairman, and to challenge the alleged personal use of BTLF's residential property; Respondents moved to dismiss for lack of standing and laches. The Magistrate in Chancery concluded that BTLF is a charitable nonstock corporation and that none of Petitioner's family or fiduciary roles gives her standing under § 225 or trust law. The appointment challenge is also barred by laches, as she was on inquiry notice by 2021. The property-use claim states a timely continuing-wrong claim, but because it belongs to BTLF and its beneficiaries, it is held open for 60 days for the BTLE Trust, which BTLF's governing instrument names as an organization it \"shall support,\" to appear through Delaware counsel.",
+        "citation_check": {
+          "not_checked": 1,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether the founder's daughter, suing pro se as co-executor and beneficiary of his Will, co-trustee and beneficiary of his Irrevocable Trust, and trustee of a supported organization, has standing in her individual capacity to challenge the December 2016 appointments of BTLF's Chairperson and Vice-Chairman and the alleged personal use of BTLF property. BTLF is a charitable nonstock corporation whose charter lists membership conditions as \"NONE.\" A second question was whether the appointment challenge, and a separate property-use claim, are barred by laches.",
+        "coverage_note": "",
+        "disposition": "recommended: granted in part and denied in part",
+        "fact_check": {
+          "checked": 21,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The Magistrate recommends granting the motion as to the 2016 appointments and related governance decisions and denying it at this stage as to the property-use claim. This is a Report under Ct. Ch. R. 144(b)(1), \"not a Final Report\"; exceptions are stayed under Rule 144(c)(2)(A).\n\nFor purposes of the motion, the Court found BTLF to be a charitable nonstock corporation governed by the DGCL. Petitioner lacks individual standing under § 225 because she is not a member, director or officer. Her alternative trust theory also fails: corporate law governs, the Attorney General enforces charitable trusts, § 3303(b) does not cover heirs, and the Irrevocable Trust distributes to BTLF free from trust.\n\nAlternatively, the appointment challenge is barred by laches. The claim accrued in December 2016 and the Petition pleads no tolling facts. Mr. Lakshman's death and BTLF's failure to answer her 2019-2021 governance inquiries put Petitioner on inquiry notice no later than 2021, so the three-year period expired by the end of 2024, and the presumption of prejudice is unrebutted.\n\nThe claim that BTLF property is used as Suvarna Lakshman's personal residence is reasonably conceivable and timely as a continuing wrong. Because the alleged harm runs to BTLF and its beneficiaries, Petitioner cannot pursue it individually or represent the BTLE Trust pro se. The Court declined to treat her oral-argument statement as a waiver of her BTLE Trust position, citing her pro se status and that she could not waive the trust's rights.\n\nUnder Rule 17(a)(2), the BTLE Trust has 60 days to appear through Delaware counsel and ratify, join or be substituted on the property-use claim. Its filing should identify who authorized it under the BTLE Trust's governing documents and explain its standing, and it may raise any obstacle posed by Suvarna Lakshman's role in both organizations. The deadline is extendable for good cause; absent a filing, the claim will be dismissed without prejudice. This opportunity does not extend to the 2016 appointments, and the Court expressed no view on whether the BTLE Trust will establish standing.\n\nRemedies tied to the appointments are unavailable. Requests for records, discovery, an auditor, eviction, restitution and an injunction are deferred as to the property claim and otherwise denied, and any independent books-and-records claim is dismissed without prejudice.",
+        "key_facts_and_concessions": [
+          "Suvarna Lakshman filed BTLF's Certificate of Incorporation as a nonstock corporation on November 9, 2017; it lists conditions of membership as \"NONE.\" After oral argument, Respondents' counsel confirmed that the Certificate is BTLF's operative charter, that the 2003 Instrument operates as its Bylaws, and that neither has been amended (fn. 8). Petitioner does not challenge the validity of the 2017 incorporation.",
+          "The 2003 Instrument names only Mr. Lakshman as \"founder Member\" and Chairman for life. It lets him name the next Chairman \"through his will or other legal means\" and otherwise leaves the choice to the remaining Board. Neither the Will nor its codicils names a successor Chairman.",
+          "On December 3, 2016, the Board appointed Suvarna Lakshman Chairwoman and Mr. Venkatesh Vice-Chairman; Petitioner alleges she was not informed of or present at the meeting. The Petition was filed December 23, 2025. Fn. 25 notes that a July 5, 2018 email places Mr. Venkatesh's appointment in 2018, which the Court found immaterial because both dates are more than three years before filing.",
+          "Petitioner alleges that her requests to BTLF for membership, governance records and emergency grants between 2019 and 2021, including a December 30, 2019 letter to its Treasurer, were ignored or denied. By December 2016 she had signed a trust resolution reciting her father's death.",
+          "The Irrevocable Trust agreement directs the trustees to distribute the balance of principal to BTLF \"free from trust\" and \"for its general purposes.\" It does not restrict BTLF's use of those assets or direct the trustees to supervise BTLF.",
+          "The 2003 Instrument's first objective is to support the BTLE Trust. Petitioner alleges she is a lifetime trustee of the BTLE Trust, that the school she leads under it has received no BTLF support, and that Suvarna Lakshman claims to be its Chairperson.",
+          "In 2019, real property at 125 Felix Drive, Newark, was deeded to BTLF as a \"Delaware charitable trust.\" BTLF's tax filings list that address as BTLF's office and as the personal address of Suvarna Lakshman and of Secretary Isheta Smith. Petitioner alleges the residential occupancy is ongoing.",
+          "At oral argument, Petitioner first said she was not asserting standing as a BTLE Trust trustee, then confirmed she is a trustee of that trust. Separately, she clarified that her standing argument does not rest on 12 Del. C. § 6504 (fn. 58)."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "A founder's relatives and the fiduciaries of the founder's estate or trusts cannot contest a charitable nonstock corporation's board unless its certificate or bylaws make them members, directors or officers, or the founder designated them to enforce the charity. An organization the governing instrument names as a supported beneficiary should appear itself through Delaware counsel. Governance challenges should be filed within three years of inquiry notice; here, unanswered requests for membership and governance records were held to trigger that notice.",
+        "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability, with all reasonable inferences drawn for the non-movant and pro se filings construed \"with forgiving eyes.\" Dismissal on timeliness grounds requires that the complaint's allegations show on their face that the claim was filed too late."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405590"
+    }
+  ],
+  "ny_date": "2026-12-31"
 }

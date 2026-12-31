@@ -2713,13 +2713,27 @@
       "name": "UFUND LC Mezz Debt LLC v. Lake Castleton Investors, LLC",
       "processed_at": "2026-12-30T19:27:40-05:00",
       "status": "ok"
+    },
+    "de-405590": {
+      "court": "chancery",
+      "docket": "C.A. No. 2025-1479-LM",
+      "name": "Apoorva Lakshman v. BTL Foundation for International Services, et al.",
+      "processed_at": "2026-12-31T13:43:03-05:00",
+      "status": "ok"
+    },
+    "de-405620": {
+      "court": "supreme",
+      "docket": "494, 2026",
+      "name": "Sussex County Council vs Mulberry Knoll Associates, LLC",
+      "processed_at": "2026-12-31T13:43:03-05:00",
+      "status": "out_of_scope"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-30T19:27:40-05:00",
+  "last_checked_ny": "2026-12-31T13:43:03-05:00",
   "page_hashes": {
-    "chancery": "ae4c09c37cb1035a13ef95725781278ff47f763cd296222a00d4ac9637cca47e",
+    "chancery": "e2687aac8e797841c0c381325d51de4b6645c6c8e0d77dcb00d5541360df732c",
     "superior": "a3315e7a4dfc180e2022f1cf3f6345193054ab93f8693d9498f676b4830c88f3",
-    "supreme": "8205e207e04ee92b056bd137f238b53b1525999ba2a78140d2a9ee2571aad2fc"
+    "supreme": "2f416b933a8f6b788685e6b23d63bf251e91e746c10d3164341e4a217691587e"
   }
 }
