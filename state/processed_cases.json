@@ -2727,13 +2727,34 @@
       "name": "Sussex County Council vs Mulberry Knoll Associates, LLC",
       "processed_at": "2026-12-31T13:43:03-05:00",
       "status": "out_of_scope"
+    },
+    "de-405630": {
+      "court": "superior",
+      "docket": "N25C-02-073 PAW",
+      "name": "Lisa Kenevan, et. al. v. TikTok LLC, et. al.",
+      "processed_at": "2026-12-31T19:31:56-05:00",
+      "status": "out_of_scope"
+    },
+    "de-405640": {
+      "court": "supreme",
+      "docket": "521, 2026",
+      "name": "Young-Jik Lee v. Swan Practice Holdings, P.C.",
+      "processed_at": "2026-12-31T19:31:56-05:00",
+      "status": "ok"
+    },
+    "de-405650": {
+      "court": "chancery",
+      "docket": "C.A. No. 2024-0538-JTL",
+      "name": "In re Irrevocable Resignation Bylaw Litigation",
+      "processed_at": "2026-12-31T19:31:56-05:00",
+      "status": "ok"
     }
   },
   "failures": {},
-  "last_checked_ny": "2026-12-31T13:43:03-05:00",
+  "last_checked_ny": "2026-12-31T19:31:56-05:00",
   "page_hashes": {
-    "chancery": "e2687aac8e797841c0c381325d51de4b6645c6c8e0d77dcb00d5541360df732c",
-    "superior": "a3315e7a4dfc180e2022f1cf3f6345193054ab93f8693d9498f676b4830c88f3",
-    "supreme": "2f416b933a8f6b788685e6b23d63bf251e91e746c10d3164341e4a217691587e"
+    "chancery": "b24ea15cdc98e1262cd07adb39aaced4aa36e4b51a82ec3c80d9f7f87ea378fa",
+    "superior": "de32d6a66b04c5e357fca185b0b80111c8350d357f08886ae9f2e3a701c0e041",
+    "supreme": "79713de94220977c330791d90d746598ec5dae309505a6c48fecdcb7caf309c7"
   }
 }

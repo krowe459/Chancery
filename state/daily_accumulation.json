@@ -227,6 +227,351 @@
         "standard_of_review": "Ct. Ch. R. 12(b)(6) reasonable conceivability, with all reasonable inferences drawn for the non-movant and pro se filings construed \"with forgiving eyes.\" Dismissal on timeliness grounds requires that the complaint's allegations show on their face that the claim was filed too late."
       },
       "url": "https://courts.delaware.gov/opinions/download.aspx?id=405590"
+    },
+    {
+      "case_id": "de-405650",
+      "court": "chancery",
+      "date": "2026-12-31",
+      "docket": "C.A. No. 2024-0538-JTL",
+      "judge": "Laster V.C.",
+      "name": "In re Irrevocable Resignation Bylaw Litigation",
+      "ny_date": "2026-12-31",
+      "ny_processed_at": "2026-12-31T19:31:56-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "IRB Firms' ripeness argument that a declaratory facial challenge cannot be brought now: rejected. Under AES, a facial challenge is ripe once the bylaw is adopted, and under Moelis the claim accrues at adoption and is lost to laches after three years.",
+          "IRB Firms' argument that, even if someone will litigate IRB validity someday, resolution should await a likely expedited proceeding during a proxy contest: rejected. An expedited setting limits judicial reflection, risks adoption- and use-specific facts leaking into the facial analysis, and lets potentially invalid provisions spread; clear-day adjudication also promotes stability and predictability.",
+          "IRB Firms' characterization of the suits as extractive litigation because the same firm filed fourteen cases in close succession: rejected. Delaware relies on private stockholder litigation for governance enforcement, and consolidated suits against multiple firms let defendants share defense costs and avoid a \"negative lottery\" in fee awards.",
+          "IRB Firms' argument that IRBs cause cognizable injury only by affecting a stockholder's right to nominate, and that plaintiffs assert a generalized, hypothetical grievance like the voters in Albence v. Mennella: rejected. Albence involved no change to an entity-specific contract, whereas inserting an unlawful bylaw breaches the corporate contract to which the plaintiffs are parties.",
+          "IRB Firms' reliance on the rights-plan and proxy-put cases (Moran, Williams, Ballantine), where standing turned on showing a chilling effect: distinguished. Rights plans and debt agreements are presumptively third-party agreements that do not alter the corporate contract, so those plaintiffs had to prove a separate direct injury."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "8 Del. C. § 109(b)",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "Bylaws may contain only provisions not inconsistent with law or the charter, so stockholders have a contract right to bylaws free of unlawful provisions.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "In re AES Corp., 362 A.3d 337 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A facial validity challenge is fit for review once the bylaw is adopted and operative; bylaws are part of the corporate contract. The Court respectfully disagreed with AES's holding that an as-applied adoption challenge requires a real nomination controversy but acknowledged it as binding (fns. 65, 102).",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Moelis & Co. v. W. Palm Beach Firefighters' Pension Fund, 360 A.3d 215 (Del. 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A facial challenge to a governance arrangement accrues at adoption and becomes untimely under laches three years later, so it must be ripe at adoption; as-applied challenges remain available.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Wright v. Farello, 2025 WL 3012956 (Del. Ch. Oct. 27, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A facial challenge to a bylaw presents a pure question of law on static facts and is ripe; ripeness is left to the court's discretion.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Boilermakers Loc. 154 Ret. Fund v. Chevron Corp., 73 A.3d 934 (Del. Ch. 2013)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The facial statutory validity of board-adopted bylaws can be adjudicated without awaiting an enforcement dispute, with efficiency benefits for other corporations.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "XL Specialty Ins. Co. v. WMI Liquidating Tr., 93 A.3d 1208 (Del. 2014)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Ripeness requires a common sense assessment; a dispute is generally ripe if litigation appears unavoidable and the material facts are static.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Kellner v. AIM ImmunoTech Inc., 320 A.3d 239 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Bylaw claims should be heard when litigation is unavoidable and the facts are static; Kellner's two-step framework for bylaw challenges.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Gannett Co. v. Bd. of Managers of the Del. Crim. Just. Info. Sys., 840 A.2d 1232 (Del. 2003)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Sets the four prerequisites for declaratory relief, the fourth being ripeness.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "8 Del. C. § 394",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The DGCL is part of every corporation's charter and thus of the corporate contract.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Hassanein v. NTO Fund I, 2026 WL 2240127 (Del. Ch. Aug. 4, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The DGCL, charter and bylaws form a multi-party contract, and stockholders can sue directly to enforce contractual constraints on board authority.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Tooley v. Donaldson, Lufkin & Jenrette, Inc., 845 A.2d 1031 (Del. 2004)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Stockholders suffer direct injury from breach of their contractual rights even when all stockholders share the same right and injury.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Carlsen v. GameStop, Inc., 833 F.3d 903 (8th Cir. 2016)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "A party to an allegedly breached contract has a cognizable interest for standing purposes regardless of the merits of the breach.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Albence v. Mennella, 320 A.3d 212 (Del. 2024)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Voters' vote-dilution challenge to absentee and early-voting laws was a generalized grievance; the case involved no change to an entity-specific contract.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Siegel v. Morse, 2025 WL 1101624 (Del. Ch. Apr. 14, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Held as-applied and adoption challenges to an advance notice bylaw unripe absent a nomination; the plaintiff there disclaimed a facial challenge, and the Court criticized its two-part taxonomy.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Moran v. Household Int'l, Inc., 490 A.2d 1059 (Del. Ch. 1985); In re Williams Cos. S'holder Litig., 2021 WL 754593 (Del. Ch. 2021); Pontiac Gen. Empls. Ret. Sys. v. Ballantine (Del. Ch. 2014-2015) (TRANSCRIPT)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Rights-plan and proxy-put cases required a chilling-effect injury because those third-party agreements do not alter the corporate contract.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Stroud v. Milliken Enters., 552 A.2d 476 (Del. 1989); Energy P'rs, Ltd. v. Stone Energy Corp., 2006 WL 2947483 (Del. Ch. 2006); Bebchuk v. CA, Inc., 902 A.2d 737 (Del. Ch. 2006)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Caution against declaring novel corporate law issues on changed or sparse facts, or on bylaws not yet adopted; none of those conditions is present here.",
+            "role": "distinguished"
+          },
+          {
+            "authority": "Carroll v. Burstein, 2025 WL 2446891 (Del. Ch. Aug. 25, 2025)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Facial bylaw challenges are treated as ripe.",
+            "role": "background"
+          },
+          {
+            "authority": "10 Del. C. §§ 6501-6513",
+            "check": "verified",
+            "kind": "statute",
+            "proposition": "The Declaratory Judgment Act is remedial and liberally construed.",
+            "role": "background"
+          },
+          {
+            "authority": "Albence v. Higgin, 295 A.3d 1065 (Del. 2022)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Delaware standing elements track Article III, though Delaware courts may hear cases federal courts cannot.",
+            "role": "background"
+          },
+          {
+            "authority": "Lujan v. Defs. of Wildlife, 504 U.S. 555 (1992)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Defines injury in fact.",
+            "role": "background"
+          },
+          {
+            "authority": "Schick Inc. v. Amalgamated Clothing & Textile Workers Union, 533 A.2d 1235 (Del. Ch. 1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Lists factors for practical ripeness evaluation.",
+            "role": "background"
+          },
+          {
+            "authority": "United States v. Salerno, 481 U.S. 739 (1987)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Origin of the \"no set of circumstances\" facial challenge test, which the Court criticized.",
+            "role": "background"
+          },
+          {
+            "authority": "Bird v. Lida, Inc., 681 A.2d 399 (Del. Ch. 1996)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "Fee awards incentivize stockholder monitoring litigation.",
+            "role": "background"
+          }
+        ],
+        "brief_summary": "Stockholders of seven Delaware corporations (the IRB Firms) sought declaratory judgments that board-adopted irrevocable resignation bylaws facially violate the DGCL; the IRB Firms moved to dismiss for lack of ripeness and standing. Vice Chancellor Laster held the facial (Berle I Existence) challenge ripe under AES and Moelis, because it presents a pure legal question on static facts and accrues at adoption subject to a three-year laches bar. The Court held that plaintiffs have standing because adopting an allegedly unlawful bylaw breaches the stockholders' contract right, under 8 Del. C. § 109(b), to lawful bylaws, distinguishing Albence v. Mennella and the rights-plan and proxy-put chilling-effect cases as not involving changes to the corporate contract.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 23
+        },
+        "core_legal_issue": "Whether stockholders' declaratory judgment challenge to the facial validity of board-adopted irrevocable resignation bylaws (IRBs) under the DGCL is ripe, and whether the stockholders have standing to bring it, where no director nomination has been made and no IRB has been invoked.",
+        "coverage_note": "",
+        "disposition": "denied",
+        "fact_check": {
+          "checked": 16,
+          "coverage": "full",
+          "dropped_unconfirmed": 1,
+          "dropped_vague": 0,
+          "flags": [],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "The IRB Firms' motions to dismiss for lack of ripeness and standing are denied. On ripeness, the Court classified plaintiffs' claim as a Berle I Existence Challenge, which is necessarily facial and presents a pure question of law. Under AES, Moelis, Kellner, Boilermakers, Wright and Carroll, such a challenge ripens at least when the bylaw comes into existence and, under Moelis, becomes untimely three years after adoption. The Court also conducted a ground-up ripeness analysis. The facts are static. Litigation is unavoidable given the IRBs' reallocation of power to the incumbent board majority, which the Court found comparable in scale to rights plans. An expedited mid-proxy-contest ruling would be inferior, and delay risks the spread of potentially invalid provisions. On standing, stockholders are parties to a corporate contract comprising the DGCL (8 Del. C. § 394), the charter and the bylaws, and § 109(b) entitles them to bylaws that contain no unlawful provisions. Assuming the claims are valid, adopting an unlawful IRB breaches that contract and is a direct injury in fact. The Court developed a taxonomy of Existence, Use and Adoption Challenges. In footnotes 65 and 102 and in the text, it stated its respectful view that Adoption Challenges (Berle I or II) should be ripe on adoption, contrary to AES, but recognized AES as binding and noted that this case does not implicate the issue. The merits of the IRBs' validity were not reached.",
+        "key_facts_and_concessions": [
+          "Plaintiffs' complaints seek only a declaratory judgment that the IRBs are facially invalid because they conflict with the DGCL, based on the plain text of three DGCL provisions. The Court treated this as a pure Berle I Existence Challenge; plaintiffs did not assert any Berle II adoption challenge.",
+          "Each IRB requires an irrevocable letter of resignation from any stockholder-nominated director candidate. The resignation becomes effective if the board later determines that the director or nominating stockholder gave inaccurate or misleading information (the Misleading Statement Trigger) or breached a bylaw representation or obligation (the Breach Trigger).",
+          "Five IRB Firms (Ashland, GXO, Insulet, Knife River, Vestis) have both triggers; Blueprint and HubSpot have only the Misleading Statement Trigger.",
+          "Ashland, Blueprint, HubSpot and Insulet require resignations only from stockholder nominees seeking inclusion in the company's proxy; GXO, Knife River and Vestis require them from all nominees included in the proxy materials, including board nominees.",
+          "Plaintiffs originally sued fourteen corporations. In a companion decision (Dkt. 55), the challenges to the seven IRBs adopted more than three years before suit were dismissed under laches, leaving seven IRB Firms (fn. 1).",
+          "On standing, the only dispute is injury. On the Declaratory Judgment Act, there was no meaningful dispute about the first three Gannett prerequisites, leaving only ripeness.",
+          "The Court sua sponte deferred ruling until the Delaware Supreme Court decided Moelis and AES, then sua sponte requested supplemental briefing; no one objected.",
+          "Defendants also defended the IRBs on the merits; the Court did not reach the merits."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Stockholders intending to challenge a board-adopted bylaw as facially inconsistent with the DGCL need not await a nomination or enforcement event, and should sue within three years of adoption or risk a Moelis laches bar. Defendants should expect ripeness and standing defenses to fail against pure facial validity challenges. Berle II adoption challenges remain subject to AES's requirement of a concrete nomination controversy, notwithstanding this Court's stated disagreement with AES.",
+        "standard_of_review": "Motions to dismiss on justiciability grounds. The Court assumed the underlying claim is valid and gave plaintiffs the benefit of all reasonable inferences (fn. 7). Ripeness was decided by a \"common sense assessment\" of the plaintiff's interest in immediate relief against the court's interest in postponing review (XL Specialty), within the four Gannett prerequisites for declaratory relief. Standing required injury, causation and redressability, applied prudentially in Delaware."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405650"
+    },
+    {
+      "case_id": "de-405640",
+      "court": "supreme",
+      "date": "2026-12-31",
+      "docket": "521, 2026",
+      "judge": "Zurn J.",
+      "name": "Young-Jik Lee v. Swan Practice Holdings, P.C.",
+      "ny_date": "2026-12-31",
+      "ny_processed_at": "2026-12-31T19:31:56-05:00",
+      "opinion_type": "Civil",
+      "summary": {
+        "arguments_rejected_or_waived": [
+          "Dr. Lee's argument that the decision decided a question of first impression (Rule 42(b)(iii)(A)): rejected by the Court of Chancery, with the Supreme Court agreeing, because despite the specific business structure the ruling rested on well-settled principles of law governing enforcement of restrictive covenants.",
+          "Dr. Lee's argument that interlocutory review will serve considerations of justice (Rule 42(b)(iii)(H)) because his inability to accept new Medicare Advantage patients through another risk-bearing entity threatens harm to his practice: the Court of Chancery called it a \"closer call\" but rejected it absent other supporting factors, given that interlocutory appeals \"should be exceptional, not routine.\" The Supreme Court agreed, noting that the injunction does not restrain Dr. Lee from practicing medicine and that he agreed to the covenants for a substantial payout.",
+          "Dr. Lee's argument that interlocutory review might terminate the litigation (Rule 42(b)(iii)(G)): accepted by the Court of Chancery but held insufficient standing alone to support certification, and the Supreme Court agreed."
+        ],
+        "authorities_cited": [
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Strict standards for certifying interlocutory appeals, which the application did not meet.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(d)(v)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "Applications for interlocutory review are addressed to the Supreme Court's sound discretion.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Swan Practice Holdings, P.C. v. Lee, 2026 WL 3592003 (Del. Ch. Nov. 23, 2026)",
+            "check": "verified",
+            "kind": "case",
+            "proposition": "The Court of Chancery's order denying certification, whose Rule 42(b)(iii) analysis the Supreme Court adopted.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(A)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The question-of-first-impression factor, not satisfied where the ruling rests on well-settled restrictive-covenant law.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(G)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The possibility that review may terminate the litigation is insufficient standing alone.",
+            "role": "relied_on"
+          },
+          {
+            "authority": "Del. Supr. Ct. R. 42(b)(iii)(H)",
+            "check": "verified",
+            "kind": "rule",
+            "proposition": "The considerations-of-justice factor did not support review on these facts.",
+            "role": "relied_on"
+          }
+        ],
+        "brief_summary": "Dr. Lee sought interlocutory review of the Court of Chancery's preliminary injunction (oral ruling September 23, 2026; the judge is not named in the order) enforcing, in narrowed form, sale-of-business noncompetition and nonsolicitation covenants in favor of Swan, the acquirer of SMG. The Court of Chancery denied certification. The Supreme Court refused the appeal, agreeing that the Rule 42(b)(iii) factors did not weigh in favor of review. It stressed Dr. Lee's substantial payout for the covenants, that the injunction does not bar him from practicing medicine, and that the issues are better decided on a complete factual record.",
+        "citation_check": {
+          "not_checked": 0,
+          "not_found": 0,
+          "verified": 6
+        },
+        "core_legal_issue": "Whether the Supreme Court should accept an interlocutory appeal, refused certification by the Court of Chancery, from a narrow preliminary injunction enforcing noncompetition and nonsolicitation covenants in an Individual Restrictive Covenant Agreement (\"RCA\") that Dr. Lee signed as a condition of Swan's acquisition of Seoul Medical Group (\"SMG\"), an independent practice association.",
+        "coverage_note": "",
+        "disposition": "other",
+        "fact_check": {
+          "checked": 11,
+          "coverage": "full",
+          "dropped_unconfirmed": 0,
+          "dropped_vague": 0,
+          "flags": [
+            {
+              "assertion": "with the Supreme Court agreeing, because despite the specific business structure the ruling rested on well-settled principles",
+              "evidence": "the court rejected Dr. Lee's argument that the decision decided a question of first impression because, notwithstanding the specific structure of the business, the court \"based its ruling on well-settled principles of law",
+              "field": "arguments_rejected_or_waived",
+              "index": 0,
+              "opinion_says": "The Court of Chancery rejected the first-impression argument on this basis, and the Supreme Court generally agreed the Rule 42(b)(iii) criteria did not favor review.",
+              "problem": "The Supreme Court did not separately address or adopt the first-impression reasoning; it only agreed generally that the criteria do not favor review.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "The Supreme Court agreed, noting that the injunction does not restrain Dr. Lee from practicing medicine and that he agreed to the covenants for a substantial payout.",
+              "evidence": "Although the court saw a \"closer call\"... this factor also did not support interlocutory review. ... Dr. Lee agreed to the restrictive covenants in exchange for a substantial payout; the preliminary injunction does not restrain him from practicing medicine",
+              "field": "arguments_rejected_or_waived",
+              "index": 1,
+              "opinion_says": "The Court of Chancery called it a closer call but rejected it; the Supreme Court agreed generally and separately noted the payout and that the injunction does not bar practicing medicine.",
+              "problem": "The Supreme Court did not tie these points to the justice factor (H) specifically; it gave them as general reasons for refusing review.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "and the Supreme Court agreed",
+              "evidence": "The court accepted Dr. Lee's argument that interlocutory review might terminate the litigation but concluded that this consideration, standing alone, was insufficient to support certification.",
+              "field": "arguments_rejected_or_waived",
+              "index": 2,
+              "opinion_says": "The Court of Chancery accepted the argument but found it insufficient alone; the Supreme Court agreed generally that the criteria do not favor review.",
+              "problem": "The Supreme Court did not specifically address this factor; it only generally agreed the criteria do not favor review.",
+              "verdict": "unsupported"
+            },
+            {
+              "assertion": "The defendant's better course is to press for an expedited merits record rather than rely on first-impression or hardship arguments under Rule 42(b)(iii).",
+              "evidence": "the legal issues in this case can be best and most efficiently decided after a complete factual record is developed.",
+              "field": "practical_takeaway",
+              "index": null,
+              "opinion_says": "The Court refused review and said legal issues are best decided after a complete factual record; it says nothing about pressing for an expedited merits record or that such a step would matter.",
+              "problem": "The Court did not suggest seeking an expedited merits record; its reasoning rests on the Rule 42 factors and the covenants' nature, so this advice goes beyond the opinion.",
+              "verdict": "unsupported"
+            }
+          ],
+          "model": "claude-sonnet-5-5",
+          "unchecked": 0
+        },
+        "holding": "Interlocutory appeal REFUSED. Exercising its discretion and giving great weight to the Court of Chancery's view, the Court agreed that the Rule 42(b)(iii) criteria do not favor review, that no exceptional circumstances exist, and that the benefits of review do not outweigh its inefficiency, disruption and probable costs. The Court emphasized three points: Dr. Lee agreed to the restrictive covenants in exchange for a substantial payout; the preliminary injunction does not restrain him from practicing medicine; and the legal issues can be best and most efficiently decided after a complete factual record is developed.",
+        "key_facts_and_concessions": [
+          "Dr. Lee, an SMG director and 5.7% stockholder, received approximately $29 million in cash, $18 million in rollover equity, and an interest in a $50 million seller note when Swan acquired SMG in October 2023, and executed the RCA as a condition of closing.",
+          "The preliminary injunction was targeted. It permitted Dr. Lee to contract with another risk-bearing entity and to solicit the patients he served when SMG terminated his agreement, but enjoined him from providing covered services to new patients through a competing entity and from other solicitation the RCA prohibits.",
+          "The Court of Chancery found that Swan was likely to prove the noncompetition, customer-nonsolicitation and enrollee-nonsolicitation provisions enforceable and breached, and that the restrictions did not bar Dr. Lee from practicing medicine but restricted his ability to contract with a competing risk-bearing entity.",
+          "After SMG terminated the Primary Care Physician Agreement in May 2026, Dr. Lee contracted with Center IPA and directed staff to advise patients to consult insurance brokers at his office about transferring to another health plan rather than changing physicians.",
+          "The Court of Chancery denied certification, finding that the ruling decided a substantial issue of material importance because enforceability goes to the merits, but that the Rule 42(b)(iii) factors did not support review on balance."
+        ],
+        "model": "claude-opus-5-5",
+        "practical_takeaway": "Where a preliminary injunction enforces sale-of-business covenants in narrowed form, rests on well-settled restrictive-covenant law and leaves the defendant able to practice the profession, expect the Supreme Court to refuse interlocutory review. The defendant's better course is to press for an expedited merits record rather than rely on first-impression or hardship arguments under Rule 42(b)(iii).",
+        "standard_of_review": "Applications for interlocutory review are addressed to the Supreme Court's sound discretion (Del. Supr. Ct. R. 42(d)(v)). The Court gave great weight to the Court of Chancery's view and applied Rule 42(b)'s strict standards for certification."
+      },
+      "url": "https://courts.delaware.gov/opinions/download.aspx?id=405640"
     }
   ],
   "ny_date": "2026-12-31"
